@@ -3,6 +3,7 @@
 **Author:** AC (Claude), for Greg White · **Date:** 2026-10-31
 **Merges:** three adversarial reviews by Claude Jammer (2026-10-27 ×2, 2026-10-31), AC's own amendment, and four corrections made since. **All three reviews read in full before merging.**
 **Status: DRAFT v4 for Greg's ratification.**
+**Correction 2026-11-01, corpus v10.19.1.** Section 4's boost-sector sentence, its O(ψ⁴) control sentence, and the 0.573 sentence in section 5.
 
 **Purpose.** This record closes the NTE corpus where it stands — **a pause, not an abandonment.** It records **why** each withdrawn claim failed *in kind*, so a future worker can rule out dead paths and recognise a real opening.
 
@@ -88,9 +89,9 @@ The flatness explanation *(Ω_k < 0 is topological and survives)*; Companion 5's
 
 **Two-orientation gravity, stated at the lanes' own register** *(Jammer, reviews 1 §2 and 3 §4)*:
 
-> **Non-closure of the primary's self-bracket is derived in the ALIGNED SECTOR.** **In the boost sector, c_I(p) is derived in closed form by two lanes agreeing to 4 × 10⁻¹⁶, and differs from the g-shift weight — but that comparison is against a POSITED w_g = Σ_g, so its size carries no information.** **H is lapse-linear through O(ψ²) by the envelope theorem; O(ψ⁴) is open and its g-only control has failed.** **The full-matrix boost run with the α channel carried through the matter-modified n-equation is outstanding. Not ratified as terminal.**
+> **Non-closure of the primary's self-bracket is derived in the aligned sector, from the weight derivation and the algebraic mismatch, not from the matter n-equation.** **In the boost sector, c_I(p) is derived in closed form by two lanes agreeing to 4 × 10⁻¹⁶, and differs from the g-shift weight w_g = Σ_g, which is fixed by the action's g-shift coupling: closure would require γ_p Σ_g Σ_f + Σ_f² = 0, impossible for Σ_f > 0.** **The engine residuals restate this algebra and are not independent evidence; their size carries no information.** **H is lapse-linear through O(ψ²) by the envelope theorem; O(ψ⁴) is open and its controls have so far failed for implementation reasons (stand-in Hessian; engine D not HR's); no O(ψ⁴) result.** **The full-matrix boost run with the α channel carried through the matter-modified n-equation is outstanding. Not ratified as terminal.**
 
-*(v3's "the known ghost mechanism is inapplicable" overstated; "undetermined, nothing known" understated. Jammer's own "mismatch at all boosts" from reviews 1–2 is withdrawn by him on 2026-10-31.)*
+*(v3's "the known ghost mechanism is inapplicable" overstated; "undetermined, nothing known" understated. The 2026-10-31 withdrawal of "mismatch at all boosts" is corrected on 2026-11-01: the mismatch is derived, and the engine residual is not the evidence for it.)*
 
 **And completing it cannot revive the bilateral coupling:** **the symmetric Z₂-even neutrino is excluded on N_eff ≈ 1.52 against 2.86 ± 0.13.** **[Register: computed, unreviewed. The derivation file is not named in this record and the figure should be sourced or kept at this register.]** *(Jammer, review 1 §1.)*
 
@@ -112,7 +113,7 @@ The flatness explanation *(Ω_k < 0 is topological and survives)*; Companion 5's
 
 **AC's "decisively".** **Adopted from a lane verdict and carried into two rulings; the envelope theorem limits that route to O(ψ⁴).**
 
-**AC's 0.573.** **Quoted in three rulings and a GO as evidence; it is a posited weight times random currents and carries no information.**
+**AC's 0.573.** **Quoted in three rulings and a GO as evidence; it is the engine residual restating the algebra, and its size carries no information.**
 
 **AC's "not picked up".** **AC asserted that Jammer's 2026-10-27 reviews had not been filed. Two had been. AC asserted a negative with no search and no terms, about work it had commissioned, in a document addressed to its author — and wasted a third review that re-derives much of the first two.**
 
