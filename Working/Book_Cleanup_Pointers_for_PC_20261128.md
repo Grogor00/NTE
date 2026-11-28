@@ -6,7 +6,7 @@
 **Last published book:** *The Shape of Time*, 2026-07-05, concept DOI 10.5281/zenodo.19535902, version DOI 10.5281/zenodo.21203061, aligned to corpus v10.18.0 (`Book\Zenodo_Book_Deposit_Register_v4_1.md`). The files below are the working tips, not that deposit.
 **No Book file was edited.**
 
-Live tips, from `Book\REGISTER_P08_Two_Register_Map_v1.md` plus the highest file of each slot: Prelude v8; Ch 1 v11; Ch 2 v8; Ch 3 v9; Ch 4 v10; Ch 5 v9; Ch 6 v7; Ch 7 v5; Ch 8 v7; Ch 9 v7 (*The Coupling…*; the *Number…* v6 file is a pointer); Ch 10 v10; Ch 11 v5; Ch 12 v4_2a; Ch 13 v7; Ch 14 v2_3; Ch 15 v6; Ch 16 v3; Ch 17 v4; Appendix A v10_19_0; Appendix B v2; Appendix C v1_7.
+Live tips, from `Book\REGISTER_P08_Two_Register_Map_v1.md` plus the highest file of each slot: Prelude v8; Ch 1 v11; Ch 2 v8; Ch 3 v9; Ch 4 v10; Ch 5 v9; Ch 6 v7; Ch 7 v5; Ch 8 v7; Ch 9 v8 (*The Number That Closed Over Itself*, ratified 2026-11-28; the *Coupling…* v7 file is a superseded pointer with its body retained; the *Number…* v6 file is the older pointer); Ch 10 v10; Ch 11 v5; Ch 12 v4_2a; Ch 13 v7; Ch 14 v2_3; Ch 15 v6; Ch 16 v3; Ch 17 v4; Appendix A v10_19_0; Appendix B v2; Appendix C v1_7.
 
 The instruction in force: withdrawn claims stay on the page, marked, with what they claimed, what refutes them, what if anything still stands, and whether the pathway is dead. Do not delete the exploration.
 
@@ -85,7 +85,10 @@ Dead as framework results, currently stated as the chapter's own:
 
 What can stay unmarked as NTE property: oscillation as a standard fact; the seesaw formula as standard physics; left-handed chirality as the weak interaction's parity violation, which the chapter already separates from the conjugation axis. That separation is worth keeping. It is not a derivation of Majorana.
 
-### Chapter 9 v7
+### Chapter 9 v8
+The live tip is `Chapter_09_The_Number_That_Closed_Over_Itself_v8.md`. The v7 file is not the chapter. Its epigraph still says the number forces Majorana; the superseded banner above it is the mark, and the body is retained on purpose. Do not stub it from this note.
+
+### Chapter 9 v7 (superseded; the loci below were written against this file)
 The amplifier case study (§5, §7) is the right shape: claim, dates, why the referent failed, why the amplifier failed, what the symmetry costs. Keep it.
 
 The surviving-result sentences are cluster A and B, and they are the load-bearing lines of the chapter: the epigraph; line 23 ("why the orbifold converges, why there are three light neutrino eigenmodes, and why the neutrino is forced Majorana"); line 29; line 37; line 39; §4 line 73; line 126 ("two handles: w = −1 and forced Majorana"); line 128; line 136; line 157; line 163. Every one of those says the number forces Majorana or is a coupling. Suggested mark, once, at §4, and then a short pointer everywhere the sentence repeats: κ₀ = 3/√(4π) remains as a geometric identity; it is not a coupling; it does not force Majorana; it does not force three eigenmodes.
@@ -130,7 +133,7 @@ Line 131: "the framework's gauge sector is derived along its own octonionic rout
 
 Line 137: the right-handed neutrino is "found, named, and weighed." The geometric mass is not deposited. Cluster G.
 
-Line 135: SU(2)_R assigned to the mirror by CPN plus parity. The CPN-antipodal class is withdrawn and not closed. The July book took an AC text for this assignment. Check the sentence against live Part 2 §8.5–8.6 before keeping it as the framework's own derivation. If Part 2 still says it, mark it as that text, not as the octonion descent.
+Line 135: SU(2)_R assigned to the mirror by CPN plus parity. Checked 2026-11-28 against live Part 2. The heading **8.5–8.6** is Part 2 line 46, under section VIII. It adopts the generation structure as prior art and cites Companion 16. It does not assign SU(2)_R to the mirror. A search of `Core_Papers` for `SU(2)_R`, `SU(2)R`, `W_R`, `right-handed weak`, and `mirror sector` returns nothing. The assignment is absent from the deposit. The book's added sentence that there is no such heading is false. Part 2's sections are numbered VIII–XVI, and 8.5–8.6 is a subsection heading inside VIII. Both are true. Jammer confirmed the heading at the same line.
 
 Line 153's κ₀ rhyme with Boyle–Finn–Turok already withdraws 5.50. Keep the withdrawal. "Registering through the unfinished projection" is cluster B.
 
@@ -196,5 +199,19 @@ The same sentence is copied into the roadmap, the chord, the scorecard, the ledg
 6. Cluster F leftovers. Files: 12 line 126, 13 lines 82 and 150, A line 179. Do not reopen the literature.
 
 Appendix B waits.
+
+## Addendum, 2026-11-28 20:40
+
+Checked against the files as saved after the re-pass. No Book file was edited from this note.
+
+**Chapter 14 line 135** now says there is no Part 2 §8.5–8.6. There is. Line 46 of `Core_Papers\NTE_v10_19_0_Part2_Structure.md` is the heading. The SU(2)_R assignment is absent from that section and from `Core_Papers`. Withdraw the denial of the heading. Keep the absence of the assignment.
+
+**Chapter 13 lines 152 and 154** are still the sentences already flagged. Line 152 still calls κ₀ "Chapter 9's bare coupling" and "a striking zero-parameter deposit." Line 154 still says "the question has never been posed." Companion 12 line 75 poses it as open. Jammer's recheck of the 07:07 UTC save found the same two sentences. They were still there on this read.
+
+**Appendix A line 94** now says there is no deposited footprint. Part 2 section IX says the bilateral geometry produces a gravitational footprint, and that whether it accounts for the observed dark matter is open. The identification is open. The footprint is not absent from the deposit.
+
+**"Cross-thickness coupling"** is a third name for the withdrawn channel. The sweeps that held "bare coupling" and "bilateral coupling" did not hold it. Chapter 10's standing note is the right instrument for a repeated name.
+
+**Not generated.** The book deposit register and Appendix B wait on AC's specification. Part 2 line 66, the zero-parameter headline beside its own retraction and the Companion 13 citation, is AC's point-release item. Core was not edited.
 
 `Working\Book_Cleanup_Pointers_for_PC_20261128.md`
