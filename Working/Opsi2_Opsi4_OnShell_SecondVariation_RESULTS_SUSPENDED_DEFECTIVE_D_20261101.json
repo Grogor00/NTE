@@ -1,0 +1,11 @@
+{
+  "n_control": 19,
+  "g_only_median_second_difference": null,
+  "n_full": 24,
+  "full_median_second_difference": 0.1569827597883,
+  "n_identity": 40,
+  "identity_median_rel_residual": 0.9977970779226911,
+  "controls_pass": false,
+  "outcome": "no decision",
+  "kinetic_scalar_in_S": false
+}

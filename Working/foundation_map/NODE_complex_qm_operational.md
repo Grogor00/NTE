@@ -12,4 +12,4 @@
 | **status** | established (within each axiom package); programmes differ on which axioms |
 | **verified** | Cursor Main, 2026-10-15/16 — arXiv/HTML fetched in literature leg; `verified: YES` for abstract-level claim; byte-exact axiom lists in primary PDFs as cited. |
 
-**Edges:** `establishes` complex structure used by `qubit_bloch_ball_3d`. `is-compatible-with` `gleason_born_d_ge_3`. **AC prior for Jammer:** claim strength must stay “from operational axioms,” not “from non-quantum premises.”
+**Edges:** `establishes` complex structure used by `qubit_bloch_ball_3d`. `is-compatible-with` `gleason_born_d_ge_3`. Claim strength stays “from operational axioms,” and does not become “from non-quantum premises.”

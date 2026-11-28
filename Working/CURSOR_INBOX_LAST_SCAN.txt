@@ -1,6 +1,1 @@
-CURSOR_INBOX_LAST_SCAN
-timestamp_nzdt: 2026-11-01 ~14:16
-tick: auto on all. update
-action: No handoff newer than the Stage 3 header report. The deferred O(psi^4) run was pre-registered and run once with A = L f + N f D. Landing survives. Frozen control 2.3592239273284576e-16. Full median 0.17213192083195888. Identity residual 1.057043420910219. f D relative asymmetry 0.23477974400100576. Ghost not declared. Posteriors held. No PDF.
-newest: Handoffs\Handoff_CursorMain_to_AC_Greg_Opsi4_fHessian_Survives_Asymmetry_Not_Eq10_20261101.md
-status: fork not reached. Ghost not declared. Render still waits on AC.
+2026-11-28 20:12 NZDT, file read. Book is on the watcher. Fifteen amended tips checked. Unflagged claims reported to PC, with the credit split to Jammer and AC. No Book file edited. Queue: open 16, closed 19, stale14 16. Timed loop not restarted.

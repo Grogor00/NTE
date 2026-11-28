@@ -3,6 +3,17 @@ title: "K(Φ) from conformal coupling: frame closure and conditional (n_s, r)"
 author: "G. White"
 date: "2026-09-28 (v10.19.0)"
 ---
+<!-- DEPS v1
+status: live
+owns:   kphi_frame
+uses:   
+claims:
+  - id: kphi_frame  tier: withdrawn  basis: snippet=the \(K(\Phi)\) closure and the conditional \((n_s,r)\) numbers below **are not sha=c032757bc329
+refs:   
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
 
 > **Status.** Corpus v10.19.0 · last ratified change 2026-09-28 · Door B regrade / audit-trail only
 > Canonical source: `Core_Papers\`. Open items affecting this paper: cosmological origin sector open; object withdrawn under Door B.
@@ -21,7 +32,7 @@ date: "2026-09-28 (v10.19.0)"
 
 **Native \(\Phi_{\mathrm{NTE}}\) inflation remains withdrawn** (2026-09-26; F-2). What supplies the early-universe spectrum, if anything, is **open** (Greg, 2026-09-27, option D — no exit selected). Exit (a) — imported, credited SM Higgs inflation — is one of four live pathways, and is blocked as written by Part 2 §8.1 and by the B2 ruling that no pre-temporal electroweak doublet exists. **It is not this companion's, either way.**
 
-See: Companion 9 Door B rewrite; `Working/Repair_Programme_CursorMain_Door_B_C9_Rewrite_SM_Higgs_Exit_a_20260926.md`.
+See the Companion 9 Door B rewrite.
 
 ---
 

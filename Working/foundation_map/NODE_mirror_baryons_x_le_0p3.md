@@ -12,4 +12,4 @@
 | **status** | established for the bounds in the fetched papers |
 | **verified** | Cursor Main, 2026-10-27 — the three HTML primaries fetched. `verified: YES`. |
 
-**Edges:** `assumes`-context → `neff_act_dr6`. `is-compatible-with` cold asymmetric mirrors; `excludes` naive x=1 mirror CDM.
+**Edges:** `is-compatible-with` cold asymmetric mirrors. `excludes` naive x=1 mirror CDM.

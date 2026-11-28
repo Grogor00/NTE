@@ -1,0 +1,1277 @@
+{
+  "schema_version": "1.0",
+  "title": "NTE rebuild map — claims, papers, novelty links",
+  "updated": "2026-11-08",
+  "notes": "One-store migration. Unauthorised Working novelty: all novelty_bucket in {surviving_working, core_target, meta} marked unauthorised_not_reviewed per AC ruling 20261108. foundation_map + core_deps ingested. Placeholders scope=unparsed. No crosswalk.",
+  "nodes": [
+    {
+      "id": "arch_organizational_thesis",
+      "kind": "architecture",
+      "title": "S3/Hopf/gauge-birth organizational thesis",
+      "status": "unauthorised_not_reviewed",
+      "tier": "working",
+      "summary": "Primary surviving novelty is disciplined assembly architecture, not unified derivation or novel maths.",
+      "path": "Working/PAPER_NTE_Organizational_Thesis_Assembly_Architecture_CursorMain_20261108.md",
+      "companion": null,
+      "novelty_bucket": "meta",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "paper_gauge_birth_survivor",
+      "kind": "paper",
+      "title": "Working: Gauge birth / temporal locking / U(1) activation",
+      "status": "unauthorised_not_reviewed",
+      "tier": "working",
+      "summary": "Local gauge / U(1) redundancy formulable only post-temporal locking; necessity OPEN.",
+      "path": "Working/PAPER_Gauge_Birth_Temporal_Locking_U1_Activation_Survivor_CursorMain_20261108.md",
+      "companion": "C06",
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "paper_hopf_activation_survivor",
+      "kind": "paper",
+      "title": "Working: Hopf activation not uniqueness",
+      "status": "unauthorised_not_reviewed",
+      "tier": "working",
+      "summary": "When Hopf quotient is operative; not unique Born map.",
+      "path": "Working/PAPER_Born_Activation_Hopf_Operative_Not_Uniqueness_Survivor_CursorMain_20261108.md",
+      "companion": "C02",
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "paper_majorana_commitment_survivor",
+      "kind": "paper",
+      "title": "Working: Majorana commitment not unresolved ontology",
+      "status": "unauthorised_not_reviewed",
+      "tier": "working",
+      "summary": "Type-I Majorana + three-active/NO as commitments with 0νββ falsifier.",
+      "path": "Working/PAPER_Majorana_Commitment_Not_Unresolved_Ontology_Survivor_CursorMain_20261108.md",
+      "companion": "C07",
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "paper_s3_assembly_survivor",
+      "kind": "paper",
+      "title": "Working: S3 assembly survivors vs withdrawn",
+      "status": "unauthorised_not_reviewed",
+      "tier": "working",
+      "summary": "Assembly thesis detail paper; not one-sphere derivation package.",
+      "path": "Working/PAPER_S3_Assembly_Thesis_Survivors_Versus_Withdrawn_CursorMain_20261108.md",
+      "companion": null,
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_gauge_birth_activation",
+      "kind": "claim",
+      "title": "Gauge birth as temporal-locking activation",
+      "status": "unauthorised_not_reviewed",
+      "tier": "conjecture",
+      "summary": "Distinctive NTE timing claim; necessity open; no uniqueness; no G2⊃SM.",
+      "path": null,
+      "companion": "C06",
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_hopf_activation",
+      "kind": "claim",
+      "title": "Hopf quotient activation (not uniqueness)",
+      "status": "unauthorised_not_reviewed",
+      "tier": "working",
+      "summary": "Operative-timing reading of S3→S2; geometry adopted.",
+      "path": null,
+      "companion": "C02",
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_s3_assembly",
+      "kind": "claim",
+      "title": "S3-centred assembly thesis",
+      "status": "unauthorised_not_reviewed",
+      "tier": "working",
+      "summary": "Most accurate programme description after cascade.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "commitment_majorana_type_i",
+      "kind": "commitment",
+      "title": "Majorana type-I commitment",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Adopted; 0νββ falsifier; not unresolved ontology.",
+      "path": null,
+      "companion": "C07",
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "commitment_three_active_nu",
+      "kind": "commitment",
+      "title": "Three active neutrinos",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Adopted count commitment.",
+      "path": null,
+      "companion": "C07",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "commitment_normal_ordering",
+      "kind": "commitment",
+      "title": "Normal ordering",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Adopted ordering commitment.",
+      "path": null,
+      "companion": "C07",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_born_uniqueness_hopf",
+      "kind": "claim",
+      "title": "Born uniqueness from Hopf+U(1)+SU(2)+additivity",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C2 withdrawn; Gleason d=2 / Busch / counterexamples.",
+      "path": "Working/core_deps/C02_MINIMAL_REPAIR_CLASSIFICATION.md",
+      "companion": "C02",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_unresolved_nu_ontology",
+      "kind": "claim",
+      "title": "Unresolved-neutrino ontology from coupling",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C7 unresolved ontology / κ fourth-ν topology withdrawn.",
+      "path": null,
+      "companion": "C07",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_hierarchy_derivation",
+      "kind": "claim",
+      "title": "Hierarchy as resonance / age derivation",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C4 WITHDRAW.",
+      "path": null,
+      "companion": "C04",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_g2_contains_sm",
+      "kind": "claim",
+      "title": "Forced G2→SM / SM⊂G2",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C16 WITHDRAW.",
+      "path": null,
+      "companion": "C16",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_one_s3_derivation_package",
+      "kind": "claim",
+      "title": "One-S3 derivation of QM+cosmology sectors",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C5 WITHDRAW; unified package false.",
+      "path": null,
+      "companion": "C05",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_quantisation_compactness_title",
+      "kind": "claim",
+      "title": "Quantisation = compactness (title)",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C3 WITHDRAW.",
+      "path": null,
+      "companion": "C03",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_born_activates_at_gauge_birth_earned",
+      "kind": "claim",
+      "title": "Born activates at gauge birth (earned uniqueness package)",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C6 WITHDRAW as earned paper; activation question may survive without uniqueness.",
+      "path": null,
+      "companion": "C06",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_m1_flux_derivation",
+      "kind": "claim",
+      "title": "M1 from gauge-birth flux",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C10 WITHDRAW.",
+      "path": null,
+      "companion": "C10",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_ynu2_forced",
+      "kind": "claim",
+      "title": "Yν2 from D5 inverse / forced 8π",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "C13 WITHDRAW.",
+      "path": null,
+      "companion": "C13",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_kappa_550_cdm_bridge",
+      "kind": "claim",
+      "title": "κ=5.50 / bridge=CDM",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "Withdrawn; C22 NOT CORE.",
+      "path": null,
+      "companion": "C22",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "prior_hopf_geometry",
+      "kind": "prior_art",
+      "title": "Hopf / Bloch geometry",
+      "status": "prior_literature",
+      "tier": "prior",
+      "summary": "Prior literature; adopted in NTE reading.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "not_new",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "prior_spectral_action",
+      "kind": "prior_art",
+      "title": "Spectral action / heat kernel",
+      "status": "prior_literature",
+      "tier": "prior",
+      "summary": "Chamseddine–Connes programme; prior art.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "not_new",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "prior_octonion_g2",
+      "kind": "prior_art",
+      "title": "Octonions / G2 gauge structures",
+      "status": "prior_literature",
+      "tier": "prior",
+      "summary": "Prior literature; SM gauge imported/credited not forced.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "not_new",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "prior_majorana_seesaw",
+      "kind": "prior_art",
+      "title": "Majorana / type-I seesaw",
+      "status": "prior_literature",
+      "tier": "prior",
+      "summary": "Prior particle physics; not NTE invention.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "not_new",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "prior_gleason_measure",
+      "kind": "prior_art",
+      "title": "Gleason-type measure arguments",
+      "status": "prior_literature",
+      "tier": "prior",
+      "summary": "Prior; d≥3 uniqueness; d=2 exception.",
+      "path": "Working/foundation_map/NODE_gleason_born_d_ge_3.md",
+      "companion": null,
+      "novelty_bucket": "not_new",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "prior_compact_spectral_discreteness",
+      "kind": "prior_art",
+      "title": "Compact-manifold spectral discreteness",
+      "status": "prior_literature",
+      "tier": "prior",
+      "summary": "Prior mathematics / QFT-on-compact lore.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "not_new",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "claim_entanglement_interpretive",
+      "kind": "claim",
+      "title": "Entanglement as geometric / single-object reading",
+      "status": "unauthorised_not_reviewed",
+      "tier": "derived",
+      "summary": "C1 PASS amend — interpretive; no new predictions claimed.",
+      "path": null,
+      "companion": "C01",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_closed_s3_posit",
+      "kind": "claim",
+      "title": "Closed S3 boundary posit",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Cosmology posit; qubit↔cosmos join not derived.",
+      "path": null,
+      "companion": "closure",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_kappa0_geometric_identity",
+      "kind": "claim",
+      "title": "κ0 = 3/√(4π) geometric identity",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Geometric identity; no coupling interpretation; no 5.50.",
+      "path": null,
+      "companion": "C12",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_omega_k_negative",
+      "kind": "claim",
+      "title": "Ω_k < 0 strictly",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Sign posit.",
+      "path": null,
+      "companion": "closure",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_w_minus_one",
+      "kind": "claim",
+      "title": "w = −1 dark energy",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Adopted ΛCDM face.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_unimodular_vacuum",
+      "kind": "claim",
+      "title": "Vacuum catastrophe via adopted unimodular/trace-free",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Structural suppression adopted; Λ magnitude not derived.",
+      "path": null,
+      "companion": "C11",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "claim_phase_stabiliser_adopted",
+      "kind": "claim",
+      "title": "Phase-stabiliser reduction adopted on closure",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Survives without fixing Born exponent f.",
+      "path": "Working/foundation_map/NODE_surviving_phase_stabiliser_reduction.md",
+      "companion": "closure",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "lemma_f1_a4",
+      "kind": "lemma",
+      "title": "F1 / a4 uniqueness in product-of-spheres family",
+      "status": "conditional",
+      "tier": "derived",
+      "summary": "C20 PASS; scoped lemma.",
+      "path": null,
+      "companion": "C20",
+      "novelty_bucket": "conditional",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "lemma_clfv_ratio",
+      "kind": "lemma",
+      "title": "CLFV ratio tan²θ23",
+      "status": "conditional",
+      "tier": "derived",
+      "summary": "C18 PASS amend under hierarchy condition; not unresolved ontology.",
+      "path": null,
+      "companion": "C18",
+      "novelty_bucket": "conditional",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "lemma_two_sector_necessity",
+      "kind": "lemma",
+      "title": "Two-sector necessity (measure floor vs dynamics ceiling)",
+      "status": "conditional",
+      "tier": "derived",
+      "summary": "C19 PASS amend — conditional; retracts one-3-explains-everything.",
+      "path": null,
+      "companion": "C19",
+      "novelty_bucket": "conditional",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "open_gauge_birth_necessity",
+      "kind": "claim",
+      "title": "Necessity of gauge birth / temporal locking",
+      "status": "open",
+      "tier": "open",
+      "summary": "Distinctive but not earned as necessity.",
+      "path": null,
+      "companion": "C06",
+      "novelty_bucket": "open",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "open_e_phi",
+      "kind": "claim",
+      "title": "E(Φ) non-metric spectral endomorphism",
+      "status": "open",
+      "tier": "open",
+      "summary": "C15 choke point OPEN.",
+      "path": null,
+      "companion": "C15",
+      "novelty_bucket": "open",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "open_sigma_j3",
+      "kind": "claim",
+      "title": "σ ↔ J3(𝕆) unification",
+      "status": "open",
+      "tier": "open",
+      "summary": "Open join.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "open",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "open_heat_kernel_spine",
+      "kind": "claim",
+      "title": "Heat-kernel spine programme",
+      "status": "open",
+      "tier": "conjecture",
+      "summary": "C12 AMEND programme; demote M1/Yν2.",
+      "path": null,
+      "companion": "C12",
+      "novelty_bucket": "open",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c01",
+      "kind": "paper",
+      "title": "Companion 01 Entanglement",
+      "status": "unauthorised_not_reviewed",
+      "tier": "n/a",
+      "summary": "PASS amend interpretive.",
+      "path": "Core_Papers/Companion_01_Entanglement_v10_19_0.md",
+      "companion": "C01",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "paper_c02",
+      "kind": "paper",
+      "title": "Companion 02 Born/Hopf",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "WITHDRAWN uniqueness.",
+      "path": null,
+      "companion": "C02",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c03",
+      "kind": "paper",
+      "title": "Companion 03 Quantisation",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "WITHDRAW.",
+      "path": "Core_Papers/Companion_03_Quantisation_v10_19_0.md",
+      "companion": "C03",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c04",
+      "kind": "paper",
+      "title": "Companion 04 Hierarchy",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "WITHDRAW.",
+      "path": "Core_Papers/Companion_04_Hierarchy_v10_19_0.md",
+      "companion": "C04",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c05",
+      "kind": "paper",
+      "title": "Companion 05 State space",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "WITHDRAW join.",
+      "path": "Core_Papers/Companion_05_StateSpace_v10_19_0.md",
+      "companion": "C05",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c06",
+      "kind": "paper",
+      "title": "Companion 06 Gauge birth / Born",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "WITHDRAW earned uniqueness package.",
+      "path": "Core_Papers/Companion_06_BornRule_GaugeBirth_v10_19_0.md",
+      "companion": "C06",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c07",
+      "kind": "paper",
+      "title": "Companion 07 Neutrino",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "Unresolved ontology WITHDRAW; commitments may survive Working.",
+      "path": "Core_Papers/Companion_07_Neutrino_v10_19_0.md",
+      "companion": "C07",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c10",
+      "kind": "paper",
+      "title": "Companion 10",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "M1 flux WITHDRAW.",
+      "path": null,
+      "companion": "C10",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c12",
+      "kind": "paper",
+      "title": "Companion 12 Heat kernel / κ0",
+      "status": "amended",
+      "tier": "n/a",
+      "summary": "AMEND programme; owns κ0 geometric identity.",
+      "path": null,
+      "companion": "C12",
+      "novelty_bucket": "open",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c13",
+      "kind": "paper",
+      "title": "Companion 13",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "Yν2 WITHDRAW.",
+      "path": null,
+      "companion": "C13",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c16",
+      "kind": "paper",
+      "title": "Companion 16 G2/SM",
+      "status": "withdrawn",
+      "tier": "withdrawn",
+      "summary": "G2⊃SM WITHDRAW.",
+      "path": null,
+      "companion": "C16",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c18",
+      "kind": "paper",
+      "title": "Companion 18 CLFV",
+      "status": "amended",
+      "tier": "n/a",
+      "summary": "PASS amend conditional.",
+      "path": null,
+      "companion": "C18",
+      "novelty_bucket": "conditional",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c19",
+      "kind": "paper",
+      "title": "Companion 19 Two-sector",
+      "status": "amended",
+      "tier": "n/a",
+      "summary": "PASS amend conditional.",
+      "path": null,
+      "companion": "C19",
+      "novelty_bucket": "conditional",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c20",
+      "kind": "paper",
+      "title": "Companion 20 F1 lemma",
+      "status": "live_paper",
+      "tier": "n/a",
+      "summary": "PASS.",
+      "path": null,
+      "companion": "C20",
+      "novelty_bucket": "conditional",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_c22",
+      "kind": "paper",
+      "title": "Companion 22",
+      "status": "not_core",
+      "tier": "n/a",
+      "summary": "NOT CORE (H2).",
+      "path": null,
+      "companion": "C22",
+      "novelty_bucket": "withdrawn",
+      "updated": "2026-11-08"
+    },
+    {
+      "id": "paper_closure_record",
+      "kind": "paper",
+      "title": "Corpus closure record",
+      "status": "unauthorised_not_reviewed",
+      "tier": "n/a",
+      "summary": "Load-bearing owner of surviving posits after cascade.",
+      "path": "Core_Papers/NTE_Corpus_Closure_Record_v4.md",
+      "companion": "closure",
+      "novelty_bucket": "core_target",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "falsifier_0nubb",
+      "kind": "claim",
+      "title": "0νββ as Majorana falsifier",
+      "status": "unauthorised_not_reviewed",
+      "tier": "adopted",
+      "summary": "Empirical kill switch for Majorana commitment.",
+      "path": null,
+      "companion": null,
+      "novelty_bucket": "surviving_working",
+      "updated": "2026-11-08",
+      "quarantine": "AC_20261108_unauthorised_not_reviewed"
+    },
+    {
+      "id": "counterexample_d2_born",
+      "kind": "claim",
+      "title": "d=2 Born underdetermination / counterexample family",
+      "status": "adopted",
+      "tier": "prior",
+      "summary": "Refutes C2 uniqueness; Gleason d=2 + Busch + Scratch family.",
+      "path": "Working/foundation_map/NODE_d2_underdetermined.md",
+      "companion": null,
+      "novelty_bucket": "not_new",
+      "updated": "2026-11-08"
+    }
+  ],
+  "edges": [
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "claim_gauge_birth_activation",
+      "note": "strongest distinctive Working face",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "claim_hopf_activation",
+      "note": "activation not uniqueness",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "commitment_majorana_type_i",
+      "note": "commitment face",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "claim_s3_assembly",
+      "note": "meta-description",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "claim_closed_s3_posit",
+      "note": "posit",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "claim_entanglement_interpretive",
+      "note": "interpretive",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "claim_kappa0_geometric_identity",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "claim_omega_k_negative",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "claim_phase_stabiliser_adopted",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "lemma_f1_a4",
+      "note": "conditional",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "lemma_clfv_ratio",
+      "note": "conditional",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "assembles",
+      "dst": "lemma_two_sector_necessity",
+      "note": "conditional",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "cites_prior",
+      "dst": "prior_hopf_geometry",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "cites_prior",
+      "dst": "prior_spectral_action",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "cites_prior",
+      "dst": "prior_octonion_g2",
+      "note": "imported SM; not forced embedding",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "cites_prior",
+      "dst": "prior_majorana_seesaw",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "cites_prior",
+      "dst": "prior_gleason_measure",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "cites_prior",
+      "dst": "prior_compact_spectral_discreteness",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "contradicts",
+      "dst": "claim_born_uniqueness_hopf",
+      "note": "honesty fence",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "contradicts",
+      "dst": "claim_unresolved_nu_ontology",
+      "note": "honesty fence",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "contradicts",
+      "dst": "claim_hierarchy_derivation",
+      "note": "honesty fence",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "contradicts",
+      "dst": "claim_g2_contains_sm",
+      "note": "honesty fence",
+      "status": "live"
+    },
+    {
+      "src": "arch_organizational_thesis",
+      "rel": "contradicts",
+      "dst": "claim_one_s3_derivation_package",
+      "note": "honesty fence",
+      "status": "live"
+    },
+    {
+      "src": "paper_gauge_birth_survivor",
+      "rel": "successor_of",
+      "dst": "claim_born_activates_at_gauge_birth_earned",
+      "note": "keeps activation; drops uniqueness/G2",
+      "status": "live"
+    },
+    {
+      "src": "paper_gauge_birth_survivor",
+      "rel": "successor_of",
+      "dst": "paper_c06",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_gauge_birth_survivor",
+      "rel": "owned_by",
+      "dst": "claim_gauge_birth_activation",
+      "note": "Working owner of survivor claim",
+      "status": "live"
+    },
+    {
+      "src": "claim_gauge_birth_activation",
+      "rel": "depends_on",
+      "dst": "open_gauge_birth_necessity",
+      "note": "necessity still open",
+      "status": "open"
+    },
+    {
+      "src": "claim_gauge_birth_activation",
+      "rel": "demotes_to",
+      "dst": "claim_born_activates_at_gauge_birth_earned",
+      "note": "soft→honest",
+      "status": "live"
+    },
+    {
+      "src": "paper_hopf_activation_survivor",
+      "rel": "successor_of",
+      "dst": "claim_born_uniqueness_hopf",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_hopf_activation_survivor",
+      "rel": "successor_of",
+      "dst": "paper_c02",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_hopf_activation_survivor",
+      "rel": "owned_by",
+      "dst": "claim_hopf_activation",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "claim_hopf_activation",
+      "rel": "cites_prior",
+      "dst": "prior_hopf_geometry",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "claim_hopf_activation",
+      "rel": "contradicts",
+      "dst": "claim_born_uniqueness_hopf",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "claim_born_uniqueness_hopf",
+      "rel": "contradicts",
+      "dst": "counterexample_d2_born",
+      "note": "refutation",
+      "status": "live"
+    },
+    {
+      "src": "claim_born_uniqueness_hopf",
+      "rel": "depends_on",
+      "dst": "prior_gleason_measure",
+      "note": "misapplied as uniqueness support in soft prose",
+      "status": "withdrawn_edge"
+    },
+    {
+      "src": "paper_c02",
+      "rel": "withdraws",
+      "dst": "claim_born_uniqueness_hopf",
+      "note": "minimal-repair WITHDRAW",
+      "status": "live"
+    },
+    {
+      "src": "paper_majorana_commitment_survivor",
+      "rel": "successor_of",
+      "dst": "claim_unresolved_nu_ontology",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_majorana_commitment_survivor",
+      "rel": "successor_of",
+      "dst": "paper_c07",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_majorana_commitment_survivor",
+      "rel": "owned_by",
+      "dst": "commitment_majorana_type_i",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "commitment_majorana_type_i",
+      "rel": "cites_prior",
+      "dst": "prior_majorana_seesaw",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "commitment_majorana_type_i",
+      "rel": "falsified_by",
+      "dst": "falsifier_0nubb",
+      "note": "Dirac outcome kills commitment",
+      "status": "live"
+    },
+    {
+      "src": "commitment_majorana_type_i",
+      "rel": "contradicts",
+      "dst": "claim_unresolved_nu_ontology",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_s3_assembly_survivor",
+      "rel": "successor_of",
+      "dst": "claim_one_s3_derivation_package",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_s3_assembly_survivor",
+      "rel": "owned_by",
+      "dst": "claim_s3_assembly",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "claim_s3_assembly",
+      "rel": "demotes_to",
+      "dst": "claim_one_s3_derivation_package",
+      "note": "derivation→assembly",
+      "status": "live"
+    },
+    {
+      "src": "paper_c03",
+      "rel": "withdraws",
+      "dst": "claim_quantisation_compactness_title",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c04",
+      "rel": "withdraws",
+      "dst": "claim_hierarchy_derivation",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c05",
+      "rel": "withdraws",
+      "dst": "claim_one_s3_derivation_package",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c06",
+      "rel": "withdraws",
+      "dst": "claim_born_activates_at_gauge_birth_earned",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c07",
+      "rel": "withdraws",
+      "dst": "claim_unresolved_nu_ontology",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c10",
+      "rel": "withdraws",
+      "dst": "claim_m1_flux_derivation",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c13",
+      "rel": "withdraws",
+      "dst": "claim_ynu2_forced",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c16",
+      "rel": "withdraws",
+      "dst": "claim_g2_contains_sm",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c22",
+      "rel": "withdraws",
+      "dst": "claim_kappa_550_cdm_bridge",
+      "note": "NOT CORE",
+      "status": "live"
+    },
+    {
+      "src": "paper_c01",
+      "rel": "owned_by",
+      "dst": "claim_entanglement_interpretive",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c12",
+      "rel": "owned_by",
+      "dst": "claim_kappa0_geometric_identity",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c12",
+      "rel": "owned_by",
+      "dst": "open_heat_kernel_spine",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c18",
+      "rel": "owned_by",
+      "dst": "lemma_clfv_ratio",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c19",
+      "rel": "owned_by",
+      "dst": "lemma_two_sector_necessity",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_c20",
+      "rel": "owned_by",
+      "dst": "lemma_f1_a4",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_closure_record",
+      "rel": "owned_by",
+      "dst": "claim_closed_s3_posit",
+      "note": "re-homed after cascade",
+      "status": "live"
+    },
+    {
+      "src": "paper_closure_record",
+      "rel": "owned_by",
+      "dst": "claim_omega_k_negative",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_closure_record",
+      "rel": "owned_by",
+      "dst": "claim_phase_stabiliser_adopted",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "claim_hopf_activation",
+      "rel": "activates",
+      "dst": "prior_hopf_geometry",
+      "note": "timing not derivation",
+      "status": "open"
+    },
+    {
+      "src": "claim_gauge_birth_activation",
+      "rel": "activates",
+      "dst": "claim_hopf_activation",
+      "note": "possible coupling; not necessary",
+      "status": "open"
+    },
+    {
+      "src": "lemma_clfv_ratio",
+      "rel": "depends_on",
+      "dst": "commitment_majorana_type_i",
+      "note": "scoped; not proof of unresolved ontology",
+      "status": "live"
+    },
+    {
+      "src": "open_heat_kernel_spine",
+      "rel": "cites_prior",
+      "dst": "prior_spectral_action",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "claim_g2_contains_sm",
+      "rel": "cites_prior",
+      "dst": "prior_octonion_g2",
+      "note": "prior art misread as forced embedding",
+      "status": "withdrawn_edge"
+    },
+    {
+      "src": "prior_gleason_measure",
+      "rel": "maps_to_foundation",
+      "dst": "counterexample_d2_born",
+      "note": "FM: gleason_born_d_ge_3 ↔ d2_underdetermined",
+      "status": "live"
+    },
+    {
+      "src": "claim_unimodular_vacuum",
+      "rel": "depends_on",
+      "dst": "claim_w_minus_one",
+      "note": "ΛCDM face",
+      "status": "live"
+    },
+    {
+      "src": "commitment_three_active_nu",
+      "rel": "depends_on",
+      "dst": "commitment_majorana_type_i",
+      "note": "same neutrino commitment cluster",
+      "status": "live"
+    },
+    {
+      "src": "commitment_normal_ordering",
+      "rel": "depends_on",
+      "dst": "commitment_three_active_nu",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_majorana_commitment_survivor",
+      "rel": "owned_by",
+      "dst": "commitment_three_active_nu",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "paper_majorana_commitment_survivor",
+      "rel": "owned_by",
+      "dst": "commitment_normal_ordering",
+      "note": null,
+      "status": "live"
+    },
+    {
+      "src": "open_e_phi",
+      "rel": "depends_on",
+      "dst": "open_heat_kernel_spine",
+      "note": "choke relative to spine",
+      "status": "open"
+    },
+    {
+      "src": "open_sigma_j3",
+      "rel": "depends_on",
+      "dst": "prior_octonion_g2",
+      "note": "open join",
+      "status": "open"
+    }
+  ],
+  "quarantine": {
+    "ruling": "Handoffs/RULING_AC_Four_Unauthorised_Survivor_Papers_Do_Not_Proceed_Action_Queue_Failure_By_Displacement_20261108.md",
+    "status": "Working bookkeeping only — NOT inherited by rebuild; NOT cited by register",
+    "date": "2026-11-08"
+  },
+  "canon_ref": "Handoffs/GO_AC_Migrate_To_One_SQLite_Store_Plus_The_Corpus_Canon_Stated_20261108.md"
+}

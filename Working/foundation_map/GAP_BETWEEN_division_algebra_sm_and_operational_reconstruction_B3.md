@@ -12,3 +12,5 @@
 | **touches** | The division-algebra-SM nodes and the operational-reconstruction (complex-QM) nodes; the bridge edge between them is **absent**. |
 | **status** | gap-between, B3; the constituent octonionic edge is a search result, not a theorem. |
 | **verified** | Scratch, 2026-10-27, at source for the constituent facts. |
+
+**Edges:** `speculative` → `complex_qm_operational` (programmes meet only at the complex numbers; this is not a bridge). `speculative` → `sm_from_cl6_furey` (complex-algebra route; the bridge is still absent). `speculative` → `sm_inside_f4` (exceptional-Jordan route; the bridge is still absent).

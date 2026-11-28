@@ -1,0 +1,130 @@
+[
+  {
+    "priority": "B",
+    "id": "hep-th/9807127",
+    "stem": "hull_9807127",
+    "pdf": "FETCHED hull_9807127.pdf bytes=419952",
+    "html": "FETCHED hull_9807127.html bytes=632974",
+    "verified": "YES (PDF, 2026-11-09)"
+  },
+  {
+    "priority": "B",
+    "id": "gr-qc/9702052",
+    "stem": "tegmark_9702052",
+    "pdf": "FETCHED tegmark_9702052.pdf bytes=164337",
+    "html": "FETCHED tegmark_9702052.html bytes=64481",
+    "verified": "YES (PDF, 2026-11-09)"
+  },
+  {
+    "priority": "B",
+    "id": "0812.0210",
+    "stem": "craig_weinstein_0812_0210",
+    "pdf": "FETCHED craig_weinstein_0812_0210.pdf bytes=267210",
+    "html": "FETCHED craig_weinstein_0812_0210.html bytes=585716",
+    "verified": "YES (PDF, 2026-11-09)"
+  },
+  {
+    "priority": "B",
+    "id": "2105.10161",
+    "stem": "kontsevich_segal_2105_10161",
+    "pdf": "FETCHED kontsevich_segal_2105_10161.pdf bytes=330790",
+    "html": "FETCHED kontsevich_segal_2105_10161.html bytes=599251",
+    "verified": "YES (PDF, 2026-11-09)"
+  },
+  {
+    "priority": "B",
+    "id": "2111.06514",
+    "stem": "witten_2111_06514",
+    "pdf": "FETCHED witten_2111_06514.pdf bytes=649473",
+    "html": "FETCHED witten_2111_06514.html bytes=470572",
+    "verified": "YES (PDF, 2026-11-09)"
+  },
+  {
+    "priority": "C",
+    "id": "2412.00643",
+    "stem": "alexander_temple_vogler_2412_00643",
+    "pdf": "FETCHED alexander_temple_vogler_2412_00643.pdf bytes=2091243",
+    "html": "FETCHED alexander_temple_vogler_2412_00643.html bytes=3595593",
+    "verified": "YES (PDF, 2026-11-09)"
+  },
+  {
+    "priority": "C",
+    "id": "2607.10833",
+    "stem": "baez_bokor_boyle_2607_10833",
+    "pdf": "FETCHED baez_bokor_boyle_2607_10833.pdf bytes=542915",
+    "html": "FETCHED baez_bokor_boyle_2607_10833.html bytes=716353",
+    "verified": "YES (PDF, 2026-11-09)"
+  },
+  {
+    "priority": "D",
+    "id": "0806.4239",
+    "stem": "girelli_liberati_sindoni_0806_4239",
+    "pdf": "FETCHED girelli_liberati_sindoni_0806_4239.pdf bytes=233414",
+    "html": "FETCHED girelli_liberati_sindoni_0806_4239.html bytes=208558",
+    "verified": "YES (PDF, 2026-11-11)"
+  },
+  {
+    "priority": "D",
+    "id": "1301.1361",
+    "stem": "mukohyama_uzan_1301_1361",
+    "pdf": "FETCHED mukohyama_uzan_1301_1361.pdf bytes=801738",
+    "html": "FETCHED mukohyama_uzan_1301_1361.html bytes=648503",
+    "verified": "YES (PDF, 2026-11-11)"
+  },
+  {
+    "priority": "D",
+    "id": "1303.1409",
+    "stem": "mukohyama_1303_1409",
+    "pdf": "FETCHED mukohyama_1303_1409.pdf bytes=178583",
+    "html": "FETCHED mukohyama_1303_1409.html bytes=177038",
+    "verified": "YES (PDF, 2026-11-11)"
+  },
+  {
+    "priority": "E",
+    "id": "G\u00fcnaydin JMP 17 (1976) 1875",
+    "stem": "gunaydin_1976",
+    "pdf": "not attempted (journal)",
+    "html": "BLOCKED HTTPError: HTTP Error 403: Forbidden",
+    "verified": "PAYWALLED/BLOCKED expected \u2014 see probe"
+  },
+  {
+    "priority": "D",
+    "id": "Greensite Phys Lett B 300 34 1993",
+    "stem": null,
+    "pdf": "NOT FOUND on arXiv (pre-arXiv / journal-only)",
+    "html": "",
+    "verified": "NOT FOUND \u2014 Greg may source"
+  },
+  {
+    "priority": "D",
+    "id": "Carlini Greensite PRD 49 866 1994",
+    "stem": null,
+    "pdf": "NOT FOUND on arXiv (pre-arXiv / journal-only)",
+    "html": "",
+    "verified": "NOT FOUND \u2014 Greg may source"
+  },
+  {
+    "priority": "D",
+    "id": "Ellis Gen Rel Grav 24 1047 1992",
+    "stem": null,
+    "pdf": "NOT FOUND on arXiv (pre-arXiv / journal-only)",
+    "html": "",
+    "verified": "NOT FOUND \u2014 Greg may source"
+  },
+  {
+    "priority": "D",
+    "id": "Ellis Sumeruk Coule Hellaby CQG 9 1535 1992",
+    "stem": null,
+    "pdf": "NOT FOUND on arXiv (pre-arXiv / journal-only)",
+    "html": "",
+    "verified": "NOT FOUND \u2014 Greg may source"
+  },
+  {
+    "priority": "D",
+    "id": "Dray Manogue Tucker GRG 23 967 1991",
+    "stem": null,
+    "pdf": "NOT FOUND on arXiv (pre-arXiv / journal-only)",
+    "html": "",
+    "verified": "NOT FOUND \u2014 Greg may source"
+  }
+]

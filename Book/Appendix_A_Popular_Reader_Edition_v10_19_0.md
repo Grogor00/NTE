@@ -81,7 +81,7 @@ Bell's bound (2) and quantum mechanics' Tsirelson ceiling (2√2) are often trea
 
 The neutrino is the Standard Model's odd particle: tiny mass, feeble interactions, passes through Earth untouched.
 
-In NTE, every other massive species completed *Hopf-projection* at gauge birth — a topological lock to one orientation. The neutrino's lock did not finish because the Majorana particle–antiparticle binary is still unresolved topologically (not because the Yukawa coupling is "too small"). What survives is a chirality superposition spanning both orientations of the manifold's thickness.
+In NTE, every other massive species completed *Hopf-projection* at gauge birth — a topological lock to one orientation. The neutrino's lock was said not to have finished because the Majorana particle–antiparticle binary is still unresolved topologically. **The whole account is withdrawn** — the unresolved-neutrino ontology is not in the corpus, and the closing clause here, *a chirality superposition spanning both orientations*, is worse than stale: handedness is **definite**, and conflating the handedness axis with the conjugation axis is precisely the confusion Chapter 8 exists to undo. Read Chapter 8's two-axis split instead; this sentence is the misfiling it was written against.
 
 Why do weak experiments see only left-handed neutrinos? Each orientation samples the same underlying rhythm at opposite phase; our weak force catches the left-handed phase. Parity violation in the weak sector becomes a sampling asymmetry, not a brute fact.
 
@@ -91,9 +91,9 @@ That bilateral support makes the neutrino the backbone for cross-thickness gravi
 
 ## Bilateral Gravity — and an Open Question
 
-Matter in the conjugate orientation gravitates into ours through the neutrino bridge. That bilateral footprint is real in the framework's equations. **Whether it is the cold dark matter inferred from the microwave background is open** — not settled, and not claimed.
+An earlier edition said matter in the conjugate orientation gravitates into ours through the neutrino bridge, and that **the bilateral footprint is real in the framework's equations** — conceding only that its identity with the observed cold dark matter was open. **The concession was too narrow.** The neutrino bridge was the unresolved-neutrino ontology, which the corpus no longer carries, and κ₀ is not a coupling on any channel (Chapter 9 §4 carries the mark). There is no deposited footprint whose referent is open; there is no deposited footprint.
 
-**κ₀ = 3/√(4π) ≈ 0.846** is the deposited bilateral coupling — bare, from the unresolved neutrino's geometry on the three-sphere. **An algebraic amplifier that once produced κ ≈ 5.50 is withdrawn (2026-10-09):** it had no action behind it, and depositing 5.50 would invite the sky-match the corpus already disowned. Direct-detection nulls neither confirm nor refute the framework on the observed-CDM question, which remains open. A mass-dependent scatter pattern was once listed as a sharp test; with the mean withdrawn, only a bare averaging fall-off remains — not enough to stand alone.
+**κ₀ = 3/√(4π) ≈ 0.846** is a deposited **geometric identity** from the Hopf structure on the three-sphere. Earlier editions called it the *deposited bilateral coupling — bare, from the unresolved neutrino's geometry*: both the coupling reading and the unresolved-neutrino grounding are withdrawn (Chapter 9 §4 carries the mark). **An algebraic amplifier that once produced κ ≈ 5.50 is withdrawn (2026-10-09):** it had no action behind it, and depositing 5.50 would invite the sky-match the corpus already disowned. Direct-detection nulls neither confirm nor refute the framework on the observed-CDM question, which remains open. A mass-dependent scatter pattern was once listed as a sharp test; with the mean withdrawn, only a bare averaging fall-off remains — not enough to stand alone.
 
 ---
 
@@ -107,7 +107,7 @@ NTE locates the arrow in geometry: at **N_lock**, when gauge symmetry switched o
 
 ## Why Quantum Mechanics Is Geometry
 
-Quantum states live on a three-sphere with unobservable global phase. Quotienting phase via the Hopf fibration leaves probabilities on a two-sphere. The Born rule **P = |⟨ψ|φ⟩|²** is then the unique smooth, symmetric, normalised choice on that geometry — not an extra postulate smuggled in.
+Quantum states live on a three-sphere with unobservable global phase. Quotienting phase via the Hopf fibration leaves probabilities on a two-sphere. The Born rule **P = |⟨ψ|φ⟩|²** is then *a* smooth, symmetric, normalised choice on that geometry. Earlier editions said **the unique** such choice, and that it was therefore not an extra postulate. **Both halves are withdrawn:** a published family of functions meets the same three conditions, Gleason's theorem states its own exception at two dimensions, and what fixes the exponent is additivity over more outcomes than a qubit has, or Busch's effects — credited to them, and an input from outside this geometry. Chapter 6 carries the full retraction.
 
 The exponent is 2 because the defining constraint on complex amplitudes is quadratic. Recent technical work sharpens this once gauge birth activates the U(1) fibre; deriving complex structure from pre-birth real data without assuming $\mathbb{C}$ upfront remains open work.
 
@@ -123,7 +123,7 @@ Pre-birth content: topological spinor modes on S³ — seeds without mass, charg
 
 ## The Algebra of Creation
 
-Pure mathematics (Hurwitz) gives exactly four division algebras usable for quantum amplitudes: $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$, $\mathbb{O}$. Pre-temporal physics is octonionic (non-associative — no ordering of operations without time). When time orders operations, associativity forces a drop to quaternions; the residual symmetry is **SU(3) × SU(2) × U(1)** — the Standard Model gauge group. The detailed steps live in the technical corpus; the popular claim is structural: the SM group is what time *forces*, not an arbitrary dial.
+Pure mathematics (Hurwitz) gives exactly four division algebras usable for quantum amplitudes: $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$, $\mathbb{O}$. Pre-temporal physics is octonionic (non-associative — no ordering of operations without time). Earlier editions continued: when time orders operations, associativity forces a drop to quaternions, the residual symmetry is **SU(3) × SU(2) × U(1)**, and the popular claim is that *the SM group is what time forces*. **The descent is withdrawn** — no detailed steps live in the technical corpus, which is what an earlier edition promised here. The gauge group and the three-generation count are adopted from the division-algebra programme and credited to it; the cosmic timing story is not deposited.
 
 ---
 
@@ -143,7 +143,7 @@ Dark energy is a different story. The framework predicts *w* = −1 exactly — 
 | Observed cold dark matter | — | No deposit account | Open sector |
 | Neutrino nature | Majorana (no completed Hopf lock) | Neutrinoless double beta decay | Falsifiable |
 | Neutrino generations | Exactly 3 | No sterile fourth | Structural |
-| m_{ν₂} (solar leg, 8π branch) | ~0.00860 eV | √(Δm²_solar) ~0.00866 eV | Branch-contingent, not zero-parameter — 8π fits the solar level, 4π fits the ratio; no single M_R fits both |
+| ~~m_{ν₂} (solar leg, 8π branch)~~ | ~~~0.00860 eV~~ | √(Δm²_solar) ~0.00866 eV | **WITHDRAWN** — withdrawn with the Yukawa companion (Companion 13), which is not in the published deposit. Formerly filed as branch-contingent and not zero-parameter; now not a corpus claim at any register |
 | n_s | 0.9685 | 0.9649 ± 0.0042 | Consistent, not derived |
 | r (conditional reading) | ~4×10⁻³ | CMB-S4 / LiteBIRD | Conditional survivor |
 | Λ | Structural quietness; specific numerical calculation open | Precision cosmology | Open structural calculation |
@@ -155,9 +155,9 @@ Dark energy is a different story. The framework predicts *w* = −1 exactly — 
 | W_R boson | None | LHC nulls continue | Distinguishing |
 | Quark/lepton mass ratios | Not derived | Inherited like SM | Open |
 
-**The chord.** One heat-kernel reading on the universe-instrument's spectral triple yields a coherent set of structural results that stand or fall together: the bare coupling κ₀ (the amplifier that once produced κ ≈ 5.50 is withdrawn), the gauge-birth temperature, the Majorana and leptogenesis scales, the comoving-volume audit, and the structural cosmological-constant result — the fourth heat-kernel coefficient vanishes on this geometry, a₄ = 0, which is why Λ's suppression is structural rather than numeric. The framework makes no claim to a fixed tally of "notes"; the content is the coherence, not the count. Because a₄ = 0, an a₄-based derivation of the inflation tilt is *not* available — and native (n_s, r) are **withdrawn** anyway (|Φ_NTE| is not an inflaton; the origin sector is open). Chapter 12 develops the coherence; Appendix B carries the technical derivations.
+**The chord.** One heat-kernel reading on the universe-instrument's spectral triple yields a coherent set of structural results that stand or fall together: the bare coupling κ₀ (the amplifier that once produced κ ≈ 5.50 is withdrawn), the gauge-birth temperature, the Majorana and leptogenesis scales, the comoving-volume audit, and the structural cosmological-constant result. Note what that result does **not** rest on: the fourth heat-kernel coefficient vanishes on this geometry, a₄ = 0, but that zero is not why Λ's suppression is structural. The suppression acts on the leading extensive term, which a₄ never reaches, and it rests on an **adopted** unimodular constraint. The framework makes no claim to a fixed tally of "notes"; the content is the coherence, not the count. Because a₄ = 0, an a₄-based derivation of the inflation tilt is *not* available — and native (n_s, r) are **withdrawn** anyway (|Φ_NTE| is not an inflaton; the origin sector is open). Chapter 12 develops the coherence; Appendix B carries the technical derivations.
 
-For the Λ note in lay terms: the framework first removes the catastrophic vacuum term by the volume constraint, then keeps the small spectral leftover. The structural-quietness account — the catastrophe is forbidden by the instrument's geometry — is what the framework holds. A specific numerical value for the residual at independent precision is open work; the calculation requires deriving the framework's coupling β_NTE from geometry alone, and that derivation is among the framework's open structural items.
+For the Λ note in lay terms: the framework removes the catastrophic vacuum term by **adopting** the unimodular volume constraint — credited machinery from the trace-free-gravity literature, not something the framework's geometry was shown to supply — and then keeps the small spectral leftover. The structural-quietness account — the catastrophe is forbidden by the instrument's geometry — is what the framework holds. A specific numerical value for the residual at independent precision is open work; the calculation requires deriving the framework's coupling β_NTE from geometry alone, and that derivation is among the framework's open structural items.
 
 ---
 
@@ -176,8 +176,8 @@ At birth itself, clocks must not be mixed: thermal Friedmann scale at ~10³² K;
 Several foundations have tightened without withdrawing the headline predictions:
 
 - Bilateral gravity aims at a single action (Janus action); deposited coupling is κ₀; amplifier / 5.50 withdrawn.
-- A coherent set of structural results reads from one heat-kernel computation on the same geometric object — the bare coupling, the gauge-birth temperature, the Majorana scales, the volume audit, and the structural cosmological-constant result (a₄ = 0) — with no fixed tally claimed.
-- Λ's structural quietness stands: the loud vacuum term is removed by the volume constraint, and the universe-instrument's geometry forbids the catastrophe at the structural level. A specific numerical value for the residual is open work — the calculation requires deriving the framework's coupling β_NTE from geometry alone.
+- A coherent set of structural results reads from one heat-kernel computation on the same geometric object — κ₀ as a geometric identity, the gauge-birth temperature, the neutrino mass scales graded as pathways rather than results, the volume audit, and the structural cosmological-constant result — with no fixed tally claimed. The Λ result is **not** the a₄ = 0 fact; a₄ = 0 belongs to the spectral index's story, and the Λ suppression rests on an adopted unimodular constraint that acts on the leading term instead.
+- Λ's structural quietness stands at the **adopted** register: the loud vacuum term is removed by the unimodular volume constraint, which the framework adopts with credit rather than derives, and whose grounding in the framework's own finite algebra the corpus records as an **open question** — Companion 12 poses it explicitly, and an earlier draft of this line said the corpus had *not posed* it, which is a different and false state of affairs. A specific numerical value for the residual is open work — the calculation requires deriving the framework's coupling β_NTE from geometry alone.
 - The Majorana–Dirac duality fixes the *shape* of the neutrino mass ratio. The sub-percent solar-leg figure (~0.7%) holds only on the 8π branch of an open normalisation choice — it is branch-contingent, not parameter-free — and the same single mass scale overshoots the atmospheric leg by ≈1.5×. One M_R cannot fit both legs at sub-1%; the ratio shape and the trade-off are the genuine content.
 
 Still open: the full SM mass hierarchy, first-generation neutrino Yukawa, M_R on the heat-kernel route, the cosmological origin sector (native n_s, r withdrawn), observed cold dark matter, strong-field gravity near horizons, and deriving β_NTE without observational anchoring.
@@ -188,7 +188,7 @@ Still open: the full SM mass hierarchy, first-generation neutrino Yukawa, M_R on
 
 - Specific quark and charged-lepton masses (ontology at gauge birth, numbers still inherited).
 - Full neutrino mass matrix beyond m_{ν₂}, including the open atmospheric-leg tension.
-- Leptogenesis scale M₁ for η magnitude (existence zero-parameter via |δ_J|=π/2≠0; absolute sign a free within-sector CP-parity).
+- ~~Leptogenesis scale M₁ for η magnitude (existence zero-parameter via |δ_J|=π/2≠0)~~ — **withdrawn**: the geometric M₁ is not deposited, and |δ_J| = π/2 is carried in Part 2 as a magnitude of **structural consistency at order unity with the sign free**, explicitly *not* a zero-parameter prediction. The absolute sign remains a free within-sector CP-parity.
 - Residual lithium-7 factor (~1.58× after cross-thickness correction, not fully closed).
 - Strong-field gravity and horizons beyond static weak-field sign-off.
 

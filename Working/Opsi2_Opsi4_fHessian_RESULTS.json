@@ -1,14 +1,14 @@
 {
   "n_control": 40,
-  "frozen_g_only_median_defect": 2.3592239273284576e-16,
+  "frozen_g_only_median_defect": 2.7755575615628914e-16,
   "n_full": 40,
-  "full_median_defect": 0.17213192083195888,
+  "full_median_defect": 0.12113387614459148,
   "n_identity": 40,
-  "identity_median_rel_residual": 1.057043420910219,
+  "identity_median_rel_residual": 0.8854711804096103,
   "n_live": 40,
-  "live_g_only_median_defect": 0.0013650566187831947,
+  "live_g_only_median_defect": 0.0005241382757814605,
   "n_eq10": 40,
-  "fD_asymmetry_median_rel": 0.23477974400100576,
+  "fD_asymmetry_median_rel": 4.973712499586838e-16,
   "controls_pass": true,
   "outcome": "survives"
 }

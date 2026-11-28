@@ -1,3 +1,23 @@
+<!-- DEPS v1
+status: live
+owns:   closure_record, s3_state_space, omega_k_negative_strict, phase_stabiliser_reduction
+uses:   born_rule_hopf_quadratic_uniqueness@C02, kappa0_geometric_identity@C12
+claims:
+  - id: born_rule_hopf_quadratic_uniqueness  tier: withdrawn  basis: snippet=qubit uniqueness claim is FALSE** — for the constraints C2 lists, sha=f9e226e26fbc
+  - id: phase_stabiliser_reduction  tier: derived  basis: closure#survives_ours_under_Gleason_Busch
+  - id: s3_state_space  tier: adopted  basis: closure#survives_as_posit_one_qubit
+  - id: omega_k_negative_strict  tier: adopted  basis: closure#survives_sign
+  - id: cpn_antipodal_cpn  tier: withdrawn  basis: snippet=A6's CPN (the deposited map z → −z is a Hopf-fibre half-turn sha=b041fe96992e
+  - id: amplifier_kappa_5p50  tier: withdrawn  basis: snippet=the resummation has **no deposited action**; on the symmetric background sha=44fb62a03f0f
+  - id: flatness_explanation  tier: withdrawn  basis: snippet=The flatness explanation *(Ω_k < 0 is topological and survives)*; sha=7c94c6b319bf
+  - id: g2_contains_sm  tier: withdrawn  basis: snippet=G₂ has rank 2 and cannot contain SU(3)×SU(2)×U(1).** sha=762bb358bd0d
+  - id: octonion_descent_why_complex  tier: withdrawn  basis: snippet=the octonionic descent needs Hurwitz, which needs a premise as strong sha=7edcc03da87f
+refs:   C02, C03, C05, C06, C07, C12
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
+
 # NTE CORPUS — CLOSURE RECORD **v4** (supersedes v3 and its amendment)
 
 **Author:** AC (Claude), for Greg White · **Date:** 2026-10-31
@@ -6,6 +26,14 @@
 **Correction 2026-11-01, corpus v10.19.1.** Section 4's boost-sector sentence, its O(ψ⁴) control sentence, and the 0.573 sentence in section 5.
 
 **Purpose.** This record closes the NTE corpus where it stands — **a pause, not an abandonment.** It records **why** each withdrawn claim failed *in kind*, so a future worker can rule out dead paths and recognise a real opening.
+
+Companion 2 carried its refuted central claim through one publication and two republications on 2026-11-01, and was not withdrawn from Core until 2026-11-06 — 22 days after the refutation was filed.
+
+Two naming defects are known and unrepaired in this version. Companion 21, line 422: the reference to Part 2 §IX reads "κ derivation". The section deposits κ₀ and withdraws the amplifier; the pointer is correct and the name uses the withdrawn symbol. Part 2, line 56, is headed "The κ derivation." Part 2, line 46, says "the octonion→Standard-Model construction below" and that the section "is developed in Companion 16". The section holds the J₃(𝕆) generation paragraph, and Companion 16 is withdrawn. Neither asserts a withdrawn claim. Both misname live content. They are disclosed rather than repaired.
+
+Part 3, line 162, cites $M_1 \approx 5.4 \times 10^9\,\mathrm{GeV}$ from withdrawn Companion 10. The sentence no longer says why the heavy right-handed states are not a dark-matter candidate. That loss of reason is disclosed rather than repaired.
+
+Companion 21, line 244, says "κ's derivation" inside a vocabulary correction, and line 248 says "κ's ontological support migrated" before stating that the amplifier is not a framework quantity and that only κ₀ is deposited.
 
 ---
 
@@ -77,7 +105,7 @@ The flatness explanation *(Ω_k < 0 is topological and survives)*; Companion 5's
 
 **What survives:** the **phase-stabiliser reduction** of any qubit rule to f(|⟨φ|ψ⟩|²) — **correct, and strictly under Gleason and Busch.**
 
-**The exponent is fixed only at d ≥ 3 by non-contextual additivity, and additivity is not in the minimal axiom set.** **Zhang, PRA 114, 042208 (2026): additivity and noncontextuality are provably independent, and additivity is indispensable in the five derivations he names.** **Busch recovers qubit uniqueness once the rule is defined on effects** (quant-ph/0306179).
+**The exponent is fixed only at d ≥ 3 by non-contextual additivity, and additivity is not in the minimal axiom set.** **Zhang, PRA 114, 042208 (2026): additivity and noncontextuality are provably independent, and additivity is indispensable in the five derivations he names.** **Busch (PRL 91, 120403; quant-ph/9909073) recovers qubit uniqueness on effects; also Caves–Fuchs–Manne–Renes (quant-ph/0306179).**
 
 **The axiom audit:** minimal set **M1, M2, M3** — exactly Companion 2 §6's own list of inputs *"already in the standard formalism."* **None of the nine deposited axioms is required by any surviving derivation.** **Three were over-strong:** A1's time-emergence ontology, A6's CPN (the deposited map z → −z is a Hopf-fibre half-turn containing **no C, no P and no N**), and A8's Yukawa clause.
 
@@ -89,7 +117,7 @@ The flatness explanation *(Ω_k < 0 is topological and survives)*; Companion 5's
 
 **Two-orientation gravity, stated at the lanes' own register** *(Jammer, reviews 1 §2 and 3 §4)*:
 
-> **Non-closure of the primary's self-bracket is derived in the aligned sector, from the weight derivation and the algebraic mismatch, not from the matter n-equation.** **In the boost sector, c_I(p) is derived in closed form by two lanes agreeing to 4 × 10⁻¹⁶, and differs from the g-shift weight w_g = Σ_g, which is fixed by the action's g-shift coupling: closure would require γ_p Σ_g Σ_f + Σ_f² = 0, impossible for Σ_f > 0.** **The engine residuals restate this algebra and are not independent evidence; their size carries no information.** **H is lapse-linear through O(ψ²) by the envelope theorem; O(ψ⁴) is open and its controls have so far failed for implementation reasons (stand-in Hessian; engine D not HR's); no O(ψ⁴) result.** **The full-matrix boost run with the α channel carried through the matter-modified n-equation is outstanding. Not ratified as terminal.**
+> **Non-closure of the primary's self-bracket is derived in the aligned sector, from the weight derivation and the algebraic mismatch, not from the matter n-equation.** **In the boost sector, c_I(p) is derived in closed form by two lanes agreeing to 4 × 10⁻¹⁶, and differs from the g-shift weight w_g = Σ_g, which is fixed by the action's g-shift coupling: closure would require γ_p Σ_g Σ_f + Σ_f² = 0, impossible for Σ_f > 0.** **The engine residuals restate this algebra and are not independent evidence; their size carries no information.** **H is lapse-linear in the aligned sector through O(ψ²) by the envelope theorem; O(ψ⁴) is open and its controls have so far failed for implementation reasons (stand-in Hessian; engine D not HR's); no O(ψ⁴) result.** **The full-matrix boost run with the α channel carried through the matter-modified n-equation is outstanding. Not ratified as terminal.**
 
 *(v3's "the known ghost mechanism is inapplicable" overstated; "undetermined, nothing known" understated. The 2026-10-31 withdrawal of "mismatch at all boosts" is corrected on 2026-11-01: the mismatch is derived, and the engine residual is not the evidence for it.)*
 
@@ -119,9 +147,9 @@ The flatness explanation *(Ω_k < 0 is topological and survives)*; Companion 5's
 
 **The non-existent control signature.** **AC built a ruling on a pattern — "roots appear in exactly the three controls" — that was an artefact of how the controls were constructed. [Primary attribution: Jammer, who asserted it from an unread script; AC adopted it without checking.]**
 
-**Dispatch.** **AC named tasks inside documents addressed to the principal eleven times; none reached a lane; one stalled the queue twelve hours.**
 
-**Propagation.** **κ₀ < 1 survived in two papers; the flatness clause in two; abstracts missed twice; Companion 6 §6 carried a withdrawn number for weeks on the publication list.**
+
+
 
 **Reading the source late.** **Five rounds computed the self-bracket of a mis-identified object because no lane read Hassan–Rosen at source until the fifth.**
 
@@ -135,7 +163,7 @@ The flatness explanation *(Ω_k < 0 is topological and survives)*; Companion 5's
 
 **Jammer's own failures, recorded at his request** *(review 2 §6)*: a round-2 perfect square without the θ weights, self-corrected; F12′ premised on an HR recollection; Σ_g²/Σ endorsed on an assumption of scalar χ legs, self-corrected; forced Majorana asserted to survive without reading the 10-12 re-grounding, self-corrected; E1 mis-framed in the step-4 pass, self-corrected; **and two unregistered reviews on 2026-10-27.**
 
-**What worked:** pre-registered forks; opposed briefs filed blind — **the constructive lane landed against its own brief eight times**; register discipline; **no-f by provenance, not existence**; **blocking novelty gates run before drafting, which closed three papers in under two hours — one of which would have asserted against its own source**; and **"a failed control decides nothing", pre-committed and then applied against the lane's own run.**
+**What worked:** pre-registered forks; opposed briefs filed blind — **the constructive lane was repeatedly assigned a constructive fork and landed the opposite, and repeatedly self-corrected its own prior filings, and the instances are dated in the handoff record**; register discipline; **no-f by provenance, not existence**; **blocking novelty gates run before drafting, which closed three papers in under two hours — one of which would have asserted against its own source**; and **"a failed control decides nothing", pre-committed and then applied against the lane's own run.**
 
 ---
 

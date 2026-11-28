@@ -3,6 +3,17 @@ title: "CLFV amplitude ratio A(μ→eγ)²/A(τ→eγ)² = tan²θ₂₃ from R-
 author: "G. White"
 date: "2026-10-06 (v10.19.0) — pre-campaign; read and found clean"
 ---
+<!-- DEPS v1
+status: live
+owns:   clfv_amplitude_ratio
+uses:   
+claims:
+  - id: clfv_amplitude_ratio  tier: soft  basis: C18#PASS_condition_M3m3
+refs:   C10
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
 
 > **Status.** Corpus v10.19.0 · last ratified change pre-campaign; read and found clean
 > Canonical source: `Core_Papers\`. Open items affecting this paper: none.

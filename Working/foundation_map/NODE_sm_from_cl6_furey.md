@@ -12,4 +12,4 @@
 | **status** | established as published constructions; interpretational status framework-level |
 | **verified** | Cursor Main, 2026-10-16 — arXiv HTML/PDF fetched for 1910.08395 and 2003.08814; `verified: YES` for the split colour/EW sourcing claim. |
 
-**Edges:** `is-compatible-with` `g2_cannot_contain_sm`. Answers Jammer’s “where do SU(2)_L and U(1)_Y come from in the literature?”
+**Edges:** `is-compatible-with` `g2_cannot_contain_sm`.

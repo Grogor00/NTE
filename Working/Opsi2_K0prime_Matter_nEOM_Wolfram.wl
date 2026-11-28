@@ -11,13 +11,16 @@ matrixSqrtSPD[A_] := Module[{S, e, v},
   Transpose[v].DiagonalMatrix[Sqrt[e]].v
 ];
 
-DOfN[gamma_, f3_, n_] := Module[{x, Q, inside},
+DOfN[gamma_, f3_, n_] := Module[{x, Q, inside, R},
   x = 1. - n.f3.n;
   If[x <= 1.*^-12, Return[$Failed]];
   Q = x IdentityMatrix[3] + KroneckerProduct[n, f3.n];
   inside = Inverse[gamma].f3.Q;
-  inside = (inside + Transpose[inside])/2;
-  matrixSqrtSPD[inside].Inverse[Q]
+  R = MatrixPower[inside, 1/2];
+  If[Max[Abs[Im[R]]] > 1.*^-8, Return[$Failed]];
+  R = Re[R];
+  If[Min[Re[Eigenvalues[R]]] < -1.*^-8, Return[$Failed]];
+  R.Inverse[Q]
 ];
 
 randomSPD[] := Module[{A},

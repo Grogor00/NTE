@@ -1,0 +1,60 @@
+{
+  "n": 40,
+  "equation": "script p_equation at (N,L)=(1,1); real part; partial_k psi replaced by q_k psi, no factor i",
+  "solver_in_the_run": "undamped Gauss-Newton, one seed, 20 steps, no line search, no bounds",
+  "undamped_median_final_residual": 2.175005219432244,
+  "undamped_median_abs_p": 2153.9229280729332,
+  "undamped_max_abs_p": 142473.83164341928,
+  "grid_unit_cube_5cubed_median_min_residual": 1.6729754275116457,
+  "grid_draws_where_a_component_excludes_zero": 40,
+  "damped_starts": "original seed and the origin, backtracking",
+  "damped_hits_below_1e-8": 0,
+  "damped_median_best_residual": 0.7727028400469005,
+  "eight_draws_median_min_residual_on_sphere": {
+    "0.5": 2.555133672952122,
+    "1.0": 1.9820233213283114,
+    "2.0": 1.4512541542297037,
+    "4.0": 1.073031916200585,
+    "8.0": 0.8231839926967185,
+    "16.0": 0.7112371073962043,
+    "32.0": 0.6266727706964605,
+    "64.0": 0.5837953216240424,
+    "256.0": 0.553413935516649,
+    "1024.0": 0.5486958575626432
+  },
+  "eight_draws_script_versus_plane_wave": [
+    {
+      "script_q": 1.4585409577242392,
+      "plane_wave_iq": 0.29337173874192296
+    },
+    {
+      "script_q": 1.6940070339616113,
+      "plane_wave_iq": 0.5988337535277544
+    },
+    {
+      "script_q": 1.804390784714422,
+      "plane_wave_iq": 0.4781472126991474
+    },
+    {
+      "script_q": 5.273891113671311,
+      "plane_wave_iq": 1.4060312960477497
+    },
+    {
+      "script_q": 1.545587617234278,
+      "plane_wave_iq": 0.32545777504567097
+    },
+    {
+      "script_q": 1.4877036969488557,
+      "plane_wave_iq": 0.07937191530134158
+    },
+    {
+      "script_q": 0.7423826525155657,
+      "plane_wave_iq": 0.3232594472631216
+    },
+    {
+      "script_q": 0.802298868918421,
+      "plane_wave_iq": 0.36087754178103093
+    }
+  ],
+  "gravity_p_derivative_in_the_script": "identically zero; Eg and Ef do not depend on p"
+}

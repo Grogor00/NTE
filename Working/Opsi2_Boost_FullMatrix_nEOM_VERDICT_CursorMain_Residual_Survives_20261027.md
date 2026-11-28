@@ -1,5 +1,7 @@
 # Boost full-matrix n-equation — verdict
 
+**Superseded** by `Working\Opsi2_Boost_FullMatrix_nEOM_VERDICT_REISSUED_CursorMain_Gates_False_Gate_Misspecified_20261027.md`. The JSON flags `controls_pass: false` and `residual_survives_boost_nEOM: false` are stated there. This file is the first write-up.
+
 **Lane result. Not a ratification.** Posteriors held: G-1 0.20 · G-2 0.35 · G-3 0.10 · G-4 0.35. No Core.
 
 **Run:** `Working\Opsi2_Boost_FullMatrix_nEOM_PARALLEL_CursorMain.py`  

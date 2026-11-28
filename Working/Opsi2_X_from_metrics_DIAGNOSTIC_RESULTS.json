@@ -1,0 +1,15 @@
+{
+  "spd_live_X2_median": 1.3312108328486476e-15,
+  "spd_live_n": 40,
+  "spd_live_dropped": 0,
+  "spd_principal_X2_median": 1.2972304337875613e-15,
+  "spd_principal_n": 40,
+  "spd_live_vs_principal_median": 1.1781657704693789e-15,
+  "spd_agree_n": 40,
+  "aniso_live_X2_median": 0.47318547293313057,
+  "aniso_live_n": 39,
+  "aniso_live_dropped": 1,
+  "aniso_principal_X2_median": 4.695880156940393e-16,
+  "aniso_principal_n": 40,
+  "verdict": "inert on symmetric metrics; defect on the non-symmetric argument"
+}

@@ -1,0 +1,11 @@
+# Proposed store entry. Not written into the frozen seed.
+
+The seed `Working/core_deps/DEPS_SEED.yaml` is frozen (`# frozen: 2026-11-14`). This row is the entry AC adopted. It is not in the seed, and the store was not rebuilt.
+
+```yaml
+- id: no_pretemporal_ew_doublet
+  tier: derived
+  basis: snippet=Thus *every* Standard-Model gauge boson — photon, gluons, W/Z — comes into existence only with $t$.
+  where: Core_Papers/NTE_v10_19_0_Part2_Structure.md §8.1
+  note: No pre-t SU(2)_L × U(1)_Y doublet. The support is §8.1, not the octonionic construction and not Companion 16.
+```

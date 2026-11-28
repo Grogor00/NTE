@@ -1,0 +1,7 @@
+{
+	"hf_symmetric":true,
+	"S_equals_Ad":true,
+	"X2_equals_target":true,
+	"numeric_max_residual":2.5954361589860098e-15,
+	"numeric_under_1e-8":true
+}

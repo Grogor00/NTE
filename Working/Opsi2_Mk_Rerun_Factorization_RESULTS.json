@@ -1,0 +1,8 @@
+{
+  "f_current_independent_of_gamma_p": true,
+  "multiplier_numerator_degree": 1,
+  "multiplier_denominator_degree": 0,
+  "linear_in_multipliers_at_fixed_p": true,
+  "n": 40,
+  "median_rel_residual_of_Mk_after_dCdp": 0.6176212008738393
+}

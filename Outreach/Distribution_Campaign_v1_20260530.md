@@ -1,6 +1,8 @@
+**INACTIVE since 2026-05-30.** Its claim that Part 1 predicts κ ≈ 5.50 is withdrawn. Do not reactivate without a fresh review against the live corpus.
+
 # NTE Distribution Campaign v1
 
-**Status:** Active — post-Zenodo publication  
+**Status:** Inactive since 2026-05-30. Do not reactivate without a fresh review against the live corpus.  
 **Author:** G. White  
 **Date:** 2026-05-30  
 

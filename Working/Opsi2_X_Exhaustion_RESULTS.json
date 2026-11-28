@@ -1,0 +1,47 @@
+{
+  "A_wolfram": {
+    "symmetric_identity_zero": true,
+    "nonsymmetric_identity_zero": false,
+    "legal_S_equals_Ad": true,
+    "legal_X2_equals_target": true
+  },
+  "B_replay_fresh": {
+    "burn_k0": false,
+    "trial": 0,
+    "hf_symmetric": false,
+    "least_eig": -0.6401776047508301,
+    "filed": -0.05567355,
+    "rel_to_filed": 10.498774638061164
+  },
+  "B_replay_after_k0": {
+    "burn_k0": true,
+    "trial": 27,
+    "hf_symmetric": false,
+    "least_eig": -0.055673551520747246,
+    "filed": -0.05567355,
+    "rel_to_filed": 2.7315435128726144e-08
+  },
+  "C_legal_anisotropic": {
+    "live_X2_median": 1.3487095456959752e-15,
+    "live_n": 40,
+    "live_dropped": 0,
+    "principal_X2_median": 1.2194337400461514e-15,
+    "principal_n": 40,
+    "agree_median": 1.1961639828348643e-15,
+    "agree_n": 40,
+    "both_metrics_symmetric_spd": true
+  },
+  "D_round5_spd": {
+    "X2_median": 5.248672873376598e-16,
+    "n": 40,
+    "dropped": 0,
+    "vs_principal_median": 6.011057026848256e-16,
+    "agree_n": 40
+  },
+  "E_round5_illegal": {
+    "X2_vs_Xd2_median": 3.079420600213837e-16,
+    "n": 40,
+    "dropped": 0,
+    "hf_symmetric": false
+  }
+}

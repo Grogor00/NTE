@@ -12,4 +12,4 @@
 | **status** | established as a framework; phenomenology open |
 | **verified** | Cursor Main, 2026-10-18 — arXiv:1109.3515 fetched; ghost-free bimetric construction confirmed at abstract/intro strength; $\beta_n$ are free model parameters. `verified: YES`. |
 
-**Edges:** `is-compatible-with` single-metric GR limit. `assumes`-constraint from `doubly_coupled_bd_ghost` for matter.
+**Edges:** `is-compatible-with` single-metric GR limit. `assumes`-constraint from `doubly_coupled_bd_ghost` for matter. `speculative` → `bft_cpt_universe` (two-sector cosmologies; not an identification and not a matter-coupling result).

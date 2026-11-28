@@ -1,0 +1,19 @@
+{
+  "hermitian_iq_real_part_one_check": 0.0,
+  "n_frozen": 40,
+  "frozen_g_only_median_defect": 0.00013061802459940486,
+  "n_live_g": 40,
+  "live_g_only_median_defect": 0.0011703788866179177,
+  "n_no_kin": 40,
+  "no_kinetic_median_defect": 0.1688789511906133,
+  "n_full": 40,
+  "full_median_defect": 0.1462826126601955,
+  "n_f_primary": 40,
+  "f_primary_median_defect": 0.2841924819501347,
+  "role_ratio": null,
+  "n_factor": 40,
+  "f_leg_factor_median_rel_residual": 3.317796150115688e-16,
+  "controls_pass": false,
+  "outcome": "no decision",
+  "k5_outcome": "no decision"
+}

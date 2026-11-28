@@ -12,4 +12,4 @@
 | **status** | established within stated spectral triples; scope-bound |
 | **verified** | Cursor Main, 2026-10-27 — both HTML primaries fetched. `verified: YES`. |
 
-**Edges:** `gap-between` vs `unimodular_trace_free` (different Λ strategies). `is-compatible-with` almost-commutative SM reconstructions.
+**Edges:** `gap-between` vs `unimodular_trace_free` (different Λ strategies). `is-compatible-with` almost-commutative SM reconstructions. `speculative` → `sm_from_cl6_furey` (algebraic standard-model constructions; not the same derivation). `speculative` → `bft_cpt_universe` (cosmological frameworks; neither derives the other).

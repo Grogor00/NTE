@@ -15,6 +15,7 @@ from __future__ import annotations
 import json
 import numpy as np
 from numpy.linalg import inv, det, norm, eigvalsh, matrix_power
+from scipy.linalg import sqrtm
 
 # ---------- HR building blocks ----------
 
@@ -28,6 +29,18 @@ def matrix_sqrt_spd(A: np.ndarray) -> np.ndarray:
     return np.real(V @ np.diag(np.sqrt(w)) @ inv(V))
 
 
+def principal_sqrt(M: np.ndarray) -> np.ndarray:
+    R = sqrtm(M)
+    if np.iscomplexobj(R):
+        if float(np.max(np.abs(np.imag(R)))) > 1e-8:
+            raise ValueError("complex")
+        R = np.real(R)
+    ev = np.linalg.eigvals(R)
+    if float(np.min(np.real(ev))) < -1e-8:
+        raise ValueError("not principal")
+    return np.real_if_close(R, tol=1e8).astype(float)
+
+
 def X_from_metrics(hg: np.ndarray, hf: np.ndarray) -> np.ndarray:
     return matrix_sqrt_spd(inv(hg) @ hf)
 
@@ -39,11 +52,9 @@ def D_of_n(gamma: np.ndarray, f3: np.ndarray, n: np.ndarray) -> np.ndarray:
     if x <= 1e-12:
         raise ValueError(f"x={x} not positive")
     Q = x * np.eye(3) + np.outer(n, f3 @ n)
-    # D = sqrt(gamma^{-1} f Q) Q^{-1}
+    # D = sqrt(gamma^{-1} f Q) Q^{-1}, principal square root, no plain symmetrization
     inside = inv(gamma) @ f3 @ Q
-    # symmetrize mild numerical noise
-    inside = 0.5 * (inside + inside.T)
-    return matrix_sqrt_spd(inside) @ inv(Q)
+    return principal_sqrt(inside) @ inv(Q)
 
 
 def n_minimal(f3: np.ndarray, R_g: np.ndarray, det_gamma: float, m: float = 1.0) -> np.ndarray:

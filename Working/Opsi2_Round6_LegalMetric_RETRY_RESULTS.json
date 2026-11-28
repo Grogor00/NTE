@@ -1,0 +1,62 @@
+{
+  "seed": 20261101,
+  "repairs": {
+    "drop": {
+      "mode": "drop",
+      "dropped": 0,
+      "gate_hf_all_symmetric": true,
+      "gate_X2_median": null,
+      "gate_vs_principal_median": null,
+      "gate_n": 0,
+      "gate_pass": true,
+      "legal_bucket": {
+        "n": 0,
+        "median_reported": false
+      },
+      "spd_bucket": {
+        "n": 80,
+        "median_reported": true,
+        "fraction_cancel_alpha1": 0.0,
+        "fraction_cancel_fit": 0.0,
+        "median_rel_alpha1": 0.9549340978423979,
+        "median_rel_fit": 0.8693538328574005,
+        "median_ang_deg": 52.881415052459815
+      }
+    },
+    "legal": {
+      "mode": "legal",
+      "dropped": 0,
+      "gate_hf_all_symmetric": true,
+      "gate_X2_median": 1.3744133237555638e-15,
+      "gate_vs_principal_median": 1.4922645709873723e-15,
+      "gate_n": 27,
+      "gate_pass": true,
+      "legal_bucket": {
+        "n": 27,
+        "median_reported": true,
+        "fraction_cancel_alpha1": 0.0,
+        "fraction_cancel_fit": 0.0,
+        "median_rel_alpha1": 0.9951034070098843,
+        "median_rel_fit": 0.9862078011731545,
+        "median_ang_deg": 68.89356723412065
+      },
+      "spd_bucket": {
+        "n": 53,
+        "median_reported": true,
+        "fraction_cancel_alpha1": 0.0,
+        "fraction_cancel_fit": 0.0,
+        "median_rel_alpha1": 0.9672848845016923,
+        "median_rel_fit": 0.9029933569586935,
+        "median_ang_deg": 56.67656231915918
+      }
+    }
+  },
+  "posteriors_held": {
+    "G1": 0.2,
+    "G2": 0.35,
+    "G3": 0.1,
+    "G4": 0.35
+  },
+  "chi_cross": "uncomputed",
+  "live_X_patched": false
+}

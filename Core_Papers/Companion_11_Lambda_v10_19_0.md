@@ -3,6 +3,17 @@ title: "The cosmological constant in NTE: unimodular suppression on a boundary-o
 author: "Gregory Lyndon White"
 date: "2026-10-06 (v10.19.0)"
 ---
+<!-- DEPS v1
+status: live
+owns:   lambda_unimodular
+uses:   
+claims:
+  - id: octonion_descent_why_complex  tier: withdrawn  basis: snippet=× S¹ base with an octonionic finite part. The unimodular projection is sha=e59681754bf1
+refs:   
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
 
 > **Status.** Corpus v10.19.0 · last ratified change 2026-10-06 · grade adopted 2026-09-30; reference-4 mimetic reword 2026-10-06
 > Canonical source: `Core_Papers\`. Open items affecting this paper: adopted-not-derived; Buchmüller–Dragon and Henneaux–Teitelboim are unfetched and are not premises.
@@ -100,7 +111,7 @@ What this paper does not offer — and does not pretend to offer — is a falsif
 1. A. H. Chamseddine and A. Connes, "The Spectral Action Principle," Commun. Math. Phys. **186**, 731 (1997); "Why the Standard Model," J. Geom. Phys. **58**, 38 (2008) [arXiv:0706.3688]; "Noncommutative Geometry as a Framework for Unification of all Fundamental Interactions including Gravity," Fortsch. Phys. **58**, 553 (2010) [arXiv:0812.0165].
 2. D. V. Vassilevich, "Heat kernel expansion: user's manual," Phys. Rep. **388**, 279 (2003) — Seeley–DeWitt coefficients a₀, a₂, a₄.
 3. W. Buchmüller and N. Dragon, "Einstein gravity from restricted coordinate invariance," Phys. Lett. B **207**, 292 (1988); M. Henneaux and C. Teitelboim, "The cosmological constant and general covariance," Phys. Lett. B **222**, 195 (1989) — unimodular / trace-free gravity and the vacuum's non-gravitation (**adopted and credited** as C11's mechanism).
-4. A. H. Chamseddine, A. Connes and V. Mukhanov, "Geometry and the quantum: basics," JHEP **12**, 098 (2014) [arXiv:1409.2471] — volume quantisation / higher-degree Heisenberg relation as the Chamseddine–Connes route to unimodularity; **candidate grounding for NTE, not shown** (requires M₂(ℍ) ⊕ M₄(ℂ); NTE's finite algebra is 𝕆 ⊕ 𝕆). The same paper obtains mimetic dark matter from a **separate, optional** three-dimensional volume condition, applied after Wick rotation — not from the four-dimensional quantisation that yields unimodularity. **The two can be taken independently.** Spine hazard **if that second condition is ever adopted**, since a second dark-matter component would put κ's zero-parameter handle at risk.
+4. A. H. Chamseddine, A. Connes and V. Mukhanov, "Geometry and the quantum: basics," JHEP **12**, 098 (2014) [arXiv:1409.2471] — volume quantisation / higher-degree Heisenberg relation as the Chamseddine–Connes route to unimodularity; **candidate grounding for NTE, not shown** (requires M₂(ℍ) ⊕ M₄(ℂ); NTE's finite algebra is 𝕆 ⊕ 𝕆). The same paper obtains mimetic dark matter from a **separate, optional** three-dimensional volume condition, applied after Wick rotation — not from the four-dimensional quantisation that yields unimodularity. **The two can be taken independently.**
 5. V. Jiroušek, "Unimodular approaches to the cosmological constant problem," arXiv:2301.01662 (2023) — old-problem resolution conditional on a global four-volume constraint in the initial-data class.
 6. NTE corpus, Part 1 (Foundations) §II (boundary-only surface ontology); Part 2 (structure) and Part 3 (accounting) — the cosmological-constant treatment this companion expands.
 7. The heat-kernel spectral action on S³ × S¹ × (𝕆 ⊕ 𝕆) and the trace-anomaly result — a₄ = 0 on the canonical substrate via −18 C² + 11 E₄ = 0.

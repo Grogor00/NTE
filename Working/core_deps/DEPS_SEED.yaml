@@ -1,0 +1,521 @@
+# frozen: 2026-11-14
+# One row inserted 2026-11-26 by the ratified cut: no_pretemporal_ew_doublet, on Part 2.
+# Seed for DEPS v1 headers. Generator writes these into files; the files then own the truth.
+# status: live | withdrawn
+# Tiers: derived|inherited|adopted|conjecture|withdrawn|UNSET|soft|stands
+# stands = this file's sentence is retained. It is not a second global tier, and shared-id conflict ignores it.
+# After Jammer 2026-11-07 attack: C02-only test rejected; re-home survivors out of C5; Parts claims populated.
+
+Working/WITHDRAWN_NOT_CORE_Companion02_BornRule_Hopf_20261106.md:
+  status: withdrawn
+  owns: [born_rule_hopf_quadratic_uniqueness]
+  uses: []
+  claims:
+    - id: born_rule_hopf_quadratic_uniqueness
+      tier: withdrawn
+      basis: snippet=Only one function satisfies all three: P(↑) = |z₁|². sha=ffc2f4d97020
+    - id: phase_stabiliser_reduction
+      tier: derived
+      basis: WITHDRAWN_C02#survives
+  refs: [C01, C06, Gleason1957, Busch2003, Zhang2026]
+
+Core_Papers/Companion_01_Entanglement_v10_19_0.md:
+  status: live
+  owns: [entanglement_single_object]
+  uses: []
+  claims:
+    - id: entanglement_single_object
+      tier: derived
+      basis: C01#abstract
+  refs: [C02, C06]
+
+Core_Papers/Companion_03_Quantisation_v10_19_0.md:
+  status: live
+  owns: []
+  uses: [s3_state_space@closure_record, born_rule_hopf_quadratic_uniqueness@C02]
+  claims:
+    - id: quantisation_compactness
+      tier: UNSET
+      basis: C03#title
+    - id: s3_unique_compact_manifold
+      tier: withdrawn
+      basis: snippet=is the only manifold satisfying all four in the post-temporal regime. sha=be3404e59ab5
+    - id: oscillator_s1_bargmann
+      tier: withdrawn
+      basis: snippet=**Energy.** Energy quantisation in bound systems follows in the standard formalism from sha=b404d114c37f
+    - id: octonion_descent_why_complex
+      tier: withdrawn
+      basis: snippet=like Companion 2 it addresses this via the Cayley–Dickson cosmic-phase descent sha=8abae41945af
+    - id: born_rule_hopf_quadratic_uniqueness
+      tier: withdrawn
+      basis: snippet=the unique smooth, U(1)-invariant, SU(2)-equivariant map S³ → [0,1]. sha=51c01af1802a
+  refs: [C02, C01, C06, closure_record]
+
+Core_Papers/Companion_04_Hierarchy_v10_19_0.md:
+  status: live
+  owns: []
+  uses: [s3_state_space@closure_record]
+  claims:
+    - id: hierarchy_ewsb_alignment
+      tier: withdrawn
+      basis: snippet=there r ∼ 1/m_H by the radiation-era Friedmann relation sha=e42c93372f6a
+    - id: hierarchy_resonance
+      tier: UNSET
+      basis: C04#title
+  refs: [C02, C03, C01, closure_record]
+
+Core_Papers/Companion_05_StateSpace_v10_19_0.md:
+  status: live
+  owns: []
+  uses: [entanglement_single_object@C01]
+  claims:
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=The CPN transformation is the antipodal map on S³, sha=3d81f1323875
+    - id: amplifier_kappa_5p50
+      tier: withdrawn
+      basis: snippet=An algebraic amplifier κ = κ₀/(1 − κ₀) ≈ 5.50 is withdrawn sha=b669a9e7b504
+    - id: flatness_explanation
+      tier: withdrawn
+      basis: snippet=derived exact Ω_k = 0 from the Janus zero-energy condition; sha=b39ac1c755f3
+    - id: kappa0_convergence_fourth_species
+      tier: withdrawn
+      basis: snippet=a fourth species would give κ₀ = 4/√(4π) > 1, with the geometric sha=ea7086a3efc1
+    - id: born_exponent_exactly_2
+      tier: withdrawn
+      basis: snippet=The Born exponent is exactly 2 (high-precision multi-slit experiments sha=cdebe69c9526
+    - id: kappa0_coupling_interpretation
+      tier: withdrawn
+      basis: snippet=3/√(4π) stands on its own and does not sha=88e3dcf899ff
+    - id: forced_majorana
+      tier: withdrawn
+      basis: snippet=Neutrinos must be unresolved (Majorana): a definitive establishment of Dirac sha=56c4ea1a9887
+    - id: s3_unique_compact_manifold
+      tier: withdrawn
+      basis: snippet=establishes that S³ is the unique compact manifold satisfying four conditions at sha=8a437a31120e
+    - id: s3_state_space
+      tier: adopted
+      basis: C05#asserts_as_derivation_now_closure_posit
+  refs: [C01, C02, C03, C04, C06, C07, C21, closure_record]
+  note: Banner 2026-11-13 adds the dark-matter coupling, the Majorana falsifier, and Companion 3's S3-unique sentence. Fourth species already stored. Sigma-mode normal ordering has no store id. Born item is "derivation withdrawn", not "exponent 2 false".
+
+Core_Papers/Companion_06_BornRule_GaugeBirth_v10_19_0.md:
+  status: live
+  owns: []
+  uses: [born_rule_hopf_quadratic_uniqueness@C02, s3_state_space@closure_record, phase_stabiliser_reduction@closure_record]
+  claims:
+    - id: born_rule_gauge_birth_activation
+      tier: UNSET
+      basis: C06#title
+    - id: born_rule_hopf_quadratic_uniqueness
+      tier: withdrawn
+      basis: snippet=the unique smooth, U(1)-invariant, SU(2)-equivariant map from S³ to [0,1] under sha=e1cf5152e429
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=with CPN selecting left-handed chirality (parity violation by construction of the Janus boundary); and sha=5788509fd3b9
+    - id: g2_contains_sm
+      tier: withdrawn
+      basis: snippet=The activation question is answered: starting from undifferentiated spinor modes on the sha=cc623c32475a
+  refs: [C02, C01, C05, closure_record]
+
+Core_Papers/Companion_07_Neutrino_v10_19_0.md:
+  status: live
+  owns: [neutrino_unresolved_geometry, su2_generation_eigenmodes]
+  uses: [s3_state_space@closure_record, kappa0_geometric_identity@C12]
+  claims:
+    - id: neutrino_unresolved_geometry
+      tier: withdrawn
+      basis: snippet=the neutrino has never undergone the topological resolution sha=255bb1eea9f2
+    - id: majorana_type_i_commitment
+      tier: adopted
+      basis: C07#header_also_in_closure
+    - id: neutrino_unresolution_by_coupling
+      tier: withdrawn
+      basis: snippet=**Status.** Corpus v10.19.0 · last ratified change 2026-10-27 · neutrino re-grounding, 1.1-a sha=fb9be07b05b5
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=charge conjugation exchanges antipodal points on S³, which is the CPN transformation sha=ab2468e4fe50
+    - id: kappa0_convergence_fourth_species
+      tier: withdrawn
+      basis: snippet=A clarifying point, because two distinct "threes" both trace to su(2) and sha=814efa082a11
+    - id: su2_generation_eigenmodes
+      tier: withdrawn
+      basis: snippet=*(Notation: the Pauli σᵢ here are the su(2) generators, distinct from any sha=568367b81c95
+    - id: born_rule_hopf_quadratic_uniqueness
+      tier: withdrawn
+      basis: snippet=## 6. Relation to the Born rule sha=4e524ccea8fa
+  refs: [C02, C06, C10, C13, C12, closure_record]
+  note: Jammer 2026-11-08 — AC amend mislabelled; classify WITHDRAW. Line anchors rebased after DEPS header.
+
+Core_Papers/Companion_08_VNTE_Trajectory_v10_19_0.md:
+  status: live
+  owns: [vnte_trajectory, h_gb_identity]
+  uses: []
+  claims:
+    - id: h_gb_identity
+      tier: UNSET
+      basis: C08#F5_beta_MPl2_Scratch_to_confirm
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=point (y = 0) where bilateral CPN-symmetric structure reflects the geometry between sha=aa8de3b032a2
+    - id: kappa0_coupling_interpretation
+      tier: withdrawn
+      basis: snippet=not the dark-matter Hopf coupling $\kappa_0=3/\sqrt{4\pi}$ (Companion 7). sha=830b87b0a0a2
+  refs: []
+  note: 2026-11-14 amplifier_kappa_5p50 removed from C08. Jammer confirmed the amplifier and 5.50 are not in the paper. Record in Working/rebuild_map/REGISTER_ROWS_20261114.md.
+
+Core_Papers/Companion_09_VNTE_Stage3_v10_19_0.md:
+  status: live
+  owns: [vnte_stage3]
+  uses: []
+  claims: []
+  refs: []
+
+Core_Papers/Companion_10_M1_Majorana_v10_19_0.md:
+  status: live
+  owns: [m1_majorana_mass]
+  uses: [su2_generation_eigenmodes@C07, h_gb_identity@C08]
+  claims:
+    - id: m1_majorana_mass
+      tier: withdrawn
+      basis: snippet=M₁ = (8π)^{1/3} (M_Pl² H_GB)^{1/3} ≈ 5.4 × 10⁹ GeV, sha=8a8b220eae0e
+    - id: rh_neutrino_su2_direction
+      tier: withdrawn
+      basis: snippet=This is the σ₃ (Cartan) mode — the one aligned with the Higgs VEV sha=2df55fed516d
+    - id: h_gb_identity
+      tier: UNSET
+      basis: C10#uses_H_GB
+  refs: [C07, C13, C08]
+  note: 2026-11-14 Jammer — false absence. The claim is the sigma directions. The old basis named the singlet refutation.
+
+Core_Papers/Companion_11_Lambda_v10_19_0.md:
+  status: live
+  owns: [lambda_unimodular]
+  uses: []
+  claims:
+    - id: octonion_descent_why_complex
+      tier: withdrawn
+      basis: snippet=× S¹ base with an octonionic finite part. The unimodular projection is sha=e59681754bf1
+  refs: []
+
+Core_Papers/Companion_12_Chord_v10_19_0.md:
+  status: live
+  owns: [chord_kappa0, kappa0_geometric_identity]
+  uses: []
+  claims:
+    - id: kappa0_geometric_identity
+      tier: derived
+      basis: C12#clean_spine
+    - id: amplifier_kappa_5p50
+      tier: withdrawn
+      basis: snippet=where the factor 3 is the dimension of the adjoint of SU(2) sha=0a82c0427f09
+    - id: kappa0_coupling_interpretation
+      tier: withdrawn
+      basis: snippet=The heat-kernel extraction gives the bare coupling through the isotropic harmonic sha=c7f850723b8c
+    - id: m1_majorana_mass
+      tier: withdrawn
+      basis: snippet=the lightest, M₁ = (8π)^{1/3}(M_Pl² H_GB)^{1/3} ≈ 5.4 × 10⁹ GeV, sha=114fa4d484c5
+    - id: yukawa_nu2
+      tier: withdrawn
+      basis: snippet=The Dirac dual on the same Hopf–Killing-spinor flux line, sha=e0b3cff135d1
+  refs: [C07]
+  note: AC 2026-11-09 C12 AMEND. 2026-11-13 store gap closed. kappa0_coupling_interpretation at the bare cross-thickness sentence. Majorana M1 and the Dirac dual are the store ids on the same spine paragraph.
+
+Core_Papers/Companion_13_Yukawa_Nu2_v10_19_0.md:
+  status: live
+  owns: [yukawa_nu2]
+  uses: [su2_generation_eigenmodes@C07]
+  claims:
+    - id: yukawa_nu2
+      tier: withdrawn
+      basis: snippet=Open items affecting this paper: M_R pathway not derived; Yukawa 8π/4π branch. sha=cc57dc434866
+    - id: delta_j_leptogenesis_join
+      tier: withdrawn
+      basis: snippet=a maximal CP asymmetry is guaranteed to exist. sha=dd9e72a98cf2
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=The pairing symmetry is bilateral CPN ($= N\circ CP$; Part 2 sha=c22c638c6e28
+    - id: su2_generation_eigenmodes
+      tier: withdrawn
+      basis: snippet=three neutrino mass eigenmodes along the su(2) directions relative to the Higgs VEV: sha=4a21818b4145
+  refs: [C07, C10, Part2]
+  note: AC 2026-11-08 WITHDRAW.
+
+Core_Papers/Companion_14_RW_Spectral_Action_v10_19_0.md:
+  status: live
+  owns: [rw_spectral_action]
+  uses: []
+  claims:
+    - id: octonion_descent_why_complex
+      tier: withdrawn
+      basis: snippet=the product $S^3\times S^1$ (with octonionic finite algebra), on which $a_4=0$ by sha=e6c9e746d17f
+  refs: []
+
+Core_Papers/Companion_15_EPhi_Farnsworth_Spectral_Data_v10_19_0.md:
+  status: live
+  owns: [ephi_spectral]
+  uses: []
+  claims:
+    - id: ephi_spectral
+      tier: derived
+      basis: C15#surviving_6_1_6_3
+    - id: g2_contains_sm
+      tier: withdrawn
+      basis: snippet=the Standard Model from alternative algebras," arXiv:2506.21496 (2025) — $A_F=\mathbb{O}\oplus\mathbb{O}$, charged bimodules, sha=55ec3a4772bf
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=under NTE CPN / $\sigma_1$–$\sigma_2$ constraints (Stages 0/5: presently free). sha=1565e1d0c9fd
+    - id: neutrino_unresolution_by_coupling
+      tier: withdrawn
+      basis: snippet=present as such in NTE (no RH/LH neutrino of that kind — sha=7be007f6f064
+    - id: kappa0_coupling_interpretation
+      tier: withdrawn
+      basis: snippet=the confluence coefficient, not the dark-matter Hopf coupling $\kappa_0 = 3/\sqrt{4\pi}$ (Companion sha=edae9c8bac25
+  refs: []
+  note: Jammer-A 2026-11-13 second review. The two missed false loci are now on the paper. Door B action locus has no store id.
+
+Core_Papers/Companion_16_Octonion_Gauge_Species_v10_19_0.md:
+  status: live
+  owns: []
+  uses: [s3_state_space@closure_record]
+  claims:
+    - id: g2_contains_sm
+      tier: withdrawn
+      basis: snippet=items affecting this paper: G₂ gives colour only — rank 2 against sha=2cedfd72119c
+    - id: octonion_gauge_species
+      tier: UNSET
+      basis: C16#title
+    - id: octonion_descent_why_complex
+      tier: withdrawn
+      basis: snippet=The cascade $\mathbb{O}\to\mathbb{H}\to\mathbb{C}\to\mathbb{R}$ maps to gauge birth → sha=7e451f40ae65
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=CPN conjugation combined with spatial parity maps left-handed modes sha=712f1794f130
+  refs: [C02, C06, C07, closure_record]
+
+Core_Papers/Companion_17_KPhi_Frame_Closure_v10_19_0.md:
+  status: live
+  owns: [kphi_frame]
+  uses: []
+  claims:
+    - id: kphi_frame
+      tier: withdrawn
+      basis: snippet=the \(K(\Phi)\) closure and the conditional \((n_s,r)\) numbers below **are not sha=c032757bc329
+  refs: []
+  note: Minimal-repair 2026-11-08 PASS amend as audit trail. Object already withdrawn under Door B.
+
+Core_Papers/Companion_18_CLFV_Amplitude_Ratio_v10_19_0.md:
+  status: live
+  owns: [clfv_amplitude_ratio]
+  uses: []
+  claims:
+    - id: clfv_amplitude_ratio
+      tier: soft
+      basis: C18#PASS_condition_M3m3
+  refs: [C10]
+  note: Jammer+AC PASS amend. State M3m3>>M m2; drop same-Z2-as-C10 line.
+
+Core_Papers/Companion_19_TwoSector_Necessity_v10_19_0.md:
+  status: live
+  owns: [two_sector_necessity]
+  uses: [g2_contains_sm@C16]
+  claims:
+    - id: two_sector_necessity
+      tier: soft
+      basis: C19#conditional_Gleason_correct_d2
+    - id: g2_contains_sm
+      tier: withdrawn
+      basis: snippet=The same split is realised algebraically by the adopted octonionic sha=876cab8795d0
+    - id: su2_generation_eigenmodes
+      tier: withdrawn
+      basis: snippet=also describes generations as the $\sigma_1,\sigma_2,\sigma_3$ Cartan-orthogonal triple (Companions 7, 10). Whether sha=71ec31f4b316
+  refs: [C16]
+  note: Jammer-A 2026-11-13. Section 5 generations-as-sigma triple added. The section 1 Gleason floor is PVM-only and has no store id. The 11-08 note that the d=2 exception was stated correctly is incomplete.
+
+Core_Papers/Companion_20_F1_Trace_Anomaly_Uniqueness_v10_19_0.md:
+  status: live
+  owns: [f1_trace_anomaly]
+  uses: []
+  claims:
+    - id: f1_trace_anomaly
+      tier: derived
+      basis: C20#restricted_uniqueness
+  refs: []
+  note: Minimal-repair 2026-11-08 PASS. Math lemma; scope restricted honestly.
+
+Core_Papers/Companion_21_ConformalReset_SeedPhoton_v10_19_0.md:
+  status: live
+  owns: [conformal_reset]
+  uses: []
+  claims:
+    - id: conformal_reset
+      tier: conjecture
+      basis: C21#header
+    - id: kappa0_coupling_interpretation
+      tier: withdrawn
+      basis: snippet=NON-LOADBEARING]** — four words that carry the register and the firewall, and sha=43399d68e1a6
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=Summed across both CPN-conjugate orientations, energy, charge and baryon number are exactly zero sha=53c1a2ea1eb9
+    - id: flatness_explanation
+      tier: withdrawn
+      basis: snippet=0 correction and the withdrawal of the flatness explanation untouched); §2's end-state sha=7f607f083c6b
+    - id: amplifier_kappa_5p50
+      tier: withdrawn
+      basis: snippet=**The rest stands.** The two orientations are the two sides of one sha=238f24e24467
+  refs: []
+  note: Jammer+AC AMEND on kappa0 coupling loci.
+
+Core_Papers/NTE_Corpus_Closure_Record_v4.md:
+  status: live
+  owns: [closure_record, s3_state_space, omega_k_negative_strict, phase_stabiliser_reduction]
+  uses: [born_rule_hopf_quadratic_uniqueness@C02, kappa0_geometric_identity@C12]
+  claims:
+    - id: born_rule_hopf_quadratic_uniqueness
+      tier: withdrawn
+      basis: snippet=qubit uniqueness claim is FALSE** — for the constraints C2 lists, sha=f9e226e26fbc
+    - id: phase_stabiliser_reduction
+      tier: derived
+      basis: closure#survives_ours_under_Gleason_Busch
+    - id: s3_state_space
+      tier: adopted
+      basis: closure#survives_as_posit_one_qubit
+    - id: omega_k_negative_strict
+      tier: adopted
+      basis: closure#survives_sign
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=A6's CPN (the deposited map z → −z is a Hopf-fibre half-turn sha=b041fe96992e
+    - id: amplifier_kappa_5p50
+      tier: withdrawn
+      basis: snippet=the resummation has **no deposited action**; on the symmetric background sha=44fb62a03f0f
+    - id: flatness_explanation
+      tier: withdrawn
+      basis: snippet=The flatness explanation *(Ω_k < 0 is topological and survives)*; sha=7c94c6b319bf
+    - id: g2_contains_sm
+      tier: withdrawn
+      basis: snippet=G₂ has rank 2 and cannot contain SU(3)×SU(2)×U(1).** sha=762bb358bd0d
+    - id: octonion_descent_why_complex
+      tier: withdrawn
+      basis: snippet=the octonionic descent needs Hurwitz, which needs a premise as strong sha=7edcc03da87f
+  refs: [C02, C03, C05, C06, C07, C12]
+
+Core_Papers/NTE_v10_19_0_Part1_Foundations.md:
+  status: live
+  owns: [part1_foundations]
+  uses: [s3_state_space@closure_record]
+  claims:
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=**One manifold, two orientations.** The Janus pair is one manifold viewed from sha=b6a6f063d983
+    - id: amplifier_kappa_5p50
+      tier: withdrawn
+      basis: snippet=Bare coupling $\kappa_0=3/\sqrt{4\pi}$ retained**; **amplifier $\kappa=\kappa_0/(1-\kappa_0)\approx 5.50$ withdrawn sha=c2603243677b
+    - id: flatness_explanation
+      tier: withdrawn
+      basis: snippet=\to 0$ as structural consequences of the boundary ontology, rather than as sha=6689619a0aa7
+    - id: neutrino_unresolution_by_coupling
+      tier: withdrawn
+      basis: snippet=Neutrinos ($y_\nu \sim 10^{-12}$) are barely embedded and not locked sha=93e78ca8dfe0
+    - id: octonion_descent_why_complex
+      tier: withdrawn
+      basis: snippet=the Standard Model arises from division-algebra / noncommutative-geometric structure sha=9641a6ba9cc8
+    - id: g2_contains_sm
+      tier: withdrawn
+      basis: snippet=Simplifications that earned their place: the gauge group from $G_2$, sha=40c5bf853208
+    - id: born_rule_hopf_quadratic_uniqueness
+      tier: withdrawn
+      basis: snippet=the unique smooth, $U(1)$-invariant, $SU(2)$-equivariant probability map on the $S^3$ Hopf structure once sha=96b45aa3ce90
+    - id: forced_majorana
+      tier: withdrawn
+      basis: snippet=forced Majorana** (the framework’s only discriminating near-term particle prediction sha=4daac50c2476
+    - id: dm_coupling_from_s3_topology
+      tier: withdrawn
+      basis: snippet=group from $G_2$, and the dark-matter coupling from $S^3$ topology. Two items sha=6ebe40dfeb79
+    - id: kappa0_coupling_interpretation
+      tier: withdrawn
+      basis: snippet=sources curvature that registers in the other at strength $\kappa_0$, set by $S^3$ topology sha=b141b84f1e16
+  refs: [C21, closure_record]
+
+Core_Papers/NTE_v10_19_0_Part2_Structure.md:
+  status: live
+  owns: [part2_structure]
+  uses: []
+  claims:
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=CPN symmetry requires equal matter and antimatter at $N=0$; sha=f20fdafcb563
+    - id: amplifier_kappa_5p50
+      tier: withdrawn
+      basis: snippet=the mirror-feedback resummation $G_A = M + \kappa_0 G_B$ giving sha=08d5526974b1
+    - id: octonion_descent_why_complex
+      tier: withdrawn
+      basis: snippet=The Cayley–Dickson cascade $\mathbb{O}\to\mathbb{H}\to\mathbb{C}\to\mathbb{R}$ maps to gauge birth sha=3ee5469f0c13
+    - id: g2_contains_sm
+      tier: withdrawn
+      basis: snippet=whose $G_2$-stabiliser is $SU(3)$ (identified with colour), while the quaternionic sha=4289896e8643
+    - id: neutrino_unresolution_by_coupling
+      tier: withdrawn
+      basis: snippet=the unresolved neutrino is $\mathbb{Z}_2$-even, bound to the curvature sha=720e75a714ef
+    - id: kappa0_convergence_fourth_species
+      tier: withdrawn
+      basis: snippet=The convergence condition $\kappa_0 < 1$ requires *exactly three* eigenmodes sha=dafca35ae2d4
+    - id: delta_j_leptogenesis_join
+      tier: withdrawn
+      basis: snippet=**Variance scaling — regraded (2026-10-06; amplifier withdrawn 2026-10-09).** A mass-dependent scatter $\sigma(M) sha=570b552bab79
+    - id: kappa0_lithium_join
+      tier: withdrawn
+      basis: snippet=A Majorana fermion at the Janus boundary undergoes a Bogoliubov transformation with sha=b01bcc69efb2
+    - id: kappa0_coupling_interpretation
+      tier: withdrawn
+      basis: snippet=produces a gravitational footprint and fixes κ by Hopf projection, sha=d9161a3ccf9b
+    - id: forced_majorana
+      tier: withdrawn
+      basis: snippet=the Majorana condition is topologically forced, not assumed. sha=030167df6c66
+    - id: no_pretemporal_ew_doublet
+      tier: derived
+      basis: snippet=Thus *every* Standard-Model gauge boson — photon, gluons, W/Z — comes into existence only with $t$.
+  refs: [C16]
+
+Core_Papers/NTE_v10_19_0_Part3_Accounting.md:
+  status: live
+  owns: [part3_accounting]
+  uses: []
+  claims:
+    - id: cpn_antipodal_cpn
+      tier: withdrawn
+      basis: snippet=working map (deposited \(z\to-z\) does not perform the deposit’s sorting work — named defect); sha=f6a1f07c2118
+    - id: amplifier_kappa_5p50
+      tier: withdrawn
+      basis: snippet=**The amplifier \(\kappa=\kappa_0/(1-\kappa_0)\approx 5.50\) is withdrawn (2026-10-09, broad)** — it has no deposited action sha=82d57c736ca4
+    - id: flatness_explanation
+      tier: withdrawn
+      basis: snippet=Spatial flatness $\Omega_k \to 0$ — the $S^3$ is closed, sha=6fb5384d673f
+    - id: kappa0_convergence_fourth_species
+      tier: withdrawn
+      basis: snippet=the Majorana condition (forced by orbifold convergence $\kappa_0<1$); sha=18ec23aa50cc
+    - id: octonion_descent_why_complex
+      tier: withdrawn
+      basis: snippet=exceptional-Jordan programme (Günaydin–Gürsey; Furey; Todorov–Dubois-Violette), via the associativity-transition sha=fead5dfb9ecc
+    - id: g2_contains_sm
+      tier: withdrawn
+      basis: snippet=The gauge group $SU(3)_C\times SU(2)_L\times U(1)_Y$ and the three-generation sha=6de7ecdb3a61
+    - id: su2_generation_eigenmodes
+      tier: stands
+      basis: Part3#dictionary_OPEN_stands
+    - id: delta_j_leptogenesis_join
+      tier: withdrawn
+      basis: snippet=## Predictions triage sha=822946f0cfe4
+    - id: kappa0_lithium_join
+      tier: withdrawn
+      basis: snippet=Li/H $= 2.53\times10^{-10}$ vs $(1.6\pm0.3)\times10^{-10}$ — factor-1.58 residual (improved from 2.9, sha=50969f760bec
+    - id: kappa0_coupling_interpretation
+      tier: withdrawn
+      basis: snippet=Hopf monopole projection; isotropic bare bilateral coupling) — structural, sha=d535da6c611c
+    - id: forced_majorana
+      tier: withdrawn
+      basis: snippet=The earlier "forced" and "topologically forced" language is **withdrawn sha=030a21bff09a
+    - id: nte_distinguishes_from_lcdm
+      tier: withdrawn
+      basis: snippet=No handle currently distinguishes it from SM + ΛCDM**, sha=27dbc50b83a5
+  refs: [closure_record]

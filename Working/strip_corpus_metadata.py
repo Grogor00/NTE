@@ -33,6 +33,37 @@ CLEAN_REBUILD_SUFFIX = re.compile(
 
 BLANK_RUN = re.compile(r"\n{3,}")
 
+FRONT_MATTER = re.compile(r"\A---\r?\n.*?\r?\n---\r?\n", re.S)
+YAML_STATUS_KEY = re.compile(r'^status:\s*"[^"]*"\s*\r?\n', re.M)
+YAML_DATE = re.compile(
+    r'^(date:\s*")(\d{4}(?:-\d{2}(?:-\d{2})?)?)[^"]*(")',
+    re.M,
+)
+STATUS_BLOCK = re.compile(
+    r"^[ \t]*>[ \t]*(?:\*\*Status\.\*\*|Canonical source:)[^\n]*\n?",
+    re.M,
+)
+STATUS_HEADER_PARA = re.compile(r"^\*\*STATUS HEADER\.\*\*[^\n]*\n?", re.M)
+CLOSURE_PROCESS = re.compile(
+    r"^\*\*(?:Status: DRAFT[^\n]*|Merges:[^\n]*"
+    r"|Correction \d{4}-\d{2}-\d{2}, corpus [^\n]*)\n?",
+    re.M,
+)
+
+
+def clean_publication_metadata(text: str) -> str:
+    """Drop deposit-process stamps. Leave the calendar date."""
+    match = FRONT_MATTER.match(text)
+    if match:
+        front = match.group(0)
+        front = YAML_STATUS_KEY.sub("", front)
+        front = YAML_DATE.sub(r"\1\2\3", front)
+        text = front + text[match.end() :]
+    text = STATUS_BLOCK.sub("", text)
+    text = STATUS_HEADER_PARA.sub("", text)
+    text = CLOSURE_PROCESS.sub("", text)
+    return text
+
 BACKTICK_DESKTOP = re.compile(
     r"`(?:Paper_[^`\n]+|Desktop[^`\n]*)`",
     re.I,
@@ -154,6 +185,7 @@ def fix_unicode_outside_math(text: str) -> str:
 
 
 def strip_corpus_metadata(text: str) -> str:
+    text = clean_publication_metadata(text)
     text = CORPUS_STAMP_LINE.sub("", text)
     text = PROCESS_FOOTER_LINE.sub("", text)
     text = CLEAN_REBUILD_SUFFIX.sub(r"\1\2", text)

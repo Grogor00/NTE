@@ -4,6 +4,17 @@ subtitle: "Door B rewrite — GR restored; Φ_NTE as identity; early acceleratio
 author: "Gregory Lyndon White"
 date: "2026-09-27 (v10.19.0)"
 ---
+<!-- DEPS v1
+status: live
+owns:   vnte_stage3
+uses:   
+claims:
+  []
+refs:   
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
 
 > **Status.** Corpus v10.19.0 · last ratified change 2026-09-27 · Door B rewrite
 > Canonical source: `Core_Papers\`. Open items affecting this paper: cosmological origin sector open.
@@ -28,14 +39,11 @@ date: "2026-09-27 (v10.19.0)"
 
 **Consequence:** General Relativity holds at all epochs for the metric sector. The Jammer Door A / H5 “no de Sitter above \(\sim(40{-}60\,\mathrm{TeV})^4\)” branch is **not** the corpus gravity law.
 
-**Early acceleration:** not derived from \(\Phi_{\mathrm{NTE}}\). Existence (G4) still requires \(\rho+3p<0\) at \(\dot a=0\). **Greg's option D (2026-09-27) deposits the cosmological origin sector open — no exit selected.** Exit (a) as **SM Higgs** inflation (\(\xi_H\gg1\), Bezrukov–Shaposhnikov) is **structurally unavailable** after doublet B2 (2026-09-27: Part 2 §8.5 / Companion 16 §3 forbid a pre-\(t\) electroweak doublet). Live reader pathways are **B / C / D** (handover move; Starobinsky \(R^2\) if selected; leave open); any future pre-\(t\) inflaton would be a **gauge singlet** (new credited content), not exit (a). Handover sequencing and junction content remain open (Companion 9 §3; Part 3 open-sector entry).
+**Early acceleration:** not derived from \(\Phi_{\mathrm{NTE}}\). Existence (G4) still requires \(\rho+3p<0\) at \(\dot a=0\). **Greg's option D (2026-09-27) deposits the cosmological origin sector open — no exit selected.** Exit (a) as **SM Higgs** inflation (\(\xi_H\gg1\), Bezrukov–Shaposhnikov) is **structurally unavailable** after doublet B2 (2026-09-27: Part 2 §8.1 forbid a pre-\(t\) electroweak doublet). Live reader pathways are **B / C / D** (handover move; Starobinsky \(R^2\) if selected; leave open); any future pre-\(t\) inflaton would be a **gauge singlet** (new credited content), not exit (a). Handover sequencing and junction content remain open (Companion 9 §3; Part 3 open-sector entry).
 
 **Withdrawn with this rewrite:** using \(\Phi_{\mathrm{NTE}}\) as inflaton; Companion 17 \(K(\Phi)\) as an NTE prediction; the prior claim that \(\xi=1/6\) “slightly” corrects \(3M_{\mathrm{Pl}}^2\) in a constrained saddle; the portal / \(Z_2\) on \(\Phi_{\mathrm{NTE}}\) as operators in \(L\).
 
-**Spine (empirical content unchanged in claim):** \(\kappa\), \(w=-1\), Majorana, bilateral/\(S^3\) geometry, \(\beta_{\mathrm{NTE}}\) as inherited input, \(H_0=\beta_{\mathrm{NTE}}v_{\mathrm{EW}}^2\) **by construction** (defines \(\beta_{\mathrm{NTE}}\), not an independent prediction), geometric \(a'=0\) handover. Numerical survival of \(\kappa\) under the identity reading is verified (thickness magnitude unused); ontological support migrates to the bilateral action (Part 2 §IX) — completion still open.
-
-Programme: `Working/Repair_Programme_CursorMain_Door_B_C9_Rewrite_SM_Higgs_Exit_a_20260926.md`.  
-AC rewrite acceptance: `Handoffs/Arbitration_AC_C9_Door_B_Rewrite_Verified_Mismatch_Is_Evidence_For_Door_B_Portal_Inconsistency_20260926.md`.
+**Spine (empirical content unchanged in claim):** \(w=-1\), Majorana, bilateral/\(S^3\) geometry, \(\beta_{\mathrm{NTE}}\) as inherited input, \(H_0=\beta_{\mathrm{NTE}}v_{\mathrm{EW}}^2\) **by construction** (defines \(\beta_{\mathrm{NTE}}\), not an independent prediction), geometric \(a'=0\) handover.
 
 ---
 
@@ -103,7 +111,7 @@ At \(a'=0\):
 - \(\rho+3p>0\) (e.g. hot radiation bath) → maximum → **recollapse** (G4; kinematic).
 - \(\rho+3p<0\) (inflationary vacuum / plateau) → minimum → **expansion**.
 
-**Therefore NTE still needs an accelerated epoch to exist.** That epoch is **not** supplied by \(\Phi_{\mathrm{NTE}}\). Greg's ruling of 2026-09-27 (option D) deposits the origin sector **open**, with no mechanism adopted. **Exit (a) as Higgs inflation is structurally unavailable** (doublet B2, 2026-09-27): Part 2 §8.5 / Companion 16 §3 forbid a pre-\(t\) SU(2)\(_L\times\)U(1)\(_Y\) doublet, so no restaging recovers a Bezrukov–Shaposhnikov Higgs plateau at the handover. The junction-density obstruction of Part 3's open-sector entry applies to **every** remaining candidate (Starobinsky \(R^2\), handover move, future singlet). The existence requirement \(\rho + 3p < 0\) at \(\dot a = 0\) stands; **what supplies it is open.**
+**Therefore NTE still needs an accelerated epoch to exist.** That epoch is **not** supplied by \(\Phi_{\mathrm{NTE}}\). Greg's ruling of 2026-09-27 (option D) deposits the origin sector **open**, with no mechanism adopted. **Exit (a) as Higgs inflation is structurally unavailable** (doublet B2, 2026-09-27): Part 2 §8.1 forbid a pre-\(t\) SU(2)\(_L\times\)U(1)\(_Y\) doublet, so no restaging recovers a Bezrukov–Shaposhnikov Higgs plateau at the handover. The junction-density obstruction of Part 3's open-sector entry applies to **every** remaining candidate (Starobinsky \(R^2\), handover move, future singlet). The existence requirement \(\rho + 3p < 0\) at \(\dot a = 0\) stands; **what supplies it is open.**
 
 **Sequencing honesty (existence-gate OPEN):** this companion does **not** silently adopt option (b) (gauge birth after handover / gauge-birth heat as post-inflation reheating). Part 2 §8.1 / §8.3 still place gauge birth at the signature-change handover. How junction fluid relates to \(T_{\mathrm{GB}}\) remains open under option D. Door B only restores GR. Note: phrasing that treats gauge-birth heat as reheating after inflation presupposes a sequencing — gauge birth following the handover — that the deposit does not establish and elsewhere contradicts. See Part 3's open-sector entry, obstruction 3.
 
@@ -142,7 +150,7 @@ Raw spectral-action trace still has no scale extremum (prior §7 / 2b theorem st
 | Portal / \(Z_2\) on \(\Phi_{\mathrm{NTE}}\) in \(L\) | **Withdrawn** (label reading) |
 | Existence without acceleration | **False** (G4) |
 | Exit (a) SM Higgs \(\xi_H\) | **Structurally unavailable** (doublet B2; historical register only) |
-| \(\kappa\), \(w=-1\), Majorana | **Empirical spine claims retained** |
+| \(w=-1\), Majorana | **Empirical spine claims retained** |
 | \(H_0=\beta v^2\) | **By construction** (defines \(\beta\)) |
 | \(T_{\mathrm{GB}}\) Gaussian form | **Conditional** (C12 fibre modulus), not spectrum |
 

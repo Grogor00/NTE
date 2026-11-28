@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!-- new favicon config and versions by realfavicongenerator.net -->
+<link rel="apple-touch-icon" sizes="180x180" href="https://static.arxiv.org/static/base/1.0.0a5/images/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://static.arxiv.org/static/base/1.0.0a5/images/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://static.arxiv.org/static/base/1.0.0a5/images/icons/favicon-16x16.png">
+<link rel="manifest" href="https://static.arxiv.org/static/base/1.0.0a5/images/icons/site.webmanifest">
+<link rel="mask-icon" href="https://static.arxiv.org/static/base/1.0.0a5/images/icons/safari-pinned-tab.svg" color="#b31b1b">
+<link rel="shortcut icon" href="https://static.arxiv.org/static/base/1.0.0a5/images/icons/favicon.ico">
+<meta name="msapplication-TileColor" content="#b31b1b">
+<meta name="msapplication-config" content="images/icons/browserconfig.xml">
+<meta name="theme-color" content="#b31b1b">
+<!-- end favicon config -->
+<title>Search | arXiv e-print repository</title>
+<script defer src="https://static.arxiv.org/static/base/1.0.0a5/fontawesome-free-5.11.2-web/js/all.js"></script>
+<link rel="stylesheet" href="https://static.arxiv.org/static/base/1.0.0a5/css/arxivstyle.css" />
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    messageStyle: "none",
+    extensions: ["tex2jax.js"],
+    jax: ["input/TeX", "output/HTML-CSS"],
+    tex2jax: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+      displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
+      processEscapes: true,
+      ignoreClass: '.*',
+      processClass: 'mathjax.*'
+    },
+    TeX: {
+        extensions: ["AMSmath.js", "AMSsymbols.js", "noErrors.js"],
+        noErrors: {
+          inlineDelimiters: ["$","$"],
+          multiLine: false,
+          style: {
+            "font-size": "normal",
+            "border": ""
+          }
+        }
+    },
+    "HTML-CSS": { availableFonts: ["TeX"] }
+  });
+</script>
+<script src='//static.arxiv.org/MathJax-2.7.3/MathJax.js'></script>
+<script src="https://static.arxiv.org/static/base/1.0.0a5/js/notification.js"></script>
+
+    
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="https://static.arxiv.org/static/design-system/latest/design-system-components.css">
+<link rel="stylesheet" href="https://static.arxiv.org/static/design-system/latest/fonts.css">
+  <link rel="stylesheet" href="https://static.arxiv.org/static/search/0.5.6/css/bulma-tooltip.min.css" />
+  <link rel="stylesheet" href="https://static.arxiv.org/static/search/0.5.6/css/search.css" />
+  <script
+    src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+    integrity="sha256-k2WSCIexGzOj3Euiig+TlR8gA0EmPjuc79OEeY5L45g="
+    crossorigin="anonymous"></script>
+
+  <script src="https://static.arxiv.org/static/search/0.5.6/js/fieldset.js"></script>
+  <style>
+  radio#cf-customfield_11400 {
+    display: none;
+  }
+  /* Render the spinout .ds-site-footer standalone / full-bleed. search extends the
+     legacy base, whose bare wrapping <footer> (in base/base.html, outside any
+     overridable block — so it can't be removed from here) is styled by
+     arxivstyle.css with a grey background (hsl(0,0%,95%)) + 1em 2em padding,
+     boxing our warm-wash footer inside a second grey band. display:contents drops
+     the wrapper's box entirely (cleaner than zeroing individual properties) so
+     .ds-site-footer renders in its place; it inherits flex-shrink:0 from the same
+     legacy `footer` rule, so the sticky footer still works. Search-specific
+     legacy-base integration; the shared chrome CSS stays byte-identical to the SSOT. */
+  body > footer {
+    display: contents;
+  }
+  </style>
+
+  </head>
+  <body>
+  
+  
+  <header><a href="#main-container" class="is-sr-only">Skip to main content</a>
+    
+
+<div id="ds-announcement"></div>
+
+<script src="https://static.arxiv.org/static/design-system/latest/chrome/banner.js" defer></script>
+<script src="https://static.arxiv.org/static/design-system/latest/chrome/header.js" defer></script>
+<header class="ds-site-header ">
+  <a aria-hidden="true" tabindex="-1" href="https://arxiv.org/IgnoreMe" class="is-sr-only"></a>
+  <a href="https://arxiv.org/" class="ds-site-header-logo" aria-label="archive home">
+    <img src="https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg" alt="archive">
+  </a>
+  
+  <a id="ds-search-toggle" class="ds-site-header-search-link" href="https://arxiv.org/search" aria-controls="ds-search-overlay" aria-expanded="false">
+    <svg class="ds-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <circle cx="11" cy="11" r="8"/>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+    </svg>
+    <span>Search</span>
+  </a>
+  
+  <button type="button" id="ds-nav-toggle" class="ds-site-header-nav-toggle"
+    aria-label="Open menu" aria-controls="ds-site-header-nav" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+  
+  <nav class="ds-site-header-nav" id="ds-site-header-nav" aria-label="Main navigation">
+    <a href="https://arxiv.org/submit">Submit</a>
+    <a href="https://info.arxiv.org/about/donate.html">Donate</a>
+    <span class="ds-site-header-divider" aria-hidden="true"></span>
+    
+    <a href="https://arxiv.org/login" class="ds-site-header-login">Log in</a>
+  </nav>
+  
+  
+</header>
+
+<div class="ds-search-overlay" id="ds-search-overlay" hidden>
+  <div class="ds-search-overlay-panel" role="search">
+    <form method="GET" action="https://arxiv.org/search">
+      <label for="ds-search-input" class="is-sr-only">Search arXiv</label>
+      <input type="text" name="query" id="ds-search-input" class="ds-input" autocomplete="off"
+        placeholder="Search papers by title, author, abstract, or ID...">
+      <input type="hidden" name="searchtype" value="all">
+      <input type="hidden" name="source" value="header">
+    </form>
+    <p class="ds-hint">
+      Press Enter to search &middot; <a href="https://arxiv.org/search/advanced">Advanced search</a>
+    </p>
+  </div>
+</div>
+
+
+  </header>
+  <main class="container" id="main-container">
+    
+
+
+    
+  <div class="level is-marginless">
+    <div class="level-left">
+      <h1 class="title is-clearfix">
+    
+        Showing 1&ndash;17 of 17 results for all: <span class="mathjax">Henneaux Teitelboim unimodular</span>
+    
+</h1>
+    </div>
+    <div class="level-right is-hidden-mobile">
+      <!-- feedback for mobile is moved to footer -->
+      <span class="help" style="display: inline-block;"><a href="https://github.com/arXiv/arxiv-search/releases">Search v0.5.6 released 2020-02-24</a>&nbsp;&nbsp;</span>
+    </div>
+  </div>
+    <div class="content">
+      
+  <form method="GET" action="/search/"  aria-role="search">
+    
+
+    
+    <div class="field has-addons-tablet">
+      <div class="control is-expanded">
+        <label for="query" class="hidden-label">Search term or terms</label>
+        
+          <input class="input is-medium" id="query" name="query" placeholder="Search term..." type="text" value="Henneaux Teitelboim unimodular">
+        
+        
+      </div>
+      <div class="select control is-medium">
+        <label class="is-hidden" for="searchtype">Field</label>
+        <select class="is-medium" id="searchtype" name="searchtype"><option selected value="all">All fields</option><option value="title">Title</option><option value="author">Author(s)</option><option value="abstract">Abstract</option><option value="comments">Comments</option><option value="journal_ref">Journal reference</option><option value="acm_class">ACM classification</option><option value="msc_class">MSC classification</option><option value="report_num">Report number</option><option value="paper_id">arXiv identifier</option><option value="doi">DOI</option><option value="orcid">ORCID</option><option value="license">License (URI)</option><option value="author_id">arXiv author ID</option><option value="help">Help pages</option><option value="full_text">Full text</option></select>
+      </div>
+      <div class="control">
+          <button class="button is-link is-medium">Search</button>
+      </div>
+    </div>
+    <div class="field">
+      <div class="control is-size-7">
+        
+        <label class="radio">
+          <input checked id="abstracts-0" name="abstracts" type="radio" value="show"> Show abstracts
+        </label>
+        
+        <label class="radio">
+          <input id="abstracts-1" name="abstracts" type="radio" value="hide"> Hide abstracts
+        </label>
+        
+      </div>
+    </div>
+    <div class="is-clearfix" style="height: 2.5em"> 
+      <div class="is-pulled-right">
+        
+        <a href="/search/advanced?terms-0-term=Henneaux+Teitelboim+unimodular&amp;terms-0-field=all&amp;size=50&amp;order=-announced_date_first">Advanced Search</a>
+        
+      </div>
+    </div>
+    <input type="hidden" name="order" value="-announced_date_first">
+    <input type="hidden" name="size" value="50">
+  </form>
+
+  
+
+  
+      
+<div class="level breathe-horizontal">
+  <div class="level-left">
+    <form method="GET" action="/search/">
+      <div style="display: none;">
+        
+          
+            <select id="searchtype" name="searchtype"><option selected value="all">All fields</option><option value="title">Title</option><option value="author">Author(s)</option><option value="abstract">Abstract</option><option value="comments">Comments</option><option value="journal_ref">Journal reference</option><option value="acm_class">ACM classification</option><option value="msc_class">MSC classification</option><option value="report_num">Report number</option><option value="paper_id">arXiv identifier</option><option value="doi">DOI</option><option value="orcid">ORCID</option><option value="license">License (URI)</option><option value="author_id">arXiv author ID</option><option value="help">Help pages</option><option value="full_text">Full text</option></select>
+          
+        
+          
+            <input id="query" name="query" type="text" value="Henneaux Teitelboim unimodular">
+          
+        
+          
+        
+          
+        
+          
+            <ul id="abstracts"><li><input checked id="abstracts-0" name="abstracts" type="radio" value="show"> <label for="abstracts-0">Show abstracts</label></li><li><input id="abstracts-1" name="abstracts" type="radio" value="hide"> <label for="abstracts-1">Hide abstracts</label></li></ul>
+          
+        
+      </div>
+      <div class="box field is-grouped is-grouped-multiline level-item">
+        <div class="control">
+          <span class="select is-small">
+            <select id="size" name="size"><option value="25">25</option><option selected value="50">50</option><option value="100">100</option><option value="200">200</option></select>
+          </span>
+          <label for="size">results per page</label>.
+        </div>
+        <div class="control">
+          <label for="order">Sort results by</label>
+          <span class="select is-small">
+            <select id="order" name="order"><option selected value="-announced_date_first">Announcement date (newest first)</option><option value="announced_date_first">Announcement date (oldest first)</option><option value="-submitted_date">Submission date (newest first)</option><option value="submitted_date">Submission date (oldest first)</option><option value="">Relevance</option></select>
+          </span>
+        </div>
+        <div class="control">
+          <button class="button is-small is-link">Go</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+      
+
+
+
+
+<ol class="breathe-horizontal" start="1"> 
+
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2610.03479">arXiv:2610.03479</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2610.03479">pdf</a>, <a href="https://arxiv.org/ps/2610.03479">ps</a>, <a href="https://arxiv.org/format/2610.03479">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        <span class="search-hit mathjax">Unimodular</span> boundary time for Regge calculus
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Gielen%2C+S">Steffen Gielen</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Ried%2C+S">Sofie Ried</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2610.03479v1-abstract-short" style="display: inline;">
+        <span class="search-hit mathjax">Henneaux</span>-&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2610.03479v1-abstract-full').style.display = 'inline'; document.getElementById('2610.03479v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2610.03479v1-abstract-full" style="display: none;">
+        <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> gravity is a diffeomorphism-invariant formulation of <span class="search-hit mathjax">unimodular</span> gravity that is locally equivalent to general relativity but includes an extra boundary variable, <span class="search-hit mathjax">unimodular</span> time, whose difference between hypersurfaces measures the enclosed 4-volume. In general, <span class="search-hit mathjax">unimodular</span> versions of quantum gravity can be expected to deviate from theories based on general relativity, but a discrete path-integral formulation for <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> gravity has not yet been established. In this paper, we discretise <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> gravity using the methods of Euclidean Regge calculus. Testing this framework in a symmetry-reduced model of Regge cosmology, we reproduce results in previous literature and demonstrate that the continuum limit can be naturally defined using <span class="search-hit mathjax">unimodular</span> time rather than proper time. Because <span class="search-hit mathjax">unimodular</span> time appears as boundary data as opposed to being a degree of freedom in the bulk, this approach allows for the comparison of general simplicial triangulations, beyond highly symmetric discretisations, to the continuum. Our work provides a first step towards a discrete path-integral formulation of <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> gravity and adds a new perspective on time as a boundary variable in quantum gravity.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2610.03479v1-abstract-full').style.display = 'none'; document.getElementById('2610.03479v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 2 October, 2026; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> October 2026.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">30 pages, 9 figures</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2512.18753">arXiv:2512.18753</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2512.18753">pdf</a>, <a href="https://arxiv.org/ps/2512.18753">ps</a>, <a href="https://arxiv.org/format/2512.18753">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        A note on pure connection formalism for <span class="search-hit mathjax">unimodular</span> gravity and its possible generalisations
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Smirnov%2C+A+L">Alexey L. Smirnov</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2512.18753v1-abstract-short" style="display: inline;">
+        In this note, we consider the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> version of <span class="search-hit mathjax">Unimodular</span> Gravity (UG) and its deformations in the form of gauge theories with spontaneously broken diffeomorphism invariance. Actions defining such theories depends on the curvature of an $SO(3,\mathbb{C})$ gauge conn&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2512.18753v1-abstract-full').style.display = 'inline'; document.getElementById('2512.18753v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2512.18753v1-abstract-full" style="display: none;">
+        In this note, we consider the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> version of <span class="search-hit mathjax">Unimodular</span> Gravity (UG) and its deformations in the form of gauge theories with spontaneously broken diffeomorphism invariance. Actions defining such theories depends on the curvature of an $SO(3,\mathbb{C})$ gauge connection and the field strength of a (real) 3-form (or equivalently its dual vector density). We obtain the pure connection action of the theory from the corresponding Plebanski action by integrating out auxiliary fields. Then we show that the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> form of UG can be included in a wider class of theories which propagate two (complex) degrees of freedom.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2512.18753v1-abstract-full').style.display = 'none'; document.getElementById('2512.18753v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 21 December, 2025; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> December 2025.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">7 pages</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2508.20794">arXiv:2508.20794</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2508.20794">pdf</a>, <a href="https://arxiv.org/ps/2508.20794">ps</a>, <a href="https://arxiv.org/format/2508.20794">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        Singularity Resolution of Quantum Black Holes in (A)dS
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Ried%2C+S">Sofie Ried</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2508.20794v1-abstract-short" style="display: inline;">
+        &hellip;break down of the classical theory. In this paper, we demonstrate a resolution of the Schwarzschild-(Anti-)de Sitter singularity by imposing unitary evolution with respect to <span class="search-hit mathjax">unimodular</span> time. Employing the&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2508.20794v1-abstract-full').style.display = 'inline'; document.getElementById('2508.20794v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2508.20794v1-abstract-full" style="display: none;">
+        The singularities present at the centre of black holes signal a break down of the classical theory. In this paper, we demonstrate a resolution of the Schwarzschild-(Anti-)de Sitter singularity by imposing unitary evolution with respect to <span class="search-hit mathjax">unimodular</span> time. Employing the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> formulation of <span class="search-hit mathjax">unimodular</span> gravity, we perform a canonical quantization on a symmetry-reduced Schwarzschild-(Anti-) de Sitter model. This leads to a Wheeler-DeWitt equation that effectively becomes a Schrödinger equation in <span class="search-hit mathjax">unimodular</span> time. By imposing unitarity, we discover a family of quantum theories in which the classical singularity is resolved. These theories each allow only semiclassical states corresponding to one mass sign: either positive, negative, or zero. Furthermore, we derive an analytical expression for the quantum-corrected Schwarzschild metric, which is modified by a new length scale $r_{min}$ that governs the black hole&#39;s transition to a white hole.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2508.20794v1-abstract-full').style.display = 'none'; document.getElementById('2508.20794v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 28 August, 2025; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> August 2025.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">4 pages, 1 figure</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2505.13548">arXiv:2505.13548</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2505.13548">pdf</a>, <a href="https://arxiv.org/ps/2505.13548">ps</a>, <a href="https://arxiv.org/format/2505.13548">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        Alternative Action for Generalized <span class="search-hit mathjax">Unimodular</span> Gravity
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Nesterov%2C+D">Dmitry Nesterov</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2505.13548v1-abstract-short" style="display: inline;">
+        We present an alternative formulation of generalized <span class="search-hit mathjax">unimodular</span> gravity (GUMG), a class of modifications to general relativity characterized by a special partial breaking of general coordinate covariance. The action for this formulation is derived constructively through a sequence of equivalent representations, starting from the original GUMG setup and exten&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2505.13548v1-abstract-full').style.display = 'inline'; document.getElementById('2505.13548v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2505.13548v1-abstract-full" style="display: none;">
+        We present an alternative formulation of generalized <span class="search-hit mathjax">unimodular</span> gravity (GUMG), a class of modifications to general relativity characterized by a special partial breaking of general coordinate covariance. The action for this formulation is derived constructively through a sequence of equivalent representations, starting from the original GUMG setup and extending the configuration space and gauge structure by introducing time parametrization. Our approach, based on a canonical formalism, parallels the method used by <span class="search-hit mathjax">Henneaux</span> and <span class="search-hit mathjax">Teitelboim</span> to covariantize the action of <span class="search-hit mathjax">unimodular</span> gravity (UMG), which was generalized to consistently accommodate a parameterization via local fields for the entire GUMG family. For completeness, we explore the dynamical structure of the theory and provide a detailed account of its gauge properties. A notable consequence of the consistent parametrization is the emergence of explicit spatial delocalization in the action, manifestations of which we carefully examine. Within the GUMG family, we identify a subfamily of models described by a local action. While preserving the essential structural features, these models avoid the complications of spatial nonlocality allowing a clearer analysis. The dynamical and constraint structures of GUMG family models are different from those of UMG, however the latter appears as an exceptional special case within the family, providing valuable comparative insights.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2505.13548v1-abstract-full').style.display = 'none'; document.getElementById('2505.13548v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 19 May, 2025; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> May 2025.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">51 pages (33 - main text, 14 - appendices),</span>
+    </p>
+    
+
+    
+      <p class="comments is-size-7">
+        
+
+        
+          <span class="has-text-black-bis has-text-weight-semibold">MSC Class:</span>
+          83D05 (Primary) 70H45 (Secondary)
+        
+
+        
+      </p>
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2501.17213">arXiv:2501.17213</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2501.17213">pdf</a>, <a href="https://arxiv.org/format/2501.17213">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        <span class="search-hit mathjax">Unimodular</span> JT gravity and de Sitter quantum cosmology
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Alexandre%2C+B">Bruno Alexandre</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Etkin%2C+A">Altay Etkin</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Rassouli%2C+F">Farbod-Sayyed Rassouli</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2501.17213v2-abstract-short" style="display: inline;">
+        In this work, we show that a gauge-theoretic description of Jackiw-<span class="search-hit mathjax">Teitelboim</span> (JT) gravity naturally yields a&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2501.17213v2-abstract-full').style.display = 'inline'; document.getElementById('2501.17213v2-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2501.17213v2-abstract-full" style="display: none;">
+        In this work, we show that a gauge-theoretic description of Jackiw-<span class="search-hit mathjax">Teitelboim</span> (JT) gravity naturally yields a <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> (HT) <span class="search-hit mathjax">unimodular</span> gravity via a central extension of its isometry group, valid for both flat and curved two-dimensional spacetimes. HT gravity introduces a <span class="search-hit mathjax">unimodular</span> time canonically conjugate to the cosmological constant, serving as a physical time in quantum cosmology. By studying the mini-superspace reduction of $\text{HT}_2$ gravity, the Wheeler-DeWitt equation becomes a Schrödinger-like equation, giving a consistent and unitary quantum theory. Analysis of the wavefunction&#39;s probability density reveals a quantum distribution for the scale factor $a$, offering a quantum perspective on the expansion and contraction of the universe. In this perspective, the possibility of reaching the singular point $a=0$ signals that topology change could occur. Finally, we give a consistent quantum description of <span class="search-hit mathjax">unimodular</span> time that aligns seamlessly with Page-Wootters formulation of quantum mechanics, where quantum correlations between <span class="search-hit mathjax">unimodular</span> time and JT gravity are studied in $\text{HT}_2$ quantum cosmology.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2501.17213v2-abstract-full').style.display = 'none'; document.getElementById('2501.17213v2-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 12 March, 2025; <span class="has-text-black-bis has-text-weight-semibold">v1</span> submitted 28 January, 2025;
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> January 2025.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">14 pages, 3 figures; v2: minor corrections</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2412.16139">arXiv:2412.16139</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2412.16139">pdf</a>, <a href="https://arxiv.org/ps/2412.16139">ps</a>, <a href="https://arxiv.org/format/2412.16139">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+          
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> Form of the Generalized <span class="search-hit mathjax">Unimodular</span> Gravity Action
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Nesterov%2C+D">Dmitry Nesterov</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Lyamkina%2C+K">Ksenia Lyamkina</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2412.16139v2-abstract-short" style="display: inline;">
+        We propose an alternative description of generalized <span class="search-hit mathjax">unimodular</span> gravity (GUMG), extending the&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2412.16139v2-abstract-full').style.display = 'inline'; document.getElementById('2412.16139v2-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2412.16139v2-abstract-full" style="display: none;">
+        We propose an alternative description of generalized <span class="search-hit mathjax">unimodular</span> gravity (GUMG), extending the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> approach to <span class="search-hit mathjax">unimodular</span> gravity (UMG). The central feature of this formulation is the consistent incorporation of time reparameterization, which enhances the gauge structure and reveals a spatial nonlocality hidden in the dynamics of the original formulation. We examine the resulting dynamics, emphasizing the effects of spatial nonlocality, and outline the constraint structure. We show that the gauge symmetry in the gravitational sector is extended by a functionally incomplete symmetry, as occurs in the <span class="search-hit mathjax">unimodular</span> gravity. However, in contrast to the latter, the resulting action is not fully diffeomorphism-invariant.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2412.16139v2-abstract-full').style.display = 'none'; document.getElementById('2412.16139v2-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 21 May, 2025; <span class="has-text-black-bis has-text-weight-semibold">v1</span> submitted 20 December, 2024;
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> December 2024.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">5 pages, v2: misprints corrected</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2305.02349">arXiv:2305.02349</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2305.02349">pdf</a>, <a href="https://arxiv.org/format/2305.02349">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="Cosmology and Nongalactic Astrophysics">astro-ph.CO</span>
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Phenomenology">hep-ph</span>
+          
+        </div>
+      
+        
+          <div class="is-inline-block" style="margin-left: 0.5rem">
+            <div class="tags has-addons">
+              <span class="tag is-dark is-size-7">doi</span>
+              <span class="tag is-light is-size-7"><a class="" href="https://doi.org/10.1103/PhysRevD.108.025005">10.1103/PhysRevD.108.025005 <i class="fa fa-external-link" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        de Sitter Space Decay and Cosmological Constant Relaxation in <span class="search-hit mathjax">Unimodular</span> Gravity with Charged Membranes
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Kaloper%2C+N">Nemanja Kaloper</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2305.02349v2-abstract-short" style="display: inline;">
+        General covariant <span class="search-hit mathjax">unimodular</span> gravity frameworks, based on the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> formulation, are, in disguise, precisely $4$-form field theories corrected with higher dimension operators. In the presence of charged tensional membranes, any de Sitter space in all such theories i&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2305.02349v2-abstract-full').style.display = 'inline'; document.getElementById('2305.02349v2-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2305.02349v2-abstract-full" style="display: none;">
+        General covariant <span class="search-hit mathjax">unimodular</span> gravity frameworks, based on the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> formulation, are, in disguise, precisely $4$-form field theories corrected with higher dimension operators. In the presence of charged tensional membranes, any de Sitter space in all such theories is unstable and decays. If the fluxes sourced by membranes are mutually incommensurate, de Sitter geometries comprise a very refined discretuum of states. Whenever the $4$-form sector is dominated by terms linear in flux the almost-Minkowski space is the unique long-time attractor. As a result, a tiny cosmological constant is natural in all such frameworks, without appealing to anthropic reasoning.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2305.02349v2-abstract-full').style.display = 'none'; document.getElementById('2305.02349v2-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 10 July, 2023; <span class="has-text-black-bis has-text-weight-semibold">v1</span> submitted 3 May, 2023;
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> May 2023.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">28 pages, 5 figures; v2: Final version as published in PRD: title changed in journal, added discussion, added labels in a figure, extra references</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2303.12842">arXiv:2303.12842</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2303.12842">pdf</a>, <a href="https://arxiv.org/format/2303.12842">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+        
+          <div class="is-inline-block" style="margin-left: 0.5rem">
+            <div class="tags has-addons">
+              <span class="tag is-dark is-size-7">doi</span>
+              <span class="tag is-light is-size-7"><a class="" href="https://doi.org/10.1103/PhysRevD.108.024031">10.1103/PhysRevD.108.024031 <i class="fa fa-external-link" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        Dynamical <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> Gravity
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Albertini%2C+E">Emma Albertini</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Barnes%2C+K">Kyle Barnes</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Herczeg%2C+G">Gabriel Herczeg</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2303.12842v2-abstract-short" style="display: inline;">
+        We consider a modified gravity model which we call &#34;dynamical <span class="search-hit mathjax">Henneaux</span>-&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2303.12842v2-abstract-full').style.display = 'inline'; document.getElementById('2303.12842v2-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2303.12842v2-abstract-full" style="display: none;">
+        We consider a modified gravity model which we call &#34;dynamical <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> gravity&#34; because of its close relationship with the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> formulation of <span class="search-hit mathjax">unimodular</span> gravity. The latter is a fully diffeomorphism-invariant formulation of <span class="search-hit mathjax">unimodular</span> gravity, where full diffeomorphism invariance is achieved by introducing two additional non-dynamical fields: a scalar, which plays the role of a cosmological constant, and a three-form whose exterior derivative is the spacetime volume element. Dynamical <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> gravity is a generalization of this model that includes kinetic terms for both the scalar and the three-form with arbitrary couplings. We study the field equations for the cases of spherically symmetric and homogeneous, isotropic configurations. In the spherically symmetric case, we solve the field equations analytically for small values of the coupling to obtain an approximate black hole solution. In the homogeneous and isotropic case, we perturb around de Sitter space to find an approximate cosmological background for our model.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2303.12842v2-abstract-full').style.display = 'none'; document.getElementById('2303.12842v2-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 15 June, 2023; <span class="has-text-black-bis has-text-weight-semibold">v1</span> submitted 22 March, 2023;
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> March 2023.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">10 pages, 2 figures</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2301.13623">arXiv:2301.13623</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2301.13623">pdf</a>, <a href="https://arxiv.org/ps/2301.13623">ps</a>, <a href="https://arxiv.org/format/2301.13623">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+          
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        <span class="search-hit mathjax">Unimodular</span> Gravity in Covariant Formalism
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Kluson%2C+J">J. Kluson</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Matous%2C+B">B. Matous</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2301.13623v1-abstract-short" style="display: inline;">
+        In this short note we study <span class="search-hit mathjax">unimodular</span> gravity in Weyl-De Donder formalism. We find corresponding Hamiltonian and study consequence of the&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2301.13623v1-abstract-full').style.display = 'inline'; document.getElementById('2301.13623v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2301.13623v1-abstract-full" style="display: none;">
+        In this short note we study <span class="search-hit mathjax">unimodular</span> gravity in Weyl-De Donder formalism. We find corresponding Hamiltonian and study consequence of the <span class="search-hit mathjax">unimodular</span> constraint on the conjugate covariant momenta. We also find covariant Hamiltonian for <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> <span class="search-hit mathjax">unimodular</span> action and study corresponding equations of motion.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2301.13623v1-abstract-full').style.display = 'none'; document.getElementById('2301.13623v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 31 January, 2023; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> January 2023.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">19 pages</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2203.15714">arXiv:2203.15714</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2203.15714">pdf</a>, <a href="https://arxiv.org/format/2203.15714">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Phenomenology">hep-ph</span>
+          
+        </div>
+      
+        
+          <div class="is-inline-block" style="margin-left: 0.5rem">
+            <div class="tags has-addons">
+              <span class="tag is-dark is-size-7">doi</span>
+              <span class="tag is-light is-size-7"><a class="" href="https://doi.org/10.1007/JHEP08(2022)167">10.1007/JHEP08(2022)167 <i class="fa fa-external-link" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        The cosmological constant as a boundary term
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Buchmuller%2C+W">Wilfried Buchmuller</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Dragon%2C+N">Norbert Dragon</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2203.15714v3-abstract-short" style="display: inline;">
+        We compare the path integral for transition functions in <span class="search-hit mathjax">unimodular</span> gravity and in general relativity. In&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2203.15714v3-abstract-full').style.display = 'inline'; document.getElementById('2203.15714v3-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2203.15714v3-abstract-full" style="display: none;">
+        We compare the path integral for transition functions in <span class="search-hit mathjax">unimodular</span> gravity and in general relativity. In <span class="search-hit mathjax">unimodular</span> gravity the cosmological constant is a property of states that are specified at the boundaries whereas in general relativity the cosmological constant is a parameter of the action. <span class="search-hit mathjax">Unimodular</span> gravity with a nondynamical background spacetime volume element has a time variable that is canonically conjugate to the cosmological constant. Wave functions depend on time and satisfy a Schrödinger equation. On the contrary, in the covariant version of <span class="search-hit mathjax">unimodular</span> gravity with a 3-form gauge field, proposed by <span class="search-hit mathjax">Henneaux</span> and <span class="search-hit mathjax">Teitelboim</span>, wave functions are time independent and satisfy a Wheeler-DeWitt equation, as in general relativity. The 3-form gauge field integrated over spacelike hypersurfaces becomes a &#34;cosmic time&#34; only in the semiclassical approximation. In <span class="search-hit mathjax">unimodular</span> gravity the smallness of the observed cosmological constant has to be explained as a property of the initial state.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2203.15714v3-abstract-full').style.display = 'none'; document.getElementById('2203.15714v3-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 27 October, 2022; <span class="has-text-black-bis has-text-weight-semibold">v1</span> submitted 29 March, 2022;
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> March 2022.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">22 pages, minor corrections, agrees with published version</span>
+    </p>
+    
+
+    
+      <p class="comments is-size-7">
+        
+          <span class="has-text-black-bis has-text-weight-semibold">Report number:</span>
+          DESY-22-059
+        
+
+        
+
+        
+      </p>
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2107.09601">arXiv:2107.09601</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2107.09601">pdf</a>, <a href="https://arxiv.org/format/2107.09601">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        Global Dynamics for Newton and Planck
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Vikman%2C+A">Alexander Vikman</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2107.09601v1-abstract-short" style="display: inline;">
+        &hellip;of view of standard quantization, this effective Newton constant is susceptible to quantum fluctuations. This is similar to what happens to the cosmological constant in the <span class="search-hit mathjax">unimodular</span> gravity where the trace part of the Einstein equations is lost in a different way. Using analogy with the&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2107.09601v1-abstract-full').style.display = 'inline'; document.getElementById('2107.09601v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2107.09601v1-abstract-full" style="display: none;">
+        We discuss recently introduced scale-free Einstein equations, where the information from their trace part is lost. These equations are classically equivalent to General Relativity, yet the Newton constant becomes a constant of integration or a global dynamical degree of freedom. Thus, from the point of view of standard quantization, this effective Newton constant is susceptible to quantum fluctuations. This is similar to what happens to the cosmological constant in the <span class="search-hit mathjax">unimodular</span> gravity where the trace part of the Einstein equations is lost in a different way. Using analogy with the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> covariant action for the <span class="search-hit mathjax">unimodular</span> gravity, we consider different general-covariant actions resulting in these dynamics. This setup allows one to formulate the Heisenberg uncertainty relations for the Newton constant and canonically conjugated quantities. Unexpectedly, one of such theories also promotes the Planck&#39;s quantum constant to a global degree of freedom, which is subject to quantum fluctuations. Following analogy with the <span class="search-hit mathjax">unimodular</span> gravity, we discuss non-covariant &#34;unimatter&#34; and &#34;unicurvature&#34; gravities describing the scale-free Einstein equations. Finally, we show that in some limit of the Yang-Mills gauge theory a &#34;frozen&#34; axion-like field can emulate the gravitational Newton constant or even of the quantum Planck constant.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2107.09601v1-abstract-full').style.display = 'none'; document.getElementById('2107.09601v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 20 July, 2021; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> July 2021.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">Contribution to the 2021 Gravitation session of the 55th Rencontres de Moriond</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2101.05347">arXiv:2101.05347</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2101.05347">pdf</a>, <a href="https://arxiv.org/format/2101.05347">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+        
+          <div class="is-inline-block" style="margin-left: 0.5rem">
+            <div class="tags has-addons">
+              <span class="tag is-dark is-size-7">doi</span>
+              <span class="tag is-light is-size-7"><a class="" href="https://doi.org/10.1103/PhysRevD.105.044003">10.1103/PhysRevD.105.044003 <i class="fa fa-external-link" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        Canonical transformations generated by the boundary volume: <span class="search-hit mathjax">Unimodular</span> and non-Abelian teleparallel gravity
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Girelli%2C+F">Florian Girelli</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Osumanu%2C+A">Abdulmajid Osumanu</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Wieland%2C+W">Wolfgang Wieland</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2101.05347v2-abstract-short" style="display: inline;">
+        &hellip;the new variables can be defined in any dimension greater than three. In addition, we study the associated metric and teleparallel formalisms. The former is a variant of the <span class="search-hit mathjax">Henneaux</span>--<span class="search-hit mathjax">Teitelboim</span> model for <span class="search-hit mathjax">unimodular</span> gravity. The latter provides a non-Abelian generalization of the&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2101.05347v2-abstract-full').style.display = 'inline'; document.getElementById('2101.05347v2-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2101.05347v2-abstract-full" style="display: none;">
+        Recently, a new choice of variables was identified to understand how the quantum group structure appeared in three-dimensional gravity [1]. These variables are introduced via a canonical transformation generated by a boundary term. We show that this boundary term can actually be taken to be the volume of the boundary and that the new variables can be defined in any dimension greater than three. In addition, we study the associated metric and teleparallel formalisms. The former is a variant of the <span class="search-hit mathjax">Henneaux</span>--<span class="search-hit mathjax">Teitelboim</span> model for <span class="search-hit mathjax">unimodular</span> gravity. The latter provides a non-Abelian generalization of the usual Abelian teleparallel formulation.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2101.05347v2-abstract-full').style.display = 'none'; document.getElementById('2101.05347v2-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 8 February, 2022; <span class="has-text-black-bis has-text-weight-semibold">v1</span> submitted 13 January, 2021;
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> January 2021.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">16 pages, 1 figure</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2011.07055">arXiv:2011.07055</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2011.07055">pdf</a>, <a href="https://arxiv.org/ps/2011.07055">ps</a>, <a href="https://arxiv.org/format/2011.07055">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="Cosmology and Nongalactic Astrophysics">astro-ph.CO</span>
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+        
+          <div class="is-inline-block" style="margin-left: 0.5rem">
+            <div class="tags has-addons">
+              <span class="tag is-dark is-size-7">doi</span>
+              <span class="tag is-light is-size-7"><a class="" href="https://doi.org/10.1088/1475-7516/2021/04/028">10.1088/1475-7516/2021/04/028 <i class="fa fa-external-link" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        Losing the trace to find dynamical Newton or Planck constants
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Jirou%C5%A1ek%2C+P">Pavel Jiroušek</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Shimada%2C+K">Keigo Shimada</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Vikman%2C+A">Alexander Vikman</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Yamaguchi%2C+M">Masahide Yamaguchi</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2011.07055v2-abstract-short" style="display: inline;">
+        &hellip;is a global dynamical degree of freedom which is also a subject to quantization and quantum fluctuations. This is similar to what happens to the cosmological constant in the <span class="search-hit mathjax">unimodular</span> gravity where the trace part of the Einstein equations is lost in a different way. We introduce a constrained variational formulation of these modified Einstein equations. The&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2011.07055v2-abstract-full').style.display = 'inline'; document.getElementById('2011.07055v2-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2011.07055v2-abstract-full" style="display: none;">
+        We show that promoting the trace part of the Einstein equations to a trivial identity results in the Newton constant being an integration constant. Thus, in this formulation the Newton constant is a global dynamical degree of freedom which is also a subject to quantization and quantum fluctuations. This is similar to what happens to the cosmological constant in the <span class="search-hit mathjax">unimodular</span> gravity where the trace part of the Einstein equations is lost in a different way. We introduce a constrained variational formulation of these modified Einstein equations. Then, drawing on analogies with the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> action for <span class="search-hit mathjax">unimodular</span> gravity, we construct different general-covariant actions resulting in these dynamics. The inverse of dynamical Newton constant is canonically conjugated to the Ricci scalar integrated over spacetime. Surprisingly, instead of the dynamical Newton constant one can formulate an equivalent theory with a dynamical Planck constant. Finally, we show that an axion-like field can play a role of the gravitational Newton constant or even of the quantum Planck constant.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2011.07055v2-abstract-full').style.display = 'none'; document.getElementById('2011.07055v2-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 15 April, 2021; <span class="has-text-black-bis has-text-weight-semibold">v1</span> submitted 13 November, 2020;
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> November 2020.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">13 pages+refs, no figures, updated refs, corrected typos, extended discussion</span>
+    </p>
+    
+
+    
+
+    
+      <p class="comments is-size-7">
+        <span class="has-text-black-bis has-text-weight-semibold">Journal ref:</span>
+        JCAP 04 (2021) 028
+      </p>
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/2001.03169">arXiv:2001.03169</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/2001.03169">pdf</a>, <a href="https://arxiv.org/format/2001.03169">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        Axionic cosmological constant
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Hammer%2C+K">Katrin Hammer</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Jirousek%2C+P">Pavel Jirousek</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Vikman%2C+A">Alexander Vikman</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="2001.03169v1-abstract-short" style="display: inline;">
+        &hellip;is a mimetic construction with gauge fields playing the role of dynamical variables. These fields compose the Chern-Simons current instead of the vector field used in the <span class="search-hit mathjax">Henneaux</span> and <span class="search-hit mathjax">Teitelboim</span> formulation of the <span class="search-hit mathjax">unimodular</span> gravity. The equations of motion exactly reproduce the&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2001.03169v1-abstract-full').style.display = 'inline'; document.getElementById('2001.03169v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="2001.03169v1-abstract-full" style="display: none;">
+        We propose a novel, higher-derivative, Weyl-invariant and generally-covariant theory for the cosmological constant. This theory is a mimetic construction with gauge fields playing the role of dynamical variables. These fields compose the Chern-Simons current instead of the vector field used in the <span class="search-hit mathjax">Henneaux</span> and <span class="search-hit mathjax">Teitelboim</span> formulation of the <span class="search-hit mathjax">unimodular</span> gravity. The equations of motion exactly reproduce the traceless Einstein equations. We demonstrate that, reformulated in Weyl-invariant variables, this novel theory reduces to standard general relativity with the cosmological constant as a Lagrange multiplier. This Lagrange multiplier has an axion-like coupling.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('2001.03169v1-abstract-full').style.display = 'none'; document.getElementById('2001.03169v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 9 January, 2020; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> January 2020.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">15 pages+refs, no figures, comments welcome!</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/1811.09547">arXiv:1811.09547</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/1811.09547">pdf</a>, <a href="https://arxiv.org/format/1811.09547">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="Cosmology and Nongalactic Astrophysics">astro-ph.CO</span>
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+          
+        </div>
+      
+        
+          <div class="is-inline-block" style="margin-left: 0.5rem">
+            <div class="tags has-addons">
+              <span class="tag is-dark is-size-7">doi</span>
+              <span class="tag is-light is-size-7"><a class="" href="https://doi.org/10.1088/1475-7516/2019/04/004">10.1088/1475-7516/2019/04/004 <i class="fa fa-external-link" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        New Weyl-invariant vector-tensor theory for the cosmological constant
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Jirou%C5%A1ek%2C+P">Pavel Jiroušek</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Vikman%2C+A">Alexander Vikman</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="1811.09547v1-abstract-short" style="display: inline;">
+        &hellip;be induced by extending the mimetic construction to vector fields of conformal weight four. We demonstrate that in gauge-invariant variables this novel theory reduces to the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> description of the <span class="search-hit mathjax">unimodular</span> gravity. Hence, compared with the standard general relat&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('1811.09547v1-abstract-full').style.display = 'inline'; document.getElementById('1811.09547v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="1811.09547v1-abstract-full" style="display: none;">
+        We introduce a new Weyl-invariant and generally-covariant vector-tensor theory with higher derivatives. This theory can be induced by extending the mimetic construction to vector fields of conformal weight four. We demonstrate that in gauge-invariant variables this novel theory reduces to the <span class="search-hit mathjax">Henneaux</span>-<span class="search-hit mathjax">Teitelboim</span> description of the <span class="search-hit mathjax">unimodular</span> gravity. Hence, compared with the standard general relativity, our new higher derivative vector-tensor theory has only one new global degree of freedom - the cosmological constant. Finally we discuss potential extensions of this vector-tensor theory.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('1811.09547v1-abstract-full').style.display = 'none'; document.getElementById('1811.09547v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 23 November, 2018; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> November 2018.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">9 pages+references, comments are welcome</span>
+    </p>
+    
+
+    
+
+    
+      <p class="comments is-size-7">
+        <span class="has-text-black-bis has-text-weight-semibold">Journal ref:</span>
+        JCAP04(2019)004
+      </p>
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/0904.4841">arXiv:0904.4841</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/0904.4841">pdf</a>, <a href="https://arxiv.org/ps/0904.4841">ps</a>, <a href="https://arxiv.org/format/0904.4841">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+        </div>
+      
+        
+          <div class="is-inline-block" style="margin-left: 0.5rem">
+            <div class="tags has-addons">
+              <span class="tag is-dark is-size-7">doi</span>
+              <span class="tag is-light is-size-7"><a class="" href="https://doi.org/10.1103/PhysRevD.80.084003">10.1103/PhysRevD.80.084003 <i class="fa fa-external-link" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        The quantization of <span class="search-hit mathjax">unimodular</span> gravity and the cosmological constant problem
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Smolin%2C+L">Lee Smolin</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="0904.4841v1-abstract-short" style="display: inline;">
+        A quantization of <span class="search-hit mathjax">unimodular</span> gravity is described, which results in a quantum effective action which is also&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('0904.4841v1-abstract-full').style.display = 'inline'; document.getElementById('0904.4841v1-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="0904.4841v1-abstract-full" style="display: none;">
+        A quantization of <span class="search-hit mathjax">unimodular</span> gravity is described, which results in a quantum effective action which is also <span class="search-hit mathjax">unimodular</span>, ie a function of a metric with fixed determinant. A consequence is that contributions to the energy momentum tensor of the form of the metric times a spacetime constant, whether classical or quantum, are not sources of curvature in the equations of motion derived from the quantum effective action. This solves the first cosmological constant problem, which is suppressing the enormous contributions to the cosmological constant coming from quantum corrections. We discuss several forms of uniodular gravity and put two of them, including one proposed by <span class="search-hit mathjax">Henneaux</span> and <span class="search-hit mathjax">Teitelboim</span>, in constrained Hamiltonian form. The path integral is constructed from the latter. Furthermore, the second cosmological constant problem, which is why the measured value is so small, is also addressed by this theory. We argue that a mechanism first proposed by Ng and van Dam for suppressing the cosmological constant by quantum effects obtains at the semiclassical level.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('0904.4841v1-abstract-full').style.display = 'none'; document.getElementById('0904.4841v1-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 30 April, 2009; 
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> April 2009.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">22 pages, no figures</span>
+    </p>
+    
+
+    
+
+    
+  </li>
+
+  <li class="arxiv-result">
+    <div class="is-marginless">
+      <p class="list-title is-inline-block"><a href="https://arxiv.org/abs/0809.1371">arXiv:0809.1371</a>
+        <span>&nbsp;[<a href="https://arxiv.org/pdf/0809.1371">pdf</a>, <a href="https://arxiv.org/ps/0809.1371">ps</a>, <a href="https://arxiv.org/format/0809.1371">other</a>]&nbsp;</span>
+      </p>
+      <div class="tags is-inline-block">
+        <span class="tag is-small is-link tooltip is-tooltip-top" data-tooltip="High Energy Physics - Theory">hep-th</span>
+        
+          
+            <span class="tag is-small is-grey tooltip is-tooltip-top" data-tooltip="General Relativity and Quantum Cosmology">gr-qc</span>
+          
+        </div>
+      
+        
+          <div class="is-inline-block" style="margin-left: 0.5rem">
+            <div class="tags has-addons">
+              <span class="tag is-dark is-size-7">doi</span>
+              <span class="tag is-light is-size-7"><a class="" href="https://doi.org/10.1088/1475-7516/2010/08/015">10.1088/1475-7516/2010/08/015 <i class="fa fa-external-link" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        
+      
+    </div>
+    
+    <p class="title is-5 mathjax">
+      
+        Semiclassical <span class="search-hit mathjax">Unimodular</span> Gravity
+      
+    </p>
+    <p class="authors">
+      <span class="has-text-black-bis has-text-weight-semibold">Authors:</span>
+      
+      <a href="/search/?searchtype=author&amp;query=Fiol%2C+B">Bartomeu Fiol</a>, 
+      
+      <a href="/search/?searchtype=author&amp;query=Garriga%2C+J">Jaume Garriga</a>
+      
+    </p>
+    
+    <p class="abstract mathjax">
+      <span class="search-hit">Abstract</span>:
+      <span class="abstract-short has-text-grey-dark mathjax" id="0809.1371v3-abstract-short" style="display: inline;">
+        Classically, <span class="search-hit mathjax">unimodular</span> gravity is known to be equivalent to General Relativity (GR), except for the fact that the effective cosmological constant $Λ$ has the status of an integration constant. Here, we explore various formulations of&hellip;
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('0809.1371v3-abstract-full').style.display = 'inline'; document.getElementById('0809.1371v3-abstract-short').style.display = 'none';">&#9661; More</a>
+      </span>
+      <span class="abstract-full has-text-grey-dark mathjax" id="0809.1371v3-abstract-full" style="display: none;">
+        Classically, <span class="search-hit mathjax">unimodular</span> gravity is known to be equivalent to General Relativity (GR), except for the fact that the effective cosmological constant $Λ$ has the status of an integration constant. Here, we explore various formulations of <span class="search-hit mathjax">unimodular</span> gravity beyond the classical limit. We first consider the non-generally covariant action formulation in which the determinant of the metric is held fixed to unity. We argue that the corresponding quantum theory is also equivalent to General Relativity for localized perturbative processes which take place in generic backgrounds of infinite volume (such as asymptotically flat spacetimes). Next, using the same action, we calculate semiclassical non-perturbative quantities, which we expect will be dominated by Euclidean instanton solutions. We derive the entropy/area ratio for cosmological and black hole horizons, finding agreement with GR for solutions in backgrounds of infinite volume, but disagreement for backgrounds with finite volume. In deriving the above results, the path integral is taken over histories with fixed 4-volume. We point out that the results are different if we allow the 4-volume of the different histories to vary over a continuum range. In this &#34;generalized&#34; version of <span class="search-hit mathjax">unimodular</span> gravity, one recovers the full set of Einstein&#39;s equations in the classical limit, including the trace, so $Λ$ is no longer an integration constant. Finally, we consider the generally covariant theory due to <span class="search-hit mathjax">Henneaux</span> and <span class="search-hit mathjax">Teitelboim</span>, which is classically equivalent to <span class="search-hit mathjax">unimodular</span> gravity. In this case, the standard semiclassical GR results are recovered provided that the boundary term in the Euclidean action is chosen appropriately.
+        <a class="is-size-7" style="white-space: nowrap;" onclick="document.getElementById('0809.1371v3-abstract-full').style.display = 'none'; document.getElementById('0809.1371v3-abstract-short').style.display = 'inline';">&#9651; Less</a>
+      </span>
+    </p>
+    
+
+    <p class="is-size-7"><span class="has-text-black-bis has-text-weight-semibold">Submitted</span> 29 July, 2010; <span class="has-text-black-bis has-text-weight-semibold">v1</span> submitted 8 September, 2008;
+      <span class="has-text-black-bis has-text-weight-semibold">originally announced</span> September 2008.
+      
+    </p>
+    
+    <p class="comments is-size-7">
+      <span class="has-text-black-bis has-text-weight-semibold">Comments:</span>
+      <span class="has-text-grey-dark mathjax">Substantially revised version, with new results and added discussion</span>
+    </p>
+    
+
+    
+
+    
+      <p class="comments is-size-7">
+        <span class="has-text-black-bis has-text-weight-semibold">Journal ref:</span>
+        JCAP 1008:015,2010
+      </p>
+    
+  </li>
+
+</ol>
+
+
+  
+
+
+      <div class="is-hidden-tablet">
+        <!-- feedback for mobile only -->
+        <span class="help" style="display: inline-block;"><a href="https://github.com/arXiv/arxiv-search/releases">Search v0.5.6 released 2020-02-24</a>&nbsp;&nbsp;</span>
+      </div>
+    </div>
+
+  </main>
+  <footer>
+    <footer class="ds-site-footer">
+  <div class="ds-site-footer-grid">
+    <div class="ds-site-footer-main">
+      <div class="ds-site-footer-ack">
+        We gratefully acknowledge support from our <a href="https://info.arxiv.org/about/major_funders.html"><strong>major funders</strong></a>,
+        <a href="https://info.arxiv.org/about/ourmembers.html"><strong>member institutions</strong></a><span class="ack-member-inline" hidden>, <strong></strong></span>,
+        and all contributors.
+      </div>
+      <nav class="ds-site-footer-links" aria-label="Site navigation">
+        <a href="https://info.arxiv.org/about">About</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help">Help</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/contact.html">Contact</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/subscribe.html">Subscribe</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/license/index.html">Copyright</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/policies/privacy_policy.html">Privacy</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/web_accessibility.html">Accessibility</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://status.arxiv.org/" target="_blank" rel="noopener noreferrer">Operational Status<span class="is-sr-only"> (opens in new tab)</span></a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+  </footer>
+  <script src="https://static.arxiv.org/static/base/1.0.0a5/js/member_acknowledgement.js"></script>
+  </body>
+</html>

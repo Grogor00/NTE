@@ -4,6 +4,19 @@ subtitle: "The boundary-expansion field's effective potential, and what the fram
 author: "Gregory Lyndon White"
 date: "2026-09-28 (v10.19.0)"
 ---
+<!-- DEPS v1
+status: live
+owns:   vnte_trajectory, h_gb_identity
+uses:   
+claims:
+  - id: h_gb_identity  tier: UNSET  basis: C08#F5_beta_MPl2_Scratch_to_confirm
+  - id: cpn_antipodal_cpn  tier: withdrawn  basis: snippet=point (y = 0) where bilateral CPN-symmetric structure reflects the geometry between sha=aa8de3b032a2
+  - id: kappa0_coupling_interpretation  tier: withdrawn  basis: snippet=not the dark-matter Hopf coupling $\kappa_0=3/\sqrt{4\pi}$ (Companion 7). sha=830b87b0a0a2
+refs:   
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
 
 > **Status.** Corpus v10.19.0 · last ratified change 2026-09-28 · N_HH token pass, exit-(a) regrade
 > Canonical source: `Core_Papers\`. Open items affecting this paper: cosmological origin sector open.
@@ -64,7 +77,7 @@ with (1) enforced by μ(N). **That μ term is withdrawn** (Companion 9 Door B). 
 
 **Working profiles.** Two working profiles are used for analytic-continuation tractability. The *post-locking* profile |Φ_NTE|²(N) = Φ₀²·e^{−N} (for N > N_lock) gives a single equation of state throughout the post-locking regime; it does not match ΛCDM history (radiation ε_H = +2, matter +3/2, Λ-domination ≈ 0) but captures the structural geometric content under analytic continuation, and quantitative work on the actual trajectory must use the real H(N). The *pre-temporal* profile |Φ_NTE|²(y) = (Φ₀²·e^{−N_lock}/N_lock)·y for y ∈ (0, N_lock) is the unique power law admitting a non-trivial straight-line trajectory in the surface-ontology variable z(y), with z_pre(y) = (π/(2N_lock))·y connecting z(0) = 0 to z(N_lock) = π/2. The structural conclusions below follow from these profiles' qualitative features, not their specific exponential or linear character: F1 is profile-independent; F2 and F3's specific values are profile-dependent in detail but their qualitative content (the signature change at gauge birth) is profile-robust.
 
-**Two pre-temporal epochs.** The locking transition sits at y = N_lock ≈ 0.1 (where the C¹ kink in dz/dy occurs). Upstream of it is the Hartle-Hawking de Sitter sub-phase of roughly N_HH = −ln(β_NTE·M_Pl) ≈ 63.4 e-folds at H ≈ M_Pl. **N_HH is an energy-scale ratio, not the inflationary pivot depth N_*; the two are distinct quantities, and their conflation is the origin of the withdrawn native (n_s, r).** Ending at the Janus point (y = 0) where bilateral CPN-symmetric structure reflects the geometry between branches. F1, F2, and F3 concern the locking transition; F4 and F5 concern the Hartle-Hawking sub-phase. That these are distinct epochs — a ~63-e-fold de Sitter sub-phase followed by a ~0.1-e-fold locking transition — is the natural reconciliation of the framework's two e-fold counts (the energy-scale ratio N_HH ≈ 63.4 and the locking span N_lock ≈ 0.1), and it becomes load-bearing for the perturbation analysis in F4.
+**Two pre-temporal epochs.** The locking transition sits at y = N_lock ≈ 0.1 (where the C¹ kink in dz/dy occurs). Upstream of it is the Hartle-Hawking de Sitter sub-phase of roughly N_HH = −ln(β_NTE·M_Pl) ≈ 63.4 e-folds at H ≈ M_Pl. **N_HH is an energy-scale ratio, not the inflationary pivot depth N_*; the two are distinct quantities, and their conflation is the origin of the withdrawn native (n_s, r).** F1, F2, and F3 concern the locking transition; F4 and F5 concern the Hartle-Hawking sub-phase. That these are distinct epochs — a ~63-e-fold de Sitter sub-phase followed by a ~0.1-e-fold locking transition — is the natural reconciliation of the framework's two e-fold counts (the energy-scale ratio N_HH ≈ 63.4 and the locking span N_lock ≈ 0.1), and it becomes load-bearing for the perturbation analysis in F4.
 
 ## 3. F1 — ℓ = 1/H
 
@@ -134,7 +147,7 @@ This does not say NTE cannot recover the observed n_s; it says **native** recove
 
 ## 7. F5 — the M₁ 1/3-weighting is not a saddle feature
 
-A candidate for the lightest heavy Majorana scale, M₁ ≈ M_Pl·e^{−N_HH/3} ≈ 1.8 × 10⁹ GeV, sits within an order-unity factor of the leptogenesis scale and is dimensionally equivalent to (M_Pl²·H_GB)^{1/3}. The natural question is whether this one-third weighting is a feature of the Hartle-Hawking saddle — whether H at the one-third point of the e-fold path equals M₁ under any candidate profile:
+A candidate for the lightest heavy Majorana scale sits within an order-unity factor of the leptogenesis scale and is dimensionally equivalent to (M_Pl²·H_GB)^{1/3}. The natural question is whether this one-third weighting is a feature of the Hartle-Hawking saddle — whether H at the one-third point of the e-fold path equals M₁ under any candidate profile:
 
 | Profile | H(N = N_HH/3)/M_Pl | matches M_Pl·e^{−N_HH/3}? |
 |---|---|---|
@@ -146,7 +159,7 @@ A candidate for the lightest heavy Majorana scale, M₁ ≈ M_Pl·e^{−N_HH/3} 
 
 Only the exponential-decay profile places H(N_HH/3) at M_Pl·e^{−N_HH/3} — and that profile gives n_s = −1. The profiles that recover the observed n_s put H at the one-third point near M_Pl, nowhere near M_Pl·e^{−N_HH/3}.
 
-**The finding.** The one-third weighting cannot share an origin with the saddle that produces n_s; its geometric origin lies elsewhere. The cube-root structure M₁ ~ (M_Pl²·H_GB)^{1/3} reads naturally as a three-dimensional geometric mean, arising from three-dimensional geometric structure — and S³, with its Hopf-bundle and the seesaw chain on it, is three-dimensional. The candidate's origin is most plausibly the Hopf-bundle / seesaw structure on S³ rather than the inflationary saddle. (This is consistent with the heavy-scale construction in Companion 10, where M₁ = (8π)^{1/3}(M_Pl²H_GB)^{1/3} is read as a three-dimensional geometric mean with a Hopf-Planck × Majorana-doubling prefactor.) The search for M₁'s origin therefore shifts from the inflationary saddle to the three-dimensional geometric structure of S³ — for instance a seesaw geometric mean over scales whose product is M_Pl²·H_GB, or a flux-quantisation condition through a Hopf-bundle three-volume.
+**The finding.** The one-third weighting cannot share an origin with the saddle that produces n_s; its geometric origin lies elsewhere. The cube-root structure M₁ ~ (M_Pl²·H_GB)^{1/3} reads naturally as a three-dimensional geometric mean, arising from three-dimensional geometric structure — and S³, with its Hopf-bundle and the seesaw chain on it, is three-dimensional. The candidate's origin is most plausibly the Hopf-bundle / seesaw structure on S³ rather than the inflationary saddle. The search for M₁'s origin therefore shifts from the inflationary saddle to the three-dimensional geometric structure of S³ — for instance a seesaw geometric mean over scales whose product is M_Pl²·H_GB, or a flux-quantisation condition through a Hopf-bundle three-volume.
 
 ## 8. The spectral-action confluence
 
@@ -156,11 +169,11 @@ The $V_E$ structure matched on the trajectory is the Einstein-frame image of a q
 
 $$V_E = \frac{\lambda\Phi^4}{\bigl(1+\Phi^2/(6M_{\mathrm{Pl}}^2)\bigr)^2},$$
 
-which is exactly the deposited confluence form $V_E(x)=\lambda_0 x^4/(1+(\kappa_{\mathrm{cfm}}^2/12)x^2)^2$ once the coefficient identity $\kappa_{\mathrm{cfm}}=\sqrt{2}/M_{\mathrm{Pl}}$ is imposed (the $/12$ is $\xi/2=1/12$ surfacing through $\Omega^4$ — structurally forced given $\xi=1/6$, and frame-algebraic, not Hopf-topological). This answers the Read §6 fragility question: the denominator coefficient does not need a Hopf-fibre derivation to be forced; the earlier identification $\kappa_{\mathrm{cfm}}=\sqrt{2\pi}/M_{\mathrm{Pl}}$ is withdrawn (off by $\sqrt{\pi}$; Working note). Notation: $\kappa_{\mathrm{cfm}}$ here is the confluence coefficient — not the dark-matter Hopf coupling $\kappa_0=3/\sqrt{4\pi}$ (Companion 7).
+which is exactly the deposited confluence form $V_E(x)=\lambda_0 x^4/(1+(\kappa_{\mathrm{cfm}}^2/12)x^2)^2$ once the coefficient identity $\kappa_{\mathrm{cfm}}=\sqrt{2}/M_{\mathrm{Pl}}$ is imposed (the $/12$ is $\xi/2=1/12$ surfacing through $\Omega^4$ — structurally forced given $\xi=1/6$, and frame-algebraic, not Hopf-topological). This answers the Read §6 fragility question: the denominator coefficient does not need a Hopf-fibre derivation to be forced; the earlier identification $\kappa_{\mathrm{cfm}}=\sqrt{2\pi}/M_{\mathrm{Pl}}$ is withdrawn (off by $\sqrt{\pi}$; Working note). Notation: $\kappa_{\mathrm{cfm}}$ here is the confluence coefficient — not $\kappa_0=3/\sqrt{4\pi}$ (Companion 12).
 
-This remains a *structural confluence* with NCG cosmology's $V_E$ form — two routes converging on the same effective shape — not a field identification: the spectral-action scalar $\sigma$ is generated by the right-handed-neutrino Majorana mass in the Standard Model spectral triple, while $\Phi_{\mathrm{NTE}}$ is generated by $S^3$ geometry and (per Companion 7) NTE has no right-/left-handed neutrino of that kind. NTE does not inherit the spectral-action $\sigma$.
+This remains a *structural confluence* with NCG cosmology's $V_E$ form — two routes converging on the same effective shape — not a field identification: the spectral-action scalar $\sigma$ is generated by the right-handed-neutrino Majorana mass in the Standard Model spectral triple, while $\Phi_{\mathrm{NTE}}$ is generated by $S^3$ geometry. NTE does not inherit the spectral-action $\sigma$.
 
-**$T_{\mathrm{GB}}$ honesty (cross-ref Companion 9 §4).** The Gaussian-saddle-width value $T_{\mathrm{GB}}=M_{\mathrm{Pl}}/\sqrt{2\pi}$ is conditional on Companion 12 fibre-modulus grounding (not on the withdrawn Door A $\mu(N)+\Phi$ constrained action); the raw spectral-action trace has no scale extremum. The dark-matter $\kappa_0=3/\sqrt{4\pi}$ stands on its su(2)-adjoint / Hopf-monopole origin and is independent of the confluence coefficient $\kappa_{\mathrm{cfm}}$. Confluence form-match above is **historical / audit** under Door B (Companion 17 regraded).
+**$T_{\mathrm{GB}}$ honesty (cross-ref Companion 9 §4).** The Gaussian-saddle-width value $T_{\mathrm{GB}}=M_{\mathrm{Pl}}/\sqrt{2\pi}$ is conditional on Companion 12 fibre-modulus grounding (not on the withdrawn Door A $\mu(N)+\Phi$ constrained action); the raw spectral-action trace has no scale extremum.  Confluence form-match above is **historical / audit** under Door B (Companion 17 regraded).
 
 ## 9. Summary
 

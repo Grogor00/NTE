@@ -1,0 +1,17 @@
+{
+  "n": 40,
+  "g_primary_median_defect": null,
+  "f_primary_median_defect": null,
+  "role_ratio": null,
+  "g_primary_full_roots": 0,
+  "f_primary_full_roots": 0,
+  "geometry_g_primary_median_resid": 0.6227944461823091,
+  "geometry_f_primary_median_resid": 0.1762501346501208,
+  "geometry_pairs": 39,
+  "control_sigma_f_0_median_defect": 0.0,
+  "control_pure_hr_median_defect": 0.0,
+  "control_sigma_g_0_median_defect": 0.0,
+  "controls_pass": true,
+  "substitution_outcome": "no decision",
+  "k5_outcome": "no decision"
+}

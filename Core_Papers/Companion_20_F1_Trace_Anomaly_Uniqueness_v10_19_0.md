@@ -3,6 +3,17 @@ title: "F₁ = −18 C² + 11 E₄ and uniqueness of vanishing on S³ × S¹ in 
 author: "G. White"
 date: "2026-10-06 (v10.19.0) — pre-campaign; read and found clean"
 ---
+<!-- DEPS v1
+status: live
+owns:   f1_trace_anomaly
+uses:   
+claims:
+  - id: f1_trace_anomaly  tier: derived  basis: C20#restricted_uniqueness
+refs:   
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
 
 > **Status.** Corpus v10.19.0 · last ratified change pre-campaign; read and found clean
 > Canonical source: `Core_Papers\`. Open items affecting this paper: none.
@@ -45,9 +56,9 @@ On unit-radius $S^p$: $R=p(p-1)$, $R_{\mu\nu}^2=p(p-1)^2$, $R_{\mu\nu\rho\sigma}
 
 | $p$ | $C^2$ | $E_4$ | $F_1$ |
 |---|---|---|---|
-| 2 | $\neq0$ | $\neq0$ | $\neq0$ |
+| 2 | $\neq0$ | $0$ | $\neq0$ |
 | **3** | **0** | **0** | **0** |
-| 4 | $\neq0$ | $\neq0$ | $\neq0$ |
+| 4 | $0$ | $\neq0$ | $\neq0$ |
 
 (Explicit monomial evaluation as in the source standalone §4–§5; $S^3\times S^1$ is simultaneously Weyl-flat and Euler-zero.)
 

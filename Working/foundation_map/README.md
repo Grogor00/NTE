@@ -22,8 +22,13 @@
 | 14 | `NODE_spectral_action_cosmo_term.md` | seeded |
 | 15 | `NODE_bft_cpt_universe.md` | seeded |
 | 16 | `NODE_zhang_additivity_irreducible.md` | step 4, 2026-10-27 |
+| 17 | `NODE_temple_friedmann_instability.md` | 2026-10-30 |
 
 **Step 4 tested edges (2026-10-27):** see `STEP4_SIX_EDGES_20261027.md`.
+
+**Map view:** `MAP_VIEW.md`, written by `generate_map_view.py`. Do not edit the view. Re-run the script.
+
+**14 November 2026.** The omitted time, holography, signature-change, and compatibility-screen nodes were added. A `speculative` relation joins anything that had no link, and any cluster that sat apart from the rest. Dead ends carry `dead-end:` in the status, the reason, and the fetch that would rescue them. Primaries that were not opened are `verified: NO` and are not premises.
 
 **Related (not a map node):** `Working/WHY_COMPLEX_S3_Reconstruction_Literature_LEG_CursorMain_20261015.md` · `Working/G2_SM_LITERATURE_LEG_CursorMain_20261016.md`
 

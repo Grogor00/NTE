@@ -1,3 +1,15 @@
+# SUPERSEDED — Chapter 9 tip moved (title retired)
+
+**Greg ratified the retitle 2026-11-28.** The title *The Coupling That Closed Over Itself* names κ₀ a **coupling**, which is the withdrawn reading, and so breached the naming rule of 2026-11-23.
+
+**Live tip:** `Book\Chapter_09_The_Number_That_Closed_Over_Itself_v8.md`
+
+This file is retained as a pointer. Its body is kept below rather than stubbed, because the 2026-11-28 cluster marks were uncommitted at the time of the rename and stubbing would have destroyed them. Published Zenodo DOI still carries *The Number That Could Have Failed*.
+
+— PC, 2026-11-28
+
+---
+
 ﻿# The Shape of Time
 
 # Chapter 9 — The Coupling That Closed Over Itself
@@ -20,13 +32,13 @@ G. White
 
 Chapter 8 left the neutrino structurally unfinished — smeared across both faces of the manifold's thickness. That is not a detail for neutrino enthusiasts only. It's the geometry bilateral gravity needs.
 
-The framework turns that geometry into **one structural number that still stands**: the bare coupling **κ₀ = 3/√(4π) ≈ 0.846**, fixed by a Hopf monopole projection on S³. That number is Hopf structure. It belongs with register (A) of the deposit — the quantum-geometric / particle core — and it is why the orbifold converges, why there are three light neutrino eigenmodes, and why the neutrino is forced Majorana.
+The framework turns that geometry into **one structural number that still stands**: **κ₀ = 3/√(4π) ≈ 0.846**, fixed by a Hopf monopole projection on S³. The chapter's title still calls it a coupling, and §4 is where that name is taken back. That number is Hopf structure. It belongs with register (A) of the deposit — the quantum-geometric / particle core — and earlier editions made it the reason the orbifold converges, the reason there are three light neutrino eigenmodes, and the reason the neutrino is forced Majorana — **all three withdrawn** (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn).
 
 What no longer stands is everything the book used to build *on top of* κ₀ as a cosmological headline. Until October 2026 the framework also claimed a second number — **κ = κ₀/(1 − κ₀) ≈ 5.50** — produced by a self-referential closure over the bare coupling, and identified that second number with Planck's dark-matter-to-baryon ratio 5.38 ± 0.15. **Both halves of that claim are withdrawn.** The identification went first (2026-10-06): the two quantities are not measurements of the same thing. The amplifier itself went second (2026-10-09, *broad*): there is no deposited action behind the closure, so **5.50 is not a framework quantity**. What remains deposited is κ₀ alone.
 
 This chapter therefore does three things. It writes the κ₀ derivation down, because that derivation stands and still reaches the rest of the book. It walks the amplifier as history — what the framework tried, why the algebra looked clean, and why both the match and the number itself were retired. And it is the book's worked account of a two-step withdrawal: first the referent, then the amplification — a failure mode most popular physics writing never shows, because most popular writing is written after the dust settles.
 
-The chapter was once staked on 5.50 in a way the rest of the book is not. That stake is gone. What replaces it is not consolation. It is a sharper claim at a lower altitude: geometry fixes κ₀; κ₀ forces Majorana; observed cold dark matter is **open**; comparison cosmology for the deposit is **adopted ΛCDM**, not a native κ footprint.
+The chapter was once staked on 5.50 in a way the rest of the book is not. That stake is gone. What replaces it is not consolation. It was offered as a sharper claim at a lower altitude: geometry fixes κ₀; κ₀ forces Majorana; observed cold dark matter is **open**; comparison cosmology for the deposit is **adopted ΛCDM**, not a native κ footprint. The second clause has since gone the way of the first (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn), which leaves the lower altitude lower still.
 
 ## §1 — The Empirical Mystery (still unsolved here)
 
@@ -34,9 +46,9 @@ In our universe, dark matter outweighs ordinary matter by roughly 5.4 to 1. Plan
 
 The Standard Model has nothing to say about this number. Candidate extensions *fit* it by tuning masses, decay constants, or abundances. None of them *predicts* it from inputs that were not chosen to make it come out right.
 
-The framework of this book believed, for several years, that it did something different: that a bilateral closure over κ₀ predicted this ratio without parameters. **That belief is withdrawn.** The framework does not currently account for the cold, collisionless, co-located component cosmologists measure. It joins the list of theories without a deposited dark-matter candidate rather than ending it. What it still has that most candidates on that list do not is a bare coupling derived without parameters — and a forced Majorana consequence that does not run through cosmology at all.
+The framework of this book believed, for several years, that it did something different: that a bilateral closure over κ₀ predicted this ratio without parameters. **That belief is withdrawn.** The framework does not currently account for the cold, collisionless, co-located component cosmologists measure. It joins the list of theories without a deposited dark-matter candidate rather than ending it. What it still has that most candidates on that list do not is a number derived without parameters. An earlier edition added *and a forced Majorana consequence that does not run through cosmology at all* — **withdrawn** (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn).
 
-A note about what bilateral structure still constrains, independent of any amplifier. The bilateral picture makes a cross-orientation contribution non-negative. The requirement that the bare coupling sit below one — κ₀ < 1 — is what forces exactly three light neutrino eigenmodes and the Majorana condition. Those remain live structural claims. What is no longer claimed is that a closed series over κ₀ yields the sky's dark-matter ratio, or even that the closed series is a deposited framework quantity.
+A note about what bilateral structure still constrains, independent of any amplifier. The bilateral picture makes a cross-orientation contribution non-negative. An earlier edition said the requirement that the number sit below one — κ₀ < 1 — forces exactly three light neutrino eigenmodes and the Majorana condition, and called those live structural claims. **They are not** (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn). What bilateral structure still constrains, on its own, is only that a cross-orientation contribution is non-negative. What is no longer claimed is that a closed series over κ₀ yields the sky's dark-matter ratio, or even that the closed series is a deposited framework quantity.
 
 ## §2 — The Bilateral Picture
 
@@ -70,7 +82,15 @@ Recall from Chapter 6 the Hopf fibration on S³: circles (fibres) parameterised 
 
 Multiply: κ₀ = 3 × 1/√(4π) = 3/√(4π) ≈ 0.846.
 
-That is the bare coupling. It is what Part 3 retains as structural, zero-parameter Hopf structure. It is what forces orbifold convergence (κ₀ < 1) and, with it, the Majorana condition that Chapter 8 and Chapter 15 still carry as a near-term empirical handle.
+That is the number. Part 3 retains it as structural, zero-parameter Hopf structure, and it is the one thing in this chapter that no withdrawal has touched.
+
+> **The mark this chapter turns on, stated once here and pointed at wherever the sentence recurs below.**
+>
+> **What survives:** the value 3/√(4π) ≈ 0.846, the Hopf monopole projection that produces it, and its status as a zero-parameter geometric identity owned by the chord companion.
+>
+> **What does not survive:** calling it a *coupling* — bare, bilateral, or otherwise. That word names the withdrawn reading in which the number measured the strength of a cross-orientation channel, and the name itself encoded the claim. Nor does the chain this chapter built on it: **κ₀ < 1 does not force the Majorana condition, and it does not force three light neutrino eigenmodes.** The closure record of November 2026 finds no deposited text tying the framework's twist structure to the Dirac-versus-Majorana question. Majorana reverts to the standard type-I seesaw — ordinary physics, not the framework's. The three-eigenmode count is prior art.
+>
+> **What this costs the chapter:** its consolation. The chapter was written to say that the amplifier fell and a sharper claim survived beneath it. The sharper claim fell too, seven weeks later, and the sentences below were written before that. They are left standing, marked, because a chapter about an overclaim that quietly repaired its own ending would be the same error one storey down.
 
 ## §5 — The Amplifier That Was Withdrawn (historical)
 
@@ -90,7 +110,7 @@ With κ₀ ≈ 0.846 that gives κ ≈ 5.50 — the geometric series κ₀ + κ�
 
 Keep the pedagogical value of the episode without reinstating the claim. The closure *amplifies*: a small shift in κ₀ becomes a large shift in κ. That is exactly why confidence always belonged at the bare coupling — and why, when the collapse came, it came at the far end of the chain. Grading claims honestly does not stop you being wrong. It determines whether you lose the part you had been careful about or the part you had not. **κ₀ survived. The amplifier did not.**
 
-At the bare-coupling level the corpus still carries two routes that agree on κ₀ = 3/√(4π): the Hopf-projection route this chapter walks, and a heat-kernel route the chord chapter develops. Their agreement is evidence for κ₀. It is not evidence for a deposited 5.50.
+One temptation belongs here precisely because the section is about retiring an overclaim. The corpus reaches κ₀ = 3/√(4π) by the Hopf-projection route this chapter walks, and Chapter 12's chord reads the same number out of a heat-kernel expansion. It is tempting to call that agreement a second, independent confirmation. **The framework forbids itself that move, and did so long before the amplifier fell:** the "two pathways" framing was withdrawn as an overstatement, because one committed geometry read twice is one structural derivation and not two confirmations. The two readings share their geometry, so their agreement is a consistency check on the reading rather than evidence of the kind a second measurement would give. Nor is either of them evidence for a deposited 5.50.
 
 ## §6 — Where κ₀ Comes From
 
@@ -117,15 +137,15 @@ Worth pinning the count of three: it is dim(adj SU(2)), not a Killing-spinor pol
 
 **First withdrawal — the match (2026-10-06).** Side by side, as the framework used to present it: κ = 5.50 against Planck's 5.38 ± 0.15 at 0.83σ. **Deleted.** The quantities are not the same. Cosmological dark matter is cold, collisionless, and co-located. The conjugate sector, under the framework's own CPN symmetry, fails all three: it is not cold (exact mirror ⇒ equal temperature); it is baryon-like on its own side; and the coupling is blind to location — it transmits magnitude, not position. A location-blind contribution cannot be the co-located component Planck measures. A thermal-contact mirror also overproduces radiation (ΔN_eff), tens of standard deviations against observation.
 
-Cooling constructions were attempted and failed; no deposit candidate replaced the conjugate sector (octonionic singlet spoken for as hypercharge; heavy right-handed states decay by design; far-future foam is at the wrong end of history).
+Cooling constructions were attempted and failed; no deposit candidate replaced the conjugate sector (octonionic singlet spoken for as hypercharge; *heavy right-handed states decay by design* — a reason the corpus removed and did not restore, so it is recorded here as a clause that was used and is no longer a corpus claim; far-future foam is at the wrong end of history).
 
 **The structural bind.** The reason a κ-like ratio *looked* derivable was exact symmetry (equal masses, coincident fields). The reason the conjugate sector cannot be cold dark matter is the same exact symmetry (equal temperature). One fact, two faces. The deposit records observed CDM as **open**, not as homework with a known route.
 
 **Second withdrawal — the amplifier (2026-10-09, broad).** After the match fell, a narrower reading tried to keep 5.50 as a bare bilateral ratio without a cosmological referent. Broad ratification closed that reading: without a deposited action, **5.50 is not a framework quantity**. κ₀ alone survives. CMB-S4 is not a test of a withdrawn amplified ratio. Deposit comparison cosmology is **adopted flat ΛCDM (P04)** — credited, not derived — so the particle core is not forced to carry a false native-cosmology headline.
 
-**What it costs.** The book loses its most-quoted cosmological number and the only "passed" line that had been measured. The strictest near-term empirical tier is now **two handles**: w = −1 and forced Majorana (0νββ). A future measurement of Ω_DM/Ω_b away from 5.50 breaks nothing the deposit still claims.
+**What it costs.** The book loses its most-quoted cosmological number and the only "passed" line that had been measured. An earlier edition put the strictest near-term empirical tier at **two handles**: w = −1 and forced Majorana (0νββ). **Neither is a handle.** Forced Majorana is withdrawn (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn), and w = −1 is ΛCDM's own value, so agreement with it separates nothing. The corpus's closure record states the position without softening: no handle currently distinguishes the deposit from the Standard Model plus ΛCDM. A future measurement of Ω_DM/Ω_b away from 5.50 does, at least, break nothing the deposit still claims.
 
-**What it does not cost.** κ₀. The bilateral architecture as geometry. The κ₀ < 1 Majorana / three-eigenmode chain. w = −1. The closed S³. Register (A) stands; register (B) stays unfinished.
+**What it does not cost.** κ₀ as a geometric identity. The bilateral architecture as geometry. w = −1, as a commitment rather than a handle. The closed S³. Register (A) stands; register (B) stays unfinished. The third item on this list used to read *the κ₀ < 1 Majorana / three-eigenmode chain* — **it was a cost after all** (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn), and this line is the chapter's own "what it does not cost" ledger getting that wrong, which is why it is worth leaving visible.
 
 ## §8 — What Is and Isn't Load-Bearing
 
@@ -133,7 +153,7 @@ Robust under the framework's present reading:
 
 - κ₀ = 3/√(4π) is structurally exact at the projection step (state-independent Y₀₀).
 - The factor of three is dim(adj SU(2)) = 3.
-- Orbifold convergence κ₀ < 1 forces the Majorana condition and three light eigenmodes — untouched by either withdrawal.
+- ~~Orbifold convergence κ₀ < 1 forces the Majorana condition and three light eigenmodes — untouched by either withdrawal.~~ **Withdrawn** (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn). It was untouched by *either withdrawal* and fell to a third.
 
 Historical / not deposited:
 
@@ -154,13 +174,13 @@ Those flanks run through neutrino physics and geometry, not through a dark-matte
 
 ## §9 — What Comes Next
 
-What this chapter still does: take bilateral geometry and the unfinished neutrino and produce **κ₀** with no free parameter — a Hopf number that forces Majorana.
+What this chapter still does: take bilateral geometry and the unfinished neutrino and produce **κ₀** with no free parameter — a Hopf number, and only that (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn).
 
 What it no longer does: sell 5.50, sell a Planck match, or pretend the amplifier is waiting for a better referent.
 
 Chapter 10 picks up the bilateral picture in the same open register — coherence, averaging, Bullet Cluster — and must not reinstate a deposited amplified ratio. Chapter 15 and Appendix C carry the graded scorecard and the open ledger, including the CDM entry this withdrawal created. Deposit comparison cosmology remains adopted ΛCDM until a P09 rebuild, if any, closes gates without disturbing Majorana or |δ_J|.
 
-A closing thought that is not consolation. **3/√(4π) is still 3/√(4π)** whether or not anyone believes in null-time emergence. What has gone away is the claim that closing that number over itself is a law of this deposit, and the claim that the universe was observed to agree with 5.50. There is a temptation to keep both numbers on the page and let the resemblance to 5.38 do quiet work. This chapter will not do that. A framework that lets a withdrawn agreement keep working for it has no way of telling, later, which of its results are real. The 0.83σ is gone. The amplifier is gone. What is left is κ₀, a forced Majorana, and an open question about cold dark matter — less than the chapter used to offer, and what the corpus actually has.
+A closing thought that is not consolation. **3/√(4π) is still 3/√(4π)** whether or not anyone believes in null-time emergence. What has gone away is the claim that closing that number over itself is a law of this deposit, and the claim that the universe was observed to agree with 5.50. There is a temptation to keep both numbers on the page and let the resemblance to 5.38 do quiet work. This chapter will not do that. A framework that lets a withdrawn agreement keep working for it has no way of telling, later, which of its results are real. The 0.83σ is gone. The amplifier is gone. The forced Majorana is gone too, by a withdrawal this chapter did not live to see (see the mark at §4: κ₀ is a geometric identity, not a coupling, and the Majorana and three-eigenmode consequences are withdrawn). What is left is κ₀ as a geometric identity and an open question about cold dark matter — less than the chapter used to offer, twice over, and what the corpus actually has.
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Purpose.** The document every Claude session re-reads as its first action of the day. It resets the working disciplines so they do not drift over a session, and records the current canonical state of the corpus.
 **Status.** Canonical, short, lean.
-**Last updated.** 2026-10-10 — Manifest §3 synced to Part 3 (broad κ withdrawal; P08 two-register; P04 ΛCDM). Prior same day: Discipline 14 §6. Prior: 2026-10-06 Non-Book gate campaign; Door B; option D; disciplines 12–13.
+**Last updated.** 2026-11-16 — Discipline 15 naming wording replaced with the GO text. Prior: 2026-11-14 Discipline 15 first inserted. Prior: 2026-10-10 Manifest §3 synced to Part 3 (broad κ withdrawal; P08 two-register; P04 ΛCDM). Prior same day: Discipline 14 §6. Prior: 2026-10-06 Non-Book gate campaign; Door B; option D; disciplines 12–13.
 
 ---
 
@@ -33,41 +33,24 @@ Author: Gregory Lyndon White (G. White), independent researcher, Auckland, New Z
 
 ---
 
-## 3. Canonical physics state (derivative snapshot — Part 3 wins on disagreement)
+## 3. Physics state — POINTER ONLY
 
-Compact tier ledger. Authoritative source: `Core_Papers\NTE_v10_19_0_Part3_Accounting.md` (status header: last ratified change **2026-10-09**). This snapshot must not outrun or contradict Part 3.
+**There is no physics snapshot in this Manifest.** It went stale and
+contradicted the deposited corpus: §3 listed "forced Majorana" among the
+observational handles and said "two handles" after both had been
+withdrawn, and it misled a lane into a recommendation on 2026-11-02.
 
-**Two registers (P08, Part 3 §XVIIa).** One deposit, not one uniform strength. **(A) Quantum-geometric / particle core — full strength:** S³/Hopf; gauge + three generations **imported/credited**; forced Majorana; |δ_J|=π/2; θ₂₃=π/4 (credited); closed S³ with Ω_k < 0 strictly (sign); w=−1; κ₀=3/√(4π) as Hopf/bilateral geometry. **(B) Cosmological programme — open / unfinished:** two-orientation gravity completion (O1); CPN working map; observed CDM; cosmological origin sector. **Amplifier κ=κ₀/(1−κ₀)≈5.50 withdrawn (2026-10-09, broad)** — no deposited action; **not a framework quantity**; κ₀ alone survives. P09 rebuild may later replace adopted cosmology if gates close — not claimed as deposited completion.
+**For the physics state, read the source:**
 
-**Observational cosmology for deposit comparison — adopted, not derived (P04).** Flat ΛCDM (and data updates), **adopted and credited** — same grading as the gauge group. Shared structural handle that remains NTE’s own: w=−1.
+- **`Core_Papers\NTE_v10_19_0_Part3_Accounting.md`** — the register of
+  what is claimed, at what grade, with what falsifier.
+- **`Core_Papers\NTE_Corpus_Closure_Record_v4.md`** — what was withdrawn
+  and why, what is open, and what survives.
 
-**Companion 21.** `Core_Papers\Companion_21_ConformalReset_SeedPhoton_v10_19_0.md` — **[SPECULATIVE / NON-LOADBEARING]**. Nothing in the deposit set may lean on it. No Core citations yet. **Dark Sector companion:** remains in `Working\` — **explicitly deferred** (Greg/PC gate).
+**Deposited: DOI 10.5281/zenodo.23853677 (v10.19.2).**
 
-**Inherited input constant (not derived).** β_NTE ≈ 2.38×10⁻⁴⁷ GeV⁻¹. H₀ = β_NTE·v_EW² ≈ 67.6 km/s/Mpc follows by construction — not an independent prediction.
-
-**Derived / structural (register A where noted).** |δ_J| = π/2 (magnitude; sign free within-sector CP-parity); **κ₀ = 3/√(4π) ≈ 0.846** (Hopf monopole; isotropic bare bilateral coupling) — structural, zero-parameter; ~~κ ≈ 5.50 amplifier~~ **WITHDRAWN 2026-10-09 (broad)**; Ω_k → 0 phenomenologically (closed S³; vast radius; exact Ω_k = 0 not claimed — closure requires Ω_k < 0); w = −1; CPN selection (Pin⁻); Majorana (orbifold convergence κ₀<1); **S³ = unit sphere of ℍ ⊂ 𝕆** (associativity transition; CR point 7). ~~Standard BBN (N_eff = 3.044, Y_p)~~ **WITHDRAWN 2026-10-06** (conjugate ΔN_eff). σ(M) ∝ M^−1/2 — **bare CLT leg only** (mean was the withdrawn amplifier) — **not** a standalone derived prediction. T_GB = M_Pl/√(2π) — **CONDITIONAL** pending Companion 12 fibre-modulus grounding; raw-trace saddle ruled out.
-
-**Genuine zero-parameter / structural predictions.** Observational handles vs SM+ΛCDM: **w = −1**; **forced Majorana** (0νββ). Structural: **κ₀** (not 5.50); |δ_J| = π/2 (magnitude); θ₂₃ = π/4 (credited μ–τ, not claimed as new). ~~κ = 5.50 / amplifier~~ **withdrawn as framework quantity (broad)**; earlier Ω_DM/Ω_b identification and CMB-S4 channel subsumed.
-
-**Empirical distinctiveness (Part 3).** **Two handles:** (i) w = −1 + surface-only / adopted unimodular–trace-free dissolution of the ~10¹²⁰ vacuum-energy catastrophe (does **not** predict Λ’s value; not unique to NTE); (ii) forced Majorana. N-primary/t-emergent frame makes no post-lock observable of its own.
-
-**Adopted from external programmes (credited, not NTE-derived).** SU(3)×SU(2)×U(1) + three generations / 90 species (octonionic / exceptional-Jordan programme; associativity-transition reading); a₄ = 0 on S³×S¹ (Chamseddine–Connes 2008); **unimodular / trace-free gravity** (Buchmüller–Dragon; Henneaux–Teitelboim — Companion 11, 2026-09-30); **P04 flat ΛCDM** as comparison cosmology (2026-10-07). Gravitational time dilation — **inherited GR** (not derived from H=β|Φ|² under Door B). **Door B stands; Φ_NTE is expansion-history identity, not inflaton.** Exit (a) as **SM Higgs inflation** is **structurally unavailable** (doublet B2). Option D: cosmological origin sector **open**; no exit selected.
-
-**Conditional — NOT fixed zero-parameter predictions.** Native (n_s, r) from Φ_NTE / Companion 17 K(Φ): **WITHDRAWN** (Door B / F-2). Imported Higgs-inflation (n_s, r) are **not** NTE predictions and **not** on an available exit-(a) path. T_GB conditional as above.
-
-**Cross-checks (consistency, not predictions).** M₁ ≈ 5.4×10⁹ GeV (O(1) residue ~1.1); M_R (pathway identified, derivation open); two-branch solar mass m_ν₂ (0.993× on the 8π branch only).
-
-**Neutrino mixing.** μ–τ reflection fixes θ₂₃ = π/4 and |δ_J| = π/2; θ₁₃ free. sin²θ₁₂ = 1/3 **withdrawn 2026-08** (JUNO). Solar mixing open pending σ↔generation dictionary (Item 1).
-
-**Withdrawn as number-fitting / measurement.** β_NTE "characterisation" (√6/π); θ₁₃ ≈ arcsin√(m_μ/3m_τ); Cabibbo θ_C ≈ arcsin√(m_d/m_s); sin²θ₁₂ = 1/3 LO.
-
-**Open (register B and named open work).** Cosmological origin sector **OPEN** (option D) — three computed obstructions; pathway A dead after B2. Observed CDM **OPEN** (2026-10-06) — κ=Ω_DM/Ω_b withdrawn; amplifier withdrawn; **no deposit candidate**. Two-orientation gravity completion (O1) **OPEN**; CPN working map **OPEN**. ξ_Φ spectral origin **moot under Door B**; T_GB independent grounding; M_R; Yukawa hierarchy {δ_n}; hypercharge via J₃(𝕆); atmospheric ν mass ratio; θ₁₂ (gated); technical naturalness; Λ value; RT 1/4.
-
-**Dark energy.** w = −1 retained. DESI BAO alone ≈ ΛCDM; ~2.3σ DESI–Planck tension; frequentist DESI+CMB ~3.1σ for w0wa vs Bayesian lean to ΛCDM; Dovekie weakens SN-driven DE; voids anti-DESI — no internal mitigation.
-
-**The chord (Companion 12).** κ₀ and 2π² audit remain clean-spine candidates; T_GB conditional pending fibre-modulus; a₄ = 0 clean. Coherence, not tally.
-
-**Neutrino ontology (Companion 7).** Neither particle nor antiparticle — conjugation axis *unresolved*; chirally definite (LH under SU(2)_L).
+**Do not restate the physics state here. A derivative snapshot must be
+kept in sync with three moving documents; a pointer cannot go stale.**
 
 ---
 
@@ -129,6 +112,7 @@ Greg is the sole authorising authority. Streams propose; Greg ratifies; AC integ
 12. **Doubt about a measurement must be pre-registered or external.** The only loop connecting this framework to physical reality runs through observation; every other discipline in this manifest improves self-consistency, which a wholly wrong model can also have. That loop is therefore protected as follows. **(a) A reason for discounting a measurement must be stated before its result is known, or must come from the experimental literature rather than from us.** Noticing that a result disfavours NTE and then finding grounds to doubt it is forbidden, however sound the grounds appear. Legitimate examples already on the record: the DES-Dovekie reassessment of SN-driven support, and the ACT-versus-Planck n_s discrepancy — both the field's own disputes, neither ours. **(b) Agreement inside an error band is reported with the band's width.** Fitting inside a wide band is weak evidence, because most wrong models fit too; the confidence comes from the narrowness of the claim, not from the agreement. **(c) Tune the system to produce a better model; never tune the model to replicate the data.** No quantity is adjusted to match an observation, and where a magnitude cannot be derived the corpus says so rather than choosing one that works. **This extends to structural choices.** Legitimate system changes revise a structural commitment **on structural grounds**. Door B is the reference case — adopted because an internal inconsistency forced it, and its immediate effect was to lose the corpus a prediction. **Illegitimate: adopting a structural option because of where it lands the numbers.** Outcomes are pre-registered before the computation that selects among them. A mechanism must never be adopted after its fit is known.
 13. **Verify-then-report; adjacent context.** A status claim is not the artifact. **(a)** Report a patch APPLIED only after reading the post-apply state back from the target file on disk. **(b)** For each applied patch, quote or paraphrase the paragraph immediately before and after the changed text. **(c)** Binds AC and PC equally. Third instance 2026-09: AC read-state ledger; C6 repoint ratified-not-drafted; Part 2 thickness/M_c reported-applied-not-applied. Also: never truncate a corpus file in place (Path.write_text hazard 2026-09-30).
 14. **Lane attribution must be unambiguous in the filename.** A Drive listing shows only the filename, so the filename is the attribution. **Arbitrations, verdicts and handoffs produced by a Cursor-side clone are named for that clone** — `Arbitration_CursorAC_…`, `Verdict_CursorScratch_…`, `Verdict_CursorJammer_…` — and the unqualified forms `Arbitration_AC_…`, `Verdict_Scratch_…`, `Verdict_Jammer_…` are reserved for the Claude-side lanes. **Handoffs citing such work name the clone, not the lane it stands in for:** "authorized by Cursor_AC", never "authorized by AC". The in-document header carries the same attribution. **This is not a judgement on clone work, which is legitimate and is used for preliminary investigation, parallel robustness checks, and continuity when a Claude lane is unavailable. It is so that a ruling can be traced to the party answerable for it** — and so that a lane's own errors are not attributed to another, which matters as much in the one direction as the other.
+15. **Naming.** Name every task, file and claim by its CONTENT, never by a register label, round number or private shorthand. "R3" collided with itself and cost a work cycle; private dialect makes an artefact unauditable by anyone who was not present when it was coined. A name a newcomer cannot resolve is a defect, not a shorthand.
 
 ---
 

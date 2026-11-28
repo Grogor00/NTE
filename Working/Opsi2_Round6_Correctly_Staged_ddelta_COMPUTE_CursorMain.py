@@ -17,6 +17,7 @@ from pathlib import Path
 import numpy as np
 import sympy as sp
 from numpy.linalg import det, inv, norm
+from scipy.linalg import sqrtm
 
 OUT = Path(__file__).resolve().parent / "Opsi2_Round6_Correctly_Staged_ddelta_COMPUTE_RESULTS.json"
 RNG = np.random.default_rng(20261020)
@@ -41,6 +42,18 @@ def X_from_metrics(hg: np.ndarray, hf: np.ndarray) -> np.ndarray:
     return hg_inv_sqrt @ matrix_sqrt_spd(S) @ hg_sqrt
 
 
+def principal_sqrt(M: np.ndarray) -> np.ndarray:
+    R = sqrtm(M)
+    if np.iscomplexobj(R):
+        if float(np.max(np.abs(np.imag(R)))) > 1e-8:
+            raise ValueError("complex")
+        R = np.real(R)
+    ev = np.linalg.eigvals(R)
+    if float(np.min(np.real(ev))) < -1e-8:
+        raise ValueError("not principal")
+    return np.real_if_close(R, tol=1e8).astype(float)
+
+
 def D_of_n(gamma: np.ndarray, f3: np.ndarray, n: np.ndarray) -> np.ndarray:
     n = np.asarray(n, dtype=float).reshape(3)
     x = 1.0 - float(n @ f3 @ n)
@@ -48,8 +61,7 @@ def D_of_n(gamma: np.ndarray, f3: np.ndarray, n: np.ndarray) -> np.ndarray:
         raise ValueError(f"x={x} not positive")
     Q = x * np.eye(3) + np.outer(n, f3 @ n)
     inside = inv(gamma) @ f3 @ Q
-    inside = 0.5 * (inside + inside.T)
-    return matrix_sqrt_spd(inside) @ inv(Q)
+    return principal_sqrt(inside) @ inv(Q)
 
 
 def n_minimal(f3: np.ndarray, R_cov: np.ndarray, det_gamma: float, m: float = 1.0) -> np.ndarray:

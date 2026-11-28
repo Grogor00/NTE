@@ -8,8 +8,8 @@
 | **type** | experimental result |
 | **assumes** | ΛCDM-like cosmological model class used in those fits; standard neutrino decoupling assumptions for the SM comparison value. |
 | **establishes** | Strong observational upper bound on extra dark radiation / ΔN_eff. |
-| **does not establish** | Particle identity of any extra component. That mirror sectors with x=1 are allowed (they typically overproduce ΔN_eff — see `mirror_baryons_x_le_0p3`). Theory uniqueness. |
+| **does not establish** | Particle identity of any extra component. That mirror sectors with x=1 are allowed (they typically overproduce ΔN_eff — see `mirror_baryons_x_le_0p3`). Theory uniqueness. That it excludes the Boyle–Finn–Turok CPT-symmetric universe (arXiv:1803.08930). BFT's dark matter is a 4.8×10⁸ GeV gravitationally-produced, thermally-decoupled right-handed neutrino — not dark radiation — and its light sector is the standard three with one massless; BFT makes no ΔN_eff prediction, so N_eff does not bear on it. |
 | **status** | established as a measured constraint (central value/error may update with new releases) |
 | **verified** | Cursor Main, 2026-10-18 — arXiv:2503.14454 abstract fetched; figure matches. `verified: YES`. |
 
-**Edges:** `excludes` large thermalized extra sectors at x≈1. Constrains `mirror_baryons_x_le_0p3` and `bft_cpt_universe` abundance mechanisms when they add radiation.
+**Edges:** `constrains` `mirror_baryons_x_le_0p3`.

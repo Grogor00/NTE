@@ -12,4 +12,4 @@
 | **status** | established within Masanes–Müller |
 | **verified** | Cursor Main, 2026-10-15/16 — arXiv abstract/HTML; `verified: YES` at claim strength above. |
 
-**Edges:** `assumes` → `complex_qm_operational`. `gap-between` vs physical-S³ identification programmes (Scratch).
+**Edges:** `assumes` → `complex_qm_operational`. `gap-between` vs physical-S³ identification programmes.

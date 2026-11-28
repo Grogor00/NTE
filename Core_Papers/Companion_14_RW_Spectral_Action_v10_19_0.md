@@ -4,6 +4,17 @@ subtitle: "Chamseddine–Connes a₀–a₁₀ for Euclidean RW metrics, and the
 author: "Gregory Lyndon White"
 date: "2026-10-03 (v10.19.0)"
 ---
+<!-- DEPS v1
+status: live
+owns:   rw_spectral_action
+uses:   
+claims:
+  - id: octonion_descent_why_complex  tier: withdrawn  basis: snippet=the product $S^3\times S^1$ (with octonionic finite algebra), on which $a_4=0$ by sha=e6c9e746d17f
+refs:   
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
 
 > **Status.** Corpus v10.19.0 · last ratified change 2026-10-03 · companion pass
 > Canonical source: `Core_Papers\`. Open items affecting this paper: none.

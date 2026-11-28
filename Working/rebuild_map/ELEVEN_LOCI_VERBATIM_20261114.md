@@ -1,0 +1,143 @@
+# Eleven loci, plus the four earlier ones — verbatim
+
+Frozen store this was read against: 88 rows, ASSERTION 56, MENTION 24, STRUCTURAL 8, UNRESOLVED 0. `DEPS_SEED.yaml` is marked `frozen: 2026-11-14`. These sentences are not new store rows.
+
+The eleven are the seven wrong-sentence anchors and the four query-blind loci. Four earlier places are added below them. Two of those four are already rows in the 88. The list is 15 places. Companion 20 contributes two cells, so the quoted lines are 16.
+
+## The seven
+
+### 1. Companion 05, amplifier
+
+Stored, line 41:
+
+> **An algebraic amplifier κ = κ₀/(1 − κ₀) ≈ 5.50 is withdrawn (2026-10-09, broad)** — no deposited action; **5.50 is not a framework quantity.**
+
+Missed, line 133:
+
+> There is no bulk, no interior; the "radial direction" is the e-fold history, time is the thickness of the boundary field, expansion is the scaling of the surface, and the CPN-conjugate sector produces a gravitational echo in ours, coupled through the unresolved neutrino's shared binding and amplified by algebraic self-consistency.
+
+### 2. Companion 05, flatness
+
+Stored, line 73:
+
+> Earlier versions of this paper derived exact Ω_k = 0 from the Janus zero-energy condition; that derivation is **withdrawn** (2026-09-24).
+
+Missed, line 41:
+
+> Spatial curvature is negative and small: the closed S³ requires Ω_k < 0 strictly, with |Ω_k| driven toward zero by the e-fold run.
+
+Also missed, line 73, later in the same section:
+
+> What the framework accounts for is the *observed* near-flatness — the e-fold run drives |Ω_k| toward zero from below, so the observable patch is flat to any achievable precision (Planck 2018: Ω_k = 0.0007 ± 0.0019).
+
+### 3. Companion 12, amplifier
+
+Correction: the stored snippet is not the withdrawal sentence. It is the factor-3 sentence. The withdrawal sits later on the same line.
+
+Stored, line 61:
+
+> where the factor 3 is the dimension of the adjoint of SU(2) — three gauge-field components on the base, not three Killing-spinor polarisations (the fixed-sign Killing-spinor space on round S³ is two-dimensional).
+
+The amplifier sentence on that line:
+
+> **An algebraic amplifier κ = κ₀/(1 − κ₀) ≈ 5.50 is withdrawn (2026-10-09, broad)** — it was already only an architectural step, not a bare-heat-kernel output, and is **not a framework quantity**.
+
+### 4. Part 3, CPN
+
+Stored, line 43, inside the open-items list:
+
+> CPN’s working map (deposited \(z\to-z\) does not perform the deposit’s sorting work — named defect)
+
+Missed, line 154:
+
+> **The conjugate sector is not cold.** CPN symmetry fixes the conjugate sector as the antipodal image with $M_A = M_B$ and coincident field values (Companion 5 §5) — an exact mirror, not a cooled one.
+
+Also missed, the derived-tier bullet, line 63. The same bullet is item 11:
+
+> CPN selection (Pin⁻ on the $\mathbb{Z}_2$ orbifold); the Majorana condition (forced by orbifold convergence $\kappa_0<1$); $S^3$ as the unit sphere of the surviving quaternionic subalgebra $\mathbb{H} \subset \mathbb{O}$ (the $\mathbb{O} \to \mathbb{H}$ associativity transition).
+
+### 5. Part 3, forced Majorana
+
+Stored, line 40:
+
+> The earlier "forced" and "topologically forced" language is **withdrawn (2026-10-12)**: the Pin⁻/ℤ₂ twist grounds CPN and baryogenesis but **no deposited text ties it to Dirac-versus-Majorana**, and the route that did — the κ₀ < 1 convergence counting — fell with the amplifier.
+
+Missed, line 146:
+
+> **Register note.** Forced Majorana, $w=-1$, and the closed $S^3$ sit in register **(A)** and are unaffected by this sector’s openness.
+
+### 6. Part 3, distinguishes from ΛCDM
+
+Stored, line 107. This sentence is not a withdrawal sentence:
+
+> **No handle currently distinguishes it from SM + ΛCDM**, and the position is stated plainly: (i) $w = -1$ exactly — the naked geometric-unloading prediction, which **is** ΛCDM's value and whose support is **adopted** (Companion 11), not derived.
+
+Missed, later in the same section, line 107:
+
+> Two honest qualifications on (i): the dissolution is explanatory and structural — NTE removes the naturalness catastrophe (why $\Lambda$ is not of order $M_{\mathrm{Pl}}^4$) but does not predict $\Lambda$'s numerical value, which remains open (§XVII); and dissolving the cosmological-constant problem is shared with other boundary/holographic programmes, so it distinguishes NTE from SM + ΛCDM without any claim to be its unique resolver.
+
+### 7. Part 3, δ_J
+
+Stored, line 87. It is a heading:
+
+> ## Predictions triage
+
+Missed, triage (A), line 91:
+
+> $|\delta_J| = \pi/2$ — maximal CP violation (magnitude), guaranteeing a nonzero baryon asymmetry; DUNE/Hyper-K test the magnitude.
+
+## The four with no store id
+
+### 8. Companion 08 §8, no neutrino of that kind
+
+Line 171. Same claim as Companion 15 §2, different paper.
+
+> This remains a *structural confluence* with NCG cosmology's $V_E$ form — two routes converging on the same effective shape — not a field identification: the spectral-action scalar $\sigma$ is generated by the right-handed-neutrino Majorana mass in the Standard Model spectral triple, while $\Phi_{\mathrm{NTE}}$ is generated by $S^3$ geometry and (per Companion 7) NTE has no right-/left-handed neutrino of that kind.
+
+### 9. Companion 08 §8, κ₀ called the dark-matter coupling
+
+Line 173. A second locus. Line 169 of the same section says the confluence coefficient is not that coupling.
+
+> The dark-matter $\kappa_0=3/\sqrt{4\pi}$ stands on its su(2)-adjoint / Hopf-monopole origin and is independent of the confluence coefficient $\kappa_{\mathrm{cfm}}$.
+
+### 10. Companion 08, F5, the mass
+
+Line 147. No store id on this paper.
+
+> A candidate for the lightest heavy Majorana scale, M₁ ≈ M_Pl·e^{−N_HH/3} ≈ 1.8 × 10⁹ GeV, sits within an order-unity factor of the leptogenesis scale and is dimensionally equivalent to (M_Pl²·H_GB)^{1/3}.
+
+### 11. Part 3, derived tier, ℍ ⊂ 𝕆
+
+Line 63. Same bullet as item 4. Graded with the derived-tier list. The clause is:
+
+> $S^3$ as the unit sphere of the surviving quaternionic subalgebra $\mathbb{H} \subset \mathbb{O}$ (the $\mathbb{O} \to \mathbb{H}$ associativity transition).
+
+## Four earlier places, not inside the eleven
+
+### 12. Companion 15 §2
+
+Already a row in the 88: `neutrino_unresolution_by_coupling`, class MENTION, line 68.
+
+> Spectral-action scalar of the *associative* SM triple; **not** present as such in NTE (no RH/LH neutrino of that kind — Companion 7)
+
+### 13. Companion 15 §5
+
+Already a row in the 88: `kappa0_coupling_interpretation`, class MENTION, line 159.
+
+> **Note the symbol: $\kappa_{\mathrm{cfm}}=\sqrt{2}/M_{\mathrm{Pl}}$ is the confluence coefficient, not the dark-matter Hopf coupling $\kappa_0 = 3/\sqrt{4\pi}$ (Companion 7); the two must not be conflated.**
+
+### 14. Companion 19 §1
+
+Not in the 88. The paper does not contain the word PVM. The sentence Jammer named is line 42. His reading, filed 2026-11-13, is that it holds for projective measurements and fails on generalized measurements.
+
+> Forcing Born requires $d_H\geq3$, supplied by the generations, not the bare Hopf qubit.
+
+### 15. Companion 20 §2, two cells
+
+Not in the 88. The printed rows are:
+
+> | 2 | $\neq0$ | $\neq0$ | $\neq0$ |
+
+> | 4 | $\neq0$ | $\neq0$ | $\neq0$ |
+
+Jammer computed, 2026-11-13: E₄ = 0 at p = 2, and C² = 0 at p = 4. The identity F₁ = −18C² + 11E₄, and "both vanish only at p = 3", he left standing.

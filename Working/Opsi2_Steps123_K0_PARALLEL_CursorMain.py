@@ -9,6 +9,7 @@ from pathlib import Path
 
 import numpy as np
 from numpy.linalg import det, inv, norm
+from scipy.linalg import sqrtm
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "Opsi2_Steps123_K0_PARALLEL_RESULTS.json"
@@ -23,14 +24,25 @@ def matrix_sqrt_spd(A):
     return (V * np.sqrt(w)) @ V.T
 
 
+def principal_sqrt(M):
+    R = sqrtm(M)
+    if np.iscomplexobj(R):
+        if float(np.max(np.abs(np.imag(R)))) > 1e-8:
+            raise ValueError("complex")
+        R = np.real(R)
+    ev = np.linalg.eigvals(R)
+    if float(np.min(np.real(ev))) < -1e-8:
+        raise ValueError("not principal")
+    return np.real_if_close(R, tol=1e8).astype(float)
+
+
 def D_of_n(gamma, f3, n):
     x = 1.0 - float(n @ f3 @ n)
     if x <= 1e-12:
         raise ValueError("x")
     Q = x * np.eye(3) + np.outer(n, f3 @ n)
     inside = inv(gamma) @ f3 @ Q
-    inside = 0.5 * (inside + inside.T)
-    return matrix_sqrt_spd(inside) @ inv(Q)
+    return principal_sqrt(inside) @ inv(Q)
 
 
 def random_spd(rng):

@@ -1,0 +1,11 @@
+{
+  "n": 40,
+  "reading_S_max_factor_err": 0.0,
+  "reading_S_lapse_independent": true,
+  "reading_F_median_sine": 0.5575511200521417,
+  "reading_F_max_sine": 0.7179464705999191,
+  "reading_F_lapse_independent": false,
+  "reading_F_depends_on_lapse_ratio": true,
+  "current_residual_recomputed": false,
+  "reason": "Reading S factors (N*Sigma_g + L*Sigma_f) and does not solve for p."
+}

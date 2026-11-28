@@ -4,6 +4,21 @@ author: "Greg White (Gregory Lyndon White)"
 date: "2026-10-07 (v10.19.0) — Companion 21; SPECULATIVE / NON-LOADBEARING"
 status: "v0.8 — SPECULATIVE and NON-LOADBEARING (Greg's ratified label, 2026-09-24). PC drafts; AC integrates and owns register, crediting and cross-references."
 ---
+<!-- DEPS v1
+status: live
+owns:   conformal_reset
+uses:   
+claims:
+  - id: conformal_reset  tier: conjecture  basis: C21#header
+  - id: kappa0_coupling_interpretation  tier: withdrawn  basis: snippet=NON-LOADBEARING]** — four words that carry the register and the firewall, and sha=43399d68e1a6
+  - id: cpn_antipodal_cpn  tier: withdrawn  basis: snippet=Summed across both CPN-conjugate orientations, energy, charge and baryon number are exactly zero sha=53c1a2ea1eb9
+  - id: flatness_explanation  tier: withdrawn  basis: snippet=0 correction and the withdrawal of the flatness explanation untouched); §2's end-state sha=7f607f083c6b
+  - id: amplifier_kappa_5p50  tier: withdrawn  basis: snippet=**The rest stands.** The two orientations are the two sides of one sha=238f24e24467
+refs:   
+-->
+
+Companions 2, 3, 4, 5, 6, 7, 10, 13 and 16 are WITHDRAWN as of v10.19.3. Citations to them record what was claimed; they do not import it.
+
 
 > **Status.** Corpus v10.19.0 · last ratified change 2026-09-23 · §7 ratification; v0.7 cut 2026-10-03; AC cleared v0.7 2026-10-06 on v0.6→v0.7 diff
 > Canonical source: `Core_Papers\`. Open items affecting this paper: **[SPECULATIVE and NON-LOADBEARING]** — deposit may not lean on this paper; §10 post-2020 Hawking-point literature currency (open since v0.4).
@@ -40,7 +55,7 @@ status: "v0.8 — SPECULATIVE and NON-LOADBEARING (Greg's ratified label, 2026-0
 
 5. **§5's *"a universe of purely massless content has no scale to lose"* is withdrawn as stated, and the replacement is a difficulty rather than a repair.** Penrose's step needs no scale present in the *physics*, not merely no massive particles in a region, and this paper commits to a finite |Φ_∞| (§2), to three massive neutrino masses, and to a Planck length inside the definition of Ω (§5). **Locality does not touch it.** It is recorded in §12.2 as the mechanism's sharpest open item rather than reconciled away.
 
-6. **§7's firewall note loses *"κ … is demonstrated".*** κ's identification with the observed dark-matter ratio was withdrawn 2026-10-06 and the observed cold dark matter deposited OPEN, so κ is derived and zero-parameter with no established observational referent. The endorsement had been live in the one section whose purpose is to say what this paper does **not** claim about κ.
+6. **§7's firewall note loses *"κ … is demonstrated".*** κ's identification with the observed dark-matter ratio was withdrawn 2026-10-06 and the observed cold dark matter deposited OPEN, so κ has no established observational referent. The endorsement had been live in the one section whose purpose is to say what this paper does **not** claim about κ.
 
 7. **"Uncountably many" is corrected to finite** in §8 and §9. One event per Hubble cube on a closed S³ is large, growing and finite.
 
@@ -202,12 +217,11 @@ At reset the parent's last unabsorbed photon has a wavelength of order the Hubbl
 
 What crosses the interface is not energy, and — per §12.1 — not the mode either. It is **the parent's fingerprint**: the conformal factor Ω, the topological class, the conformal class. The nucleation reads that fingerprint into the daughter's constants.
 
-Two facts close the energy question:
+One fact closes the energy question:
 
 1. **Compression halts at Planck density**, setting T_initial = T_Pl = 1.417 × 10³² K — hot enough for baryogenesis, with no free parameters. This and §5's arrival at x·E_Pl are **the same statement in two vocabularies, not two independent results**.
-2. **The content nets to zero.** Summed across both CPN-conjugate orientations, energy, charge and baryon number are exactly zero at N = 0 (Part 2 §8.4). A universe's worth of matter does not have to come from anywhere, because counted properly the pair carries none.
 
-The photon supplies the information. The bilateral split supplies the content, at zero net cost. §12.1 records why the information reading is forced, and what it costs.
+The photon supplies the information. §12.1 records why the information reading is forced, and what it costs.
 
 ---
 
@@ -225,19 +239,19 @@ The reading this paper proposes is that **one datum seeds both**: each orientati
 
 **A framing correction, recorded because it forecloses a wrong dissolution.** It is tempting to ask whether the seed *survives* the transition. That question has no referent: "survives", like "continues" and "persists", is a temporal predicate, and at N < N_lock nothing has a duration to endure through. Nor does a trigger owe anything to endurance — a boundary condition does its work by being the condition. But the exclusion the recast escapes was never about persistence; it was about whether a datum of a given type can exist on the locus at all. Persistence was never what was at issue, and the recast succeeds on type rather than on temporal reasoning.
 
-**The rest stands.** The two orientations are the two sides of one N-thickness (Part 1 §VI); the Pin⁻ spin structure is the topological twist between them; the **bilateral coupling** carries $\kappa_0$.
+
 
 > **Vocabulary correction, recorded.** Earlier drafts said *"the cross-thickness coupling carries κ."* The N-thickness arbitration (2026-09-27) finds κ's derivation topological and algebraic end to end with **zero thickness-magnitude input**, and rules that *"cross-thickness" overstates it — the coupling transmits magnitude, not location.* The mechanism needs bilaterality, not separation. The term is retired here and the sentence says only what the derivation uses. **Part 2 §IX has since been patched the same way**, so the paper and the deposit now agree.
 
-**κ₀ does not depend on this paper.** The bare-coupling derivation runs on S³ topology whether or not the conformal reset is the right account of how the pair came to exist. No cross-reference added at integration may create an apparent dependency in the other direction, nor restore the withdrawn amplifier. *(Cited in the deposit ratification; not discretionary.)*
+**κ₀ does not depend on this paper.** The geometric identity runs on S³ topology whether or not the conformal reset is the right account of how the pair came to exist. No cross-reference added at integration may create an apparent dependency in the other direction, nor restore the withdrawn amplifier. *(Cited in the deposit ratification; not discretionary.)*
 
-*A note on why that firewall now matters more than when it was written.* The N-thickness arbitration (2026-09-27) found that κ's **ontological support migrated** — from the N-thickness to the bilateral two-metric action, whose completion Part 3 lists as open. That note originally read *"κ survives and is demonstrated"*; **"demonstrated" is withdrawn**, and under the **broad ruling (2026-10-09)** the amplifier $\kappa=\kappa_0/(1-\kappa_0)\approx 5.50$ is **not a framework quantity at all** — only the bare coupling $\kappa_0=3/\sqrt{4\pi}$ is deposited. A speculative paper standing next to an open bilateral-gravity programme must not appear to supply a referent or a closure. The firewall prevents an apparent dependency in either direction, and **nothing in this paper may be read as restoring 5.50 or supplying observed CDM.**
+*A note on why that firewall now matters more than when it was written.* The N-thickness arbitration (2026-09-27) found that κ's **ontological support migrated** — from the N-thickness to the bilateral two-metric action, whose completion Part 3 lists as open. That note originally read *"κ survives and is demonstrated"*; **"demonstrated" is withdrawn**, and under the **broad ruling (2026-10-09)** the amplifier $\kappa=\kappa_0/(1-\kappa_0)\approx 5.50$ is **not a framework quantity at all** — only the geometric identity $\kappa_0=3/\sqrt{4\pi}$ is deposited. A speculative paper standing next to an open bilateral-gravity programme must not appear to supply a referent or a closure. The firewall prevents an apparent dependency in either direction, and **nothing in this paper may be read as restoring 5.50 or supplying observed CDM.**
 
 ---
 
 ## §8 The fractal foam, and a candidate structural simplification
 
-The boundary does not reset as one event. Every point carrying the last local photon is simultaneously a new N = 0 nucleation seed, so the boundary fragments into a foam of Janus pairs — a number that is large and growing but **finite**, one per Hubble cube on a closed S³ — each causally disconnected from all the others. Our bilateral coupling is strictly to our own twin orientation, nothing else.
+The boundary does not reset as one event. Every point carrying the last local photon is simultaneously a new N = 0 nucleation seed, so the boundary fragments into a foam of Janus pairs — a number that is large and growing but **finite**, one per Hubble cube on a closed S³ — each causally disconnected from all the others.
 
 A structural reading, carried at **candidate register**:
 
@@ -311,7 +325,7 @@ Searches for matched circle pairs in the CMB constrain non-trivial spatial topol
 
 ## §11 Scope boundary — what this paper does not cover
 
-**The α fixed-point programme.** Whether β_NTE is inherited or is the unique fixed point of a cosmological self-consistency condition has its own exploratory paper (`Working\Paper_Alpha_Cosmological_FixedPoint_CCC_Exploratory_v0_1_Scratch_20260603.md`). That paper sets the discipline: the programme has content **only if F is constructed independently of the §2.4.2 characterisation**, because a circular fit and a self-consistency fixed point are the same equation read in opposite directions. It distinguishes sub-case A (bare geometric seed; fixed point trivial) from sub-case B (genuine recursion — the only case constituting new physics), and needs the foam-nucleation map C21 also lacks. §12.1 records which way the recast pushes.
+**The α fixed-point programme.** Whether β_NTE is inherited or is the unique fixed point of a cosmological self-consistency condition has its own exploratory paper. That paper sets the discipline: the programme has content **only if F is constructed independently of the §2.4.2 characterisation**, because a circular fit and a self-consistency fixed point are the same equation read in opposite directions. It distinguishes sub-case A (bare geometric seed; fixed point trivial) from sub-case B (genuine recursion — the only case constituting new physics), and needs the foam-nucleation map C21 also lacks. §12.1 records which way the recast pushes.
 
 C21 states only that the constant is **inherited, not derived** — Part 3 grades β_NTE an input constant. The recursion is cited, not developed.
 
@@ -319,7 +333,7 @@ C21 states only that the constant is **inherited, not derived** — Part 3 grade
 
 Two cautions. The ratified framing is that CCC is *"the one route not yet closed"* — status, not prospects; this paper does not warm that up. And the √6/π coincidence belongs to the **withdrawn** β_NTE characterisation; it stays withdrawn.
 
-**The virtual-pair reading** remains with the deferred proposal (`Working\Proposal_Future_Companion_CCC_Recursion_Janus_Virtual_Pair_Deferred_20260523.md`), which stays in Working as the provenance of this paper's deposit ruling and is **not** retired. C21 uses only its candidate-register table, now at two rows (§8).
+**The virtual-pair reading** remains with the deferred proposal, which stays in Working as the provenance of this paper's deposit ruling and is **not** retired. C21 uses only its candidate-register table, now at two rows (§8).
 
 **The mixing sector.** C21 makes no claim about neutrino mixing. Per the S3 arbitration (2026-09-23): the framework fixes θ₂₃ = π/4 and |δ| = π/2 and **does not determine the solar angle**; the TM1/TM2 fork is one free breaking ratio the algebra does not pin.
 
@@ -388,7 +402,6 @@ The bulk is real and it is **pre-temporal**; the surface-only ontology governs e
 
 - Entropy bookkeeping across the transition. Do daughter seeds inherit the parent's de Sitter horizon entropy? Connects to Bekenstein–Hawking area scaling and the open boundary-only Ryu–Takayanagi item.
 - Whether each daughter inherits ℓ_dS as its initial scale — so whether the recursion is scale-self-similar or involves a jump.
-- Whether CPN's B_total = 0 holds per-fragment or globally across all daughters. Corpus default appears per-fragment; not explicit.
 
 ### 12.4 Dependencies inherited, not owned
 
@@ -406,7 +419,7 @@ The bulk is real and it is **pre-temporal**; the surface-only ontology governs e
 
 ## References
 
-**NTE corpus.** Part 1 §V (conformal reset; V_H ≡ R_H³ convention), §VI (Janus, N-thickness, CPN, Pin⁻; as repaired at P1-3 for the ℓ/integral distinction), §III (null-time as null *from* time), **§2.1.2** (Hartle–Hawking Euclidean section), §2.4 (β_NTE inherited); Part 2 **§IX** (substrate axis; κ derivation; the withdrawn "two pathways" framing), §XII, §XIV–XV, §XVI, **§8.4** (baryogenesis; B_total = 0 across the pair); Part 3 (honest-scope tiers, falsifiability register, β_NTE as input constant, open cosmological origin sector).
+**NTE corpus.** Part 1 §V (conformal reset; V_H ≡ R_H³ convention), §VI (Janus, N-thickness, CPN, Pin⁻; as repaired at P1-3 for the ℓ/integral distinction), §III (null-time as null *from* time), **§2.1.2** (Hartle–Hawking Euclidean section), §2.4 (β_NTE inherited); Part 2 **§IX** (substrate axis; κ derivation; the withdrawn "two pathways" framing), §XII, §XIV–XV, §XVI, **§8.4** (baryogenesis); Part 3 (honest-scope tiers, falsifiability register, β_NTE as input constant, open cosmological origin sector).
 
 **External.**
 - R. Penrose, *Cycles of Time: An Extraordinary New View of the Universe* (Bodley Head, 2010).
